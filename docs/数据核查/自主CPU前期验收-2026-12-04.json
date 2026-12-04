@@ -1,0 +1,80 @@
+{
+  "schema_version": "autonomous-CPU-acceptance-public-v1",
+  "date": "2026-12-04",
+  "scope": "candidate_CPU_engineering_not_financial_training_or_source_certification",
+  "baseline_commit": "a5a2b7c0a2c2b27d089b79699b3903dc3287e90a",
+  "current_state_sha256": "8ec59d8d2e92f9a040248e72a2c36cdb95b6d50a478ecfe0369fa4926f4b23a0",
+  "full_candidate_readback_passed": true,
+  "candidate_rows": 8325009,
+  "known_candidate_outcomes": 7763862,
+  "unknown_outcomes": 561147,
+  "test_fold_aggregates": [
+    {
+      "fold": "2021",
+      "prediction_candidates": 1158224,
+      "known_candidate_outcomes": 1092413,
+      "unknown_outcomes": 65811,
+      "known_positive_5pct": 180794,
+      "known_positive_10pct": 48934
+    },
+    {
+      "fold": "2022",
+      "prediction_candidates": 1263543,
+      "known_candidate_outcomes": 1190080,
+      "unknown_outcomes": 73463,
+      "known_positive_5pct": 231135,
+      "known_positive_10pct": 64881
+    },
+    {
+      "fold": "2023",
+      "prediction_candidates": 1360758,
+      "known_candidate_outcomes": 1277788,
+      "unknown_outcomes": 82970,
+      "known_positive_5pct": 150209,
+      "known_positive_10pct": 30024
+    },
+    {
+      "fold": "2024-partial",
+      "prediction_candidates": 782784,
+      "known_candidate_outcomes": 731760,
+      "unknown_outcomes": 51024,
+      "known_positive_5pct": 175380,
+      "known_positive_10pct": 64983
+    }
+  ],
+  "regression": {
+    "tests_passed": 277,
+    "failures": 0,
+    "errors": 0,
+    "log_sha256": "a9d6b23e7f7a846ae5ab8f7c0d7dc01647069c41349f8bda371b6c09c7eae10f"
+  },
+  "protection": {
+    "files_checked": 41,
+    "all_unchanged": true,
+    "current_annotation_files_unchanged": true,
+    "receipt_sha256": "928fe8d0b98e833a497bdf98f097b21594c83d46d081631f7ef3af76102a5d45"
+  },
+  "artifact_chain": {
+    "passed": true,
+    "receipt_sha256": "9381bd2bd371e3495e864281e26fe8cc67d7a8a0fdc2e1174aec73e78b8a7552"
+  },
+  "candidate_graph_plot": {
+    "anonymous_only": true,
+    "figure_and_table_one_page_visual_review_passed": true,
+    "png_sha256": "9bfa731a357875e26571ad64c560ffb9057bbc6326579f09d5d2f15cd582fd42"
+  },
+  "previous_proposal_release": {
+    "PDF_unchanged": true,
+    "source_ZIP_unchanged": true,
+    "body_pages_from_previous_verified_release": 55,
+    "PDF_not_rebuilt_this_round": true
+  },
+  "formal_graph_accepted_edges": 0,
+  "human_gold_count": 0,
+  "real_Qwen_cache_generated": false,
+  "financial_training_performed": false,
+  "GPU_rented": false,
+  "new_original_downloads": 0,
+  "files_deleted_this_round": 0,
+  "publication_scope": "GitHub_safe_code_docs_and_anonymous_aggregates_only"
+}

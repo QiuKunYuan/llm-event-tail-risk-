@@ -1,0 +1,55 @@
+{
+  "scope": "unaccepted_candidate_holdings_graph",
+  "candidate_only": true,
+  "source_report_sha256": "04209ea341654067b3070996338e3f2c5bc3d91f0d48a652580aef772b9dd489",
+  "snapshots": [
+    {
+      "date": "2021-06-30",
+      "candidate_companies": 3631,
+      "shared_companies": 2663,
+      "candidate_edges": 19816
+    },
+    {
+      "date": "2021-12-31",
+      "candidate_companies": 3752,
+      "shared_companies": 2810,
+      "candidate_edges": 20830
+    },
+    {
+      "date": "2022-06-30",
+      "candidate_companies": 3920,
+      "shared_companies": 3036,
+      "candidate_edges": 21835
+    },
+    {
+      "date": "2022-12-30",
+      "candidate_companies": 4019,
+      "shared_companies": 3127,
+      "candidate_edges": 22325
+    },
+    {
+      "date": "2023-06-30",
+      "candidate_companies": 4181,
+      "shared_companies": 3405,
+      "candidate_edges": 23975
+    },
+    {
+      "date": "2023-12-29",
+      "candidate_companies": 4367,
+      "shared_companies": 3671,
+      "candidate_edges": 25609
+    },
+    {
+      "date": "2024-06-28",
+      "candidate_companies": 4445,
+      "shared_companies": 3576,
+      "candidate_edges": 24975
+    },
+    {
+      "date": "2024-07-24",
+      "candidate_companies": 4446,
+      "shared_companies": 3574,
+      "candidate_edges": 24979
+    }
+  ]
+}

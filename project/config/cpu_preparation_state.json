@@ -1,0 +1,95 @@
+{
+  "schema_version": "autonomous-cpu-preparation-v1",
+  "baseline_commit": "a5a2b7c0a2c2b27d089b79699b3903dc3287e90a",
+  "scope": "independent_CPU_preparation_until_external_stage_boundary",
+  "phase": "CPU_candidates_ready_external_review_required",
+  "source_merge": {
+    "status": "completed_source_and_full_readback_candidate_only",
+    "rows": 9517168,
+    "ordinary_rows": 9091641,
+    "STAR_rows": 425527,
+    "source_csv_sha256": "b27b653839339bea76b27429ba162c656b926361ac7213acecaf9b9c99478216",
+    "completed_receipt_sha256": "0a7790a29b56ae55e2bb8b0b80310331d0b228f782408683acf527a9574d41b1",
+    "quote_or_return_observed_codes": 5825,
+    "quote_only_not_return_panel_codes": 6
+  },
+  "merged_candidate_panel": {
+    "status": "completed_mathematical_candidate_only",
+    "rows": 8325009,
+    "known_candidate_outcomes": 7763862,
+    "unknown_outcomes": 561147,
+    "loss_bin_counts": {"0": 3690761, "1": 2762751, "2": 935484, "3": 374866},
+    "target_version_id": "fbe90d53e89d071beff2a318757ca4451cdf0f6331813df90716c660d5d38302",
+    "panel_sha256": "a5d69c375f7736ab19108e5700369ba9cee806ce4449451d9d623c57b5778925",
+    "completed_receipt_sha256": "39e0361a2f317008eff44a742068747afef270c6b99592d7e3930db8050974c7"
+  },
+  "merged_candidate_index": {
+    "status": "completed_candidate_only",
+    "rows": 8325009,
+    "folds": 4,
+    "index_sha256": "7f1f8367910272f62210af7e468ff05cc83dddb50be9b6db32c7f0828e359591",
+    "completed_receipt_sha256": "08fb0c7234ad8de00ba1fbd642ba75805679ae08fa554126b0d09f3f188d12d3"
+  },
+  "merged_candidate_readback": {
+    "status": "passed_full_independent_candidate_readback",
+    "rows": 8325009,
+    "passed": true,
+    "completed_receipt_sha256": "88ecedcfd0987f3e8b7645c31fe992604a0a02a7ec5dd7254bd7f6608d35eab8"
+  },
+  "candidate_event_versions": {
+    "status": "completed_original_source_candidates_and_CPU_cache_IO",
+    "source_rows": 183387,
+    "earnings_rows": 162168,
+    "lawsuit_rows": 21219,
+    "producer_ready_body_rows": 162294,
+    "native_lawsuit_company_day_rows": 2143792,
+    "completed_receipt_sha256": "193e3a84ec3d8d8df06716ad7cb9275a98ae44b14ed519347fd0a2154e399d41",
+    "acceptance_receipt_sha256": "2ac32bf9bd52d0196c6a6c5011a65ed5f86be0b5e5c245c889d11cf5c1a53050",
+    "historical_version_certified": false,
+    "revision_lineage_certified": false
+  },
+  "candidate_holdings_graph": {
+    "status": "completed_candidate_structure_not_accepted",
+    "source_rows": 3607689,
+    "candidate_rows": 1626592,
+    "disclosure_candidates": 165188,
+    "strict_structure_candidates": 127779,
+    "physical_snapshots": 8,
+    "latest_non_natural_candidate_edges": 24979,
+    "latest_candidate_issuers": 4446,
+    "latest_shared_holder_candidates": 1874,
+    "accepted_edges": 0,
+    "completed_receipt_sha256": "04209ea341654067b3070996338e3f2c5bc3d91f0d48a652580aef772b9dd489"
+  },
+  "CPU_batch_and_matrix_preflight": {
+    "status": "passed_limited_real_inputs_and_preparation_only_matrix",
+    "real_validation_dates": 2,
+    "real_validation_samples": 8,
+    "stock_features": 4,
+    "untrained_forward_passed": true,
+    "quote_report_sha256": "39f3fe5ebc45b6b44de45235707e1755cd726d3499aba20f982aa61971fdddce",
+    "real_manifest_sha256": "f5656db8f14f3472ad5a630135e62fcaa3293007d8464d041d785f4755acbb51",
+    "matrix_receipt_sha256": "178060972e58077565c9b396f588b0212fcedbc398de8b4c5e11711389d81555",
+    "declared_neural_jobs_not_executed": 240,
+    "synthetic_neural_smoke_runs": 10,
+    "synthetic_tabular_smoke_passed": true,
+    "pending_input_transform_controls": [
+      "degree_sector_preserving_graph_rewire",
+      "anonymous_text_cache",
+      "native_vs_predicted_fields_information_controls"
+    ],
+    "formal_optimization_launched": false
+  },
+  "real_Qwen_cache_generated": false,
+  "human_gold_count": 0,
+  "accepted_graph_certified": false,
+  "historical_full_A_share_census_certified": false,
+  "financial_training_completed": false,
+  "GPU_rented": false,
+  "external_requirements": [
+    "ordinary_stock_master_and_DRETM_delivery",
+    "independent_manual_annotations",
+    "restricted_source_and_entity_evidence",
+    "personal_review_and_later_GPU"
+  ]
+}
