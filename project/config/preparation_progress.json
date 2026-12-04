@@ -1,0 +1,45 @@
+{
+  "schema_version": "preparation-progress-v1",
+  "revision": "2026-12-04",
+  "as_of": "2026-12-04",
+  "frozen_computation": {
+    "protocol_version": "actual-loss-four-bin-v1-2026-11-26",
+    "protocol_sha256": "f328b31a5b35a307c168d72e09bf9b5799a1d6a86bbdd7017756c97a9b6667da",
+    "project_sha256": "ca7b47bfd748af8ff6d7e21e02b9db1be82fcc4c3ef152a530cdb060508e1d90"
+  },
+  "target_semantics": {
+    "revision": "vendor-Dret-cumulative-v1",
+    "interpretation": "five-market-session compounded cumulative daily return with cash-dividend effects",
+    "strict_nonreinvested_holding_period_return": false,
+    "supplied_vendor_daily_dividend_interpretation_obtained": true,
+    "complete_special_event_valuation_certified": false,
+    "numerical_target_changed": false,
+    "market_or_industry_subtracted": false
+  },
+  "research_scope": {"prediction_start": "2017-01-03", "prediction_end": "2024-07-24", "history_start": "2015-01-05", "outcome_input_end": "2024-07-31", "STAR_history_start": "2019-07-22"},
+  "sources": {
+    "ordinary_returns": {"received": true, "rows": 9091641, "observed_codes": 5244, "date_from": "2015-01-05", "date_to": "2024-07-31", "audit_scope": "historical_full_source", "receipt_sha256": "28a8b6fefda9c5e6ecf53814e6938401b61957105b418bfd06cd2733a6a8cf10"},
+    "ordinary_quotes": {"received": true, "rows": 8898103, "observed_codes": 5067, "date_from": "2014-12-31", "date_to": "2024-06-30", "audit_scope": "full_core_fields_resumed", "receipt_sha256": "aa9c9e456d6bbc9e87a5ba00cb935e0e37c0107e26b817eff8fc28ec782f643c"},
+    "ordinary_july": {"received": true, "rows": 116425, "observed_codes": null, "date_from": "2024-07-01", "date_to": "2024-08-01", "audit_scope": "full_supplement_keys", "receipt_sha256": "02d2db9b5d3393f426484d7dc264aa5fea9b1fa798f8e47938cc312ade9cef57"},
+    "code_history": {"received": true, "rows": 117303, "observed_codes": null, "date_from": "1986-11-30", "date_to": "2026-10-30", "audit_scope": "code_begin_dates_not_listing_dates", "receipt_sha256": "f145e68b1f176e915f2fcbded175978ad3956b36225b349e0dc9759a290f515a"},
+    "delist_information": {"received": true, "rows": 9119, "observed_codes": null, "date_from": "1990-12-01", "date_to": "2025-12-01", "audit_scope": "listing_date_range_not_delisting_census", "receipt_sha256": "ec55b80a3c588b1e3590ab4f4fe31109093ccc47f93dc32728a0aca7b9545726"},
+    "STAR_quotes": {"received": true, "rows": 748588, "observed_codes": 621, "date_from": "2019-07-22", "date_to": "2026-11-02", "audit_scope": "full_source_keys", "receipt_sha256": "604137314fc8220e3078fd4eca7b6f2e714778c4c077d98098b56b2251303b14"},
+    "STAR_returns": {"received": true, "rows": 748588, "observed_codes": 621, "date_from": "2019-07-22", "date_to": "2026-11-02", "audit_scope": "full_source_keys", "receipt_sha256": "b8fa756293ac5a3e41e321aabb9a98e4c9e4a2d9659e22b97decb9e52ccf06a9"},
+    "STAR_stock_master": {"received": true, "rows": 626, "observed_codes": 626, "date_from": "2019-07-22", "date_to": "2026-09-16", "audit_scope": "full_observed_study_listing_date_match", "receipt_sha256": "89d0bf96c9a2f41991f823bc1deeef9f322b1b3db94b5e76feee827d9b0ff1f5"},
+    "earnings_announcements": {"received": true, "rows": 162168, "observed_codes": null, "date_from": "2015-01-01", "date_to": "2025-12-31", "audit_scope": "historical_full_source", "receipt_sha256": "28a8b6fefda9c5e6ecf53814e6938401b61957105b418bfd06cd2733a6a8cf10"},
+    "lawsuits": {"received": true, "rows": 21219, "observed_codes": null, "date_from": "2015-01-01", "date_to": "2025-12-31", "audit_scope": "historical_full_source", "receipt_sha256": "28a8b6fefda9c5e6ecf53814e6938401b61957105b418bfd06cd2733a6a8cf10"},
+    "shareholders": {"received": true, "rows": 3607689, "observed_codes": null, "date_from": "2015-01-05", "date_to": "2026-07-16", "audit_scope": "historical_received_not_graph_accepted", "receipt_sha256": null},
+    "industry_returns": {"received": true, "rows": 50067, "observed_codes": null, "date_from": "2015-01-05", "date_to": "2025-12-31", "audit_scope": "historical_full_source", "receipt_sha256": "28a8b6fefda9c5e6ecf53814e6938401b61957105b418bfd06cd2733a6a8cf10"},
+    "industry_history": {"received": true, "rows": 4393, "observed_codes": null, "date_from": "2015-01-05", "date_to": "2025-12-31", "audit_scope": "historical_recovered_fields", "receipt_sha256": null},
+    "ordinary_stock_master": {"received": false, "rows": null, "observed_codes": null, "date_from": null, "date_to": null, "audit_scope": "not_received", "receipt_sha256": null},
+    "DRETM_series": {"received": false, "rows": null, "observed_codes": null, "date_from": null, "date_to": null, "audit_scope": "dictionary_only", "receipt_sha256": null}
+  },
+  "ordinary_reconciliation": {"shared_keys": 8807093, "both_valid_Dret_disagreements": 53, "old_valid_new_unavailable": 1053, "before_July_old_keys_absent_from_quotes": 173002, "before_July_absent_keys_with_valid_old_return": 12069, "July_old_keys": 111546, "July_matched_keys": 111540, "July_unmatched_keys": 6, "July_source_rows": 111578, "August1_extra_rows": 4847, "sampled_independent_XML_cases": 2, "full_independent_XML_reconstruction": false},
+  "STAR_study_alignment": {"study_rows": 425527, "study_codes": 575, "matched_return_price_keys": 425527, "return_price_missing_keys": 0, "matched_listing_dates": 575, "listing_date_missing_codes": 0, "listing_date_conflicts": 0, "reverse_eligible_codes": 575, "study_delistings_by_cutoff": 2, "independent_exchange_census_certified": false},
+  "delist_scope": {"source_rows": 9119, "nonempty_delisting_dates": 372, "delisting_dates_by_cutoff": 291, "rows_not_assumed_A_share_delistings": true},
+  "market_scope": {"DRETM_dictionary_obtained": true, "DRETM_zero_A_scope": "supplier_all_exchanges_A_share_flag_not_coverage_certification", "observed_prefix_first3_groups": 29890, "groups_with_multiple_values": 0, "full_grouping_receipt_sha256": "5b2bda0e6d063f75c5e452bbfaf99d066e6b01b93a0e027762f6f1f16cc5a49a", "official_market_group_identity_certified": false, "three_factor_flag_identity_certified": false},
+  "archived_ordinary_candidate": {"rows": 7901837, "complete_candidate_outcomes": 7341210, "unknown_outcomes": 560627, "target_version_id": "ecf8f8c498e46dd01af8a32a55db1cc9202aa4118db6e5ac8054eda55f8b6b2c", "receipt_sha256": "033ca47710d912ec576d1257b39c5328e35784cb441716fe8ce7f21a96e3aef0", "universe_status": "OBSERVED_UNVERIFIED", "engineering_readback_passed": true, "integrated_with_new_sources": false},
+  "integrated_candidate_counts": null,
+  "readiness": {"human_accepted_gold": 0, "accepted_graph": false, "real_Qwen_body_cache": false, "complete_real_multimodal_assembly": false, "integrated_candidate_index_built": false, "historical_A_share_census_certified": false, "special_event_valuation_certified": false, "full_matrix_executed": false, "financial_training_completed": false, "financial_optimizer_access": "synthetic_only", "baseline_regression_tests_passed": 184},
+  "remaining": ["ordinary_listing_identity_baseline", "explicit_market_series_delivery_and_scope", "source_precedence_and_targeted_valuation_rules", "accepted_manual_annotations", "accepted_holding_versions_and_entities", "new_merged_candidate_products_and_readback", "real_event_version_flow_and_frozen_cache", "complete_real_multimodal_assembly", "formal_optimizer_scheduler_and_GPU_smoke"]
+}

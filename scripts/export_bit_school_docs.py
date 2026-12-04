@@ -220,16 +220,15 @@ def review(template, output):
         raise ValueError("Review template must distinguish its cover and body sections")
     cover_section = deepcopy(document.sections[0]._sectPr)
     body = document._element.body
-    first_table, removed = False, 0
+    first_table = False
     for child in list(body):
         if child.tag == qn("w:tbl"):
             if first_table:
                 break
             first_table = True
-        elif first_table and child.tag == qn("w:p") and removed < 2:
+        elif first_table and child.tag == qn("w:p"):
             if not list(child.iter(qn("w:t"))) and not list(child.iter(qn("w:drawing"))):
                 body.remove(child)
-                removed += 1
     instructions = None
     for index, child in enumerate(body):
         text = "".join(node.text or "" for node in child.iter(qn("w:t")))

@@ -82,13 +82,13 @@
 \begin{tikzpicture}[node distance=9mm and 9mm]
  \node[box](u){预测日上市总体 $U_t$\\由当时身份状态决定};
  \node[box,right=of u](calendar){全市场日历\\$t+1,\ldots,t+5$};
- \node[box,right=of calendar](r){未来认证收益\\$R^{(5)}=\prod_k(1+r_k)-1$};
+ \node[box,right=of calendar](r){未来日收益累计口径\\$R^{(5)}=\prod_k(1+r_k)-1$};
  \node[box,below=of u](all){每个成员都保留预测\\短历史使用掩码};
  \node[box,below=of calendar](join){结果左连接原预测索引\\不可观测则记录原因};
  \node[box,below=of r](bins){四档：非亏损、普通亏损\\较大亏损、严重亏损};
  \draw[arr](u)--(calendar);\draw[arr](calendar)--(r);\draw[arr](u)--(all);
  \draw[arr](all)--(join);\draw[arr](r)--(join);\draw[arr](join)--(bins);
- \node[hint,below=9mm of join,text width=10cm]{离线结果不决定 $U_t$ 成员；不减市场/行业/因子\\不要求252日回归预热；退市结果未知不填0或$-100\%$。};
+ \node[hint,below=9mm of join,text width=10cm]{Dret日收益复利累计，不称严格不再投资持有期\\离线结果不决定 $U_t$；不减市场/行业/因子\\不要求252回归预热；未知不填0或$-100\%$。};
 \end{tikzpicture}}
 
 \newcommand{\FigNamespace}{
@@ -218,8 +218,9 @@
  \node[box,below left=of base](human){锁定人工金标\\独立语义评价};
  \node[box,below right=of base](graph){名单、主体、公开版本\\历史证券对应};
  \node[box,below=18mm of base](cpu){真实取窗、未知原因、日装配与强对照\\CPU边界测试、校准与恢复接口};
- \node[box,below=of cpu](gpu){认证条件满足后GPU抽取/缓存\\四折五种子正式比较与统计};
- \draw[arr](base)--(human);\draw[arr](base)--(graph);\draw[arr](human.south)|-(cpu.west);\draw[arr](graph.south)|-(cpu.east);\draw[arr](cpu)--(gpu);
+ \node[box,below=of cpu](gpu){人工/接口放行后GPU抽取\\独立评价和冻结正文缓存};
+ \node[box,below=of gpu](joint){真实联合输入/正式调度验收\\四折五种子比较；当前未执行};
+ \draw[arr](base)--(human);\draw[arr](base)--(graph);\draw[arr](human.south)|-(cpu.west);\draw[arr](graph.south)|-(cpu.east);\draw[arr](cpu)--(gpu);\draw[arr](gpu)--(joint);
 \end{tikzpicture}}
 
 \newcommand{\FigOutput}{

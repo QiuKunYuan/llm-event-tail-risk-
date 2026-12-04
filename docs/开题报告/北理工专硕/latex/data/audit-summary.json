@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-25",
+  "snapshot_date": "2026-12-04",
   "scope": "真实历史聚合及明确标注的61日市场候选来源子集；旧label/P10/P5及组候选数保留历史定义，不是新实际损失统计；不含逐样本记录",
   "primary_target_design": "five-market-session compounded ACTUAL return; four bins; p5 <= -5%, p10 <= -10%; no factor subtraction",
   "historical_label_semantics": "label_rows / label_p10_positive / label_p05_positive refer only to retired FF3-residual rolling-quantile diagnostics; IDs not reused",
@@ -59,5 +59,28 @@
   "source_note": "旧残差标签/日历CPU验收2026-11-24；股东全量原值和排名诊断2026-11-24。全部既有数值为历史证据。结构候选不等于名单、身份或版本认证；新实际损失认证及候选数未由此推定。",
   "main_graph_ready": false,
   "human_gold_count": 0,
-  "formal_model_training_completed": false
+  "formal_model_training_completed": false,
+  "preparation_progress": {
+    "revision": "2026-12-04",
+    "progress_json_sha256": "0b74c57814edc2c1926d5099a0065341987585d7c86a0adc4414f9347dc685a8",
+    "ordinary_base_rows": 8898103,
+    "ordinary_July_source_rows": 111578,
+    "ordinary_July_unmatched_keys": 6,
+    "STAR_study_rows": 425527,
+    "STAR_study_codes": 575,
+    "STAR_master_rows": 626,
+    "STAR_master_listing_matches": 575,
+    "STAR_study_delistings": 2,
+    "archived_ordinary_candidate_rows": 7901837,
+    "integrated_candidate_counts": null,
+    "ordinary_stock_master_received": false,
+    "DRETM_series_received": false,
+    "human_gold_count": 0,
+    "accepted_graph": false,
+    "real_Qwen_body_cache": false,
+    "complete_real_features": false,
+    "formal_training_completed": false,
+    "financial_optimizer_access": "synthetic_only",
+    "target_semantic_revision": "vendor-Dret-cumulative-v1"
+  }
 }

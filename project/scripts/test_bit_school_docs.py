@@ -67,6 +67,32 @@ class SchoolDocumentTests(unittest.TestCase):
         source = Path(self.module.__file__).read_text(encoding="utf-8")
         self.assertNotIn('"附件8",', source)
 
+    def test_review_cover_removes_all_unused_spacers_without_changing_template(self):
+        from docx.enum.section import WD_SECTION_START
+        document = self.cover()
+        for _ in range(6):
+            document.add_paragraph()
+        document.add_paragraph("年  月  日")
+        document.add_paragraph("文献综述报告要求与打印格式说明")
+        document.add_section(WD_SECTION_START.NEW_PAGE)
+        template, output = self.path / "review-template.docx", self.path / "review.docx"
+        document.save(template)
+        before = hashlib.sha256(template.read_bytes()).hexdigest()
+        self.module.review(template, output)
+        self.assertEqual(hashlib.sha256(template.read_bytes()).hexdigest(), before)
+        body = Document(output)._element.body
+        seen_table, empty_before_date = False, 0
+        for child in body:
+            if child.tag == qn("w:tbl"):
+                seen_table = True
+            elif seen_table and child.tag == qn("w:p"):
+                text = "".join(n.text or "" for n in child.iter(qn("w:t")))
+                if self.module.normalized(text) == "年月日":
+                    break
+                if not text.strip():
+                    empty_before_date += 1
+        self.assertEqual(empty_before_date, 0)
+
     def test_assessment_does_not_fill_committee_result_or_signature(self):
         document = Document()
         table = document.add_table(rows=4, cols=2)

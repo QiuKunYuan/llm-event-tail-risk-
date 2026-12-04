@@ -12,11 +12,14 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 from zipfile import ZipFile, ZIP_DEFLATED
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'docs/开题报告/北理工专硕/latex'
+sys.path.insert(0, str(ROOT / 'project/scripts'))
+from preparation_progress import validate_audit_summary
 CLASS_HASH = '21ab1e018f9fcb9bf522d9d508e88b4d65697e688980ca31dfb94e8fa6cd51e6'
 TARGET = 'actual-loss-four-bin-v1-2026-11-26'
 OWN_INPUTS = (
@@ -65,7 +68,7 @@ def bibliography(destination):
 
 
 def data_tables(destination):
-    facts = json.loads((SOURCE / 'data/audit-summary.json').read_text(encoding='utf-8'))
+    facts = validate_audit_summary(json.loads((SOURCE / 'data/audit-summary.json').read_text(encoding='utf-8')), ROOT)
     years = facts['publication_year_rows']
     if sum(years.values()) != facts['shareholder_rows']:
         raise ValueError('Historical publication counts do not match audited raw total')
