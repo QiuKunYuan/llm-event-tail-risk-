@@ -38,7 +38,13 @@ def check_gates(gates):
     return [name for name in sorted(gates) if not gates[name]]
 
 
-def preflight(protocol_path, output_dir, manifests=None, gates=None):
+def preflight(protocol_path, output_dir, manifests=None, gates=None, input_controls_receipt=None):
+    controls = None
+    controls_sha = None
+    if input_controls_receipt is not None:
+        from input_control_receipts import load_receipt
+        controls_sha = sha256(input_controls_receipt)
+        controls = load_receipt(input_controls_receipt)
     path=Path(protocol_path).resolve()
     protocol=json.loads(path.read_text())
     jobs=matrix(protocol)
@@ -60,12 +66,21 @@ def preflight(protocol_path, output_dir, manifests=None, gates=None):
             blockers.append('candidate_scope_is_not_financial_certification')
     # Even true externally supplied flags are not themselves a formal optimizer.
     blockers.append('this_program_is_preparation_only_not_a_training_approval_authority')
+    if controls is not None:
+        blockers.extend(controls['runtime_dependencies'])
+        if sha256(input_controls_receipt) != controls_sha:
+            raise ValueError('CPU input-control receipt changed during preflight')
     out=new_private_directory(output_dir)
     write_json(out/'declared_jobs.json', {'scope':'planned_protocol_matrix_not_execution',
                                         'protocol_sha256':sha256(path),'jobs':jobs})
     report={'scope':'CPU_protocol_and_inputs_preflight_not_financial_results',
             'protocol_sha256':sha256(path),'declared_neural_jobs':len(jobs),
-            'implemented_encoder_modes':list(MODES),'pending_input_transform_controls':list(INPUT_TRANSFORMS_PENDING),
+            'implemented_encoder_modes':list(MODES),
+            'pending_input_transform_controls':list(INPUT_TRANSFORMS_PENDING) if controls is None else [],
+            'validated_input_transform_controls':[] if controls is None else controls['implemented_controls'],
+            'input_controls_receipt_sha256':controls_sha,
+            'input_transform_runtime_dependencies':[] if controls is None else controls['runtime_dependencies'],
+            'input_controls_scope':'not_supplied' if controls is None else controls['scope'],
             'declared_tabular_families':['multiclass_logit','multiclass_lightgbm'],
             'tabular_selection_budget':8,'selection_and_calibration_roles_separate':True,
             'folds':len(protocol['folds']),'seeds':protocol['seeds'],'validated_inputs':validations,
@@ -82,9 +97,11 @@ def main():
     p.add_argument('--output-dir',type=Path,required=True)
     p.add_argument('--manifests',type=Path,nargs='*')
     p.add_argument('--gates',type=Path)
+    p.add_argument('--input-controls-receipt',type=Path,
+                   help='validated CPU control receipt, never a formal training approval')
     a=p.parse_args()
     gates=json.loads(a.gates.read_text()) if a.gates else None
-    result=preflight(a.protocol,a.output_dir,a.manifests,gates)
+    result=preflight(a.protocol,a.output_dir,a.manifests,gates,a.input_controls_receipt)
     print(json.dumps({k:v for k,v in result.items() if k!='execution_checkpoints'},indent=2))
 
 
