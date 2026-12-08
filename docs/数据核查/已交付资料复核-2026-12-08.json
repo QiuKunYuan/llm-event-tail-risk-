@@ -1,0 +1,28 @@
+{
+  "schema": "delivery-recheck-20261208-v1",
+  "source_archives_inspected": 23,
+  "worksheets_inspected": 46,
+  "top_level_archives_inspected": 4,
+  "nested_original_archives_hash_matched": 12,
+  "table_counts": {
+    "standalone_DRETM": 0,
+    "ordinary_stock_master": 0,
+    "company_CINFO": 0,
+    "STAR_stock_master": 1,
+    "has_listing_date_field": 2,
+    "has_establishment_date_field": 0
+  },
+  "worksheets_with_embedded_market_returns": 24,
+  "worksheets_with_security_identity_fields": 43,
+  "source_archives_unchanged": true,
+  "standalone_DRETM_location": "not_located_in_audited_files",
+  "ordinary_stock_master_location": "not_located_in_audited_files",
+  "embedded_market_information_already_delivered": true,
+  "partial_listing_date_facts_already_delivered": true,
+  "whole_historical_A_share_census_certified": false,
+  "personal_information_required_for_CPU_experiment_preparation": false,
+  "standalone_tables_required_before_existing_candidate_preparation": false,
+  "private_inventory_sha256": "4e73b271317fb972a1f183749cc786501d02e541b7ec1b9268e464072edc2593",
+  "inventory_scope": "all_located_original_source_archives_and_all_their_worksheet_headers",
+  "not_a_full_record_or_market_scope_certification": true
+}
