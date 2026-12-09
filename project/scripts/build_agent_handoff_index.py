@@ -34,6 +34,8 @@ REGISTRY = {
     'delivery_summary': 'delivery-recheck-20261208-v3/delivery_recheck_summary.json',
     'human_annotation_sampling_report': 'annotation-pack-final/sampling_report.json',
     'human_annotation_kit_manifest': 'annotation-workbench-v2-20261124/kit_manifest.json',
+    'cleaned_data_manifest': '../清洗数据/actual-loss-v1/manifest.json',
+    'cleaned_catalog_checkpoint': '../清洗数据/actual-loss-v1/checkpoint.json',
 }
 
 
