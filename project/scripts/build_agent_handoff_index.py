@@ -84,6 +84,8 @@ def build(workspace, repository):
             statuses[name] = checkpoint_status(doc, 'pipeline_complete' if name == 'pipeline_checkpoint' else 'complete')
             if name == 'pipeline_checkpoint': statuses['pipeline_active'] = doc['active']
             if name == 'pilot_checkpoint': statuses['pilot_active_model'] = doc['active_model']
+    first_two_complete = all(statuses.get(k, '').startswith('saved_complete') for k in
+                             ('full_fold_cache_checkpoint', 'pilot_checkpoint'))
     def git(*args):
         return subprocess.check_output(['git', '-C', str(repository), *args], text=True).strip()
     index = {'schema': 'agent-private-handoff-v1', 'public_entry': str(repository / 'docs/交接/实验接手入口.md'),
@@ -93,11 +95,15 @@ def build(workspace, repository):
              'selected_artifacts': records, 'checkpoint_status': statuses,
              'artifact_registry_is_explicit_not_mtime_inferred': True, 'index_is_training_approval': False,
              'raw_rows_or_credentials_included': False,
-             'next_work': ['validate_current_inputs_without_rebuilding_completed_sources',
-                           'complete_candidate_price_market_sector_batches_and_baseline_preparation',
-                           'CPU_code_and_synthetic_tests_for_real_separate_Qwen_and_anonymous_producers',
-                           'information_matched_multimodal_and_native_training_adapter',
-                           'actual_human_and_source_acceptance_before_claiming_real_or_formal_results'],
+             'first_two_development_steps_saved_complete': first_two_complete,
+             'next_work': (['human_200_42_pilot_annotation_and_rule_freeze',
+                            'real_separate_Qwen_and_anonymous_producer_and_multimodal_adapter',
+                            'source_acceptance_and_larger_formal_protocol_preparation'] if first_two_complete else
+                           ['validate_current_inputs_without_rebuilding_completed_sources',
+                            'complete_candidate_price_market_sector_batches_and_baseline_preparation',
+                            'CPU_code_and_synthetic_tests_for_real_separate_Qwen_and_anonymous_producers',
+                            'information_matched_multimodal_and_native_training_adapter',
+                            'actual_human_and_source_acceptance_before_claiming_real_or_formal_results']),
              'code_sha256': sha256(Path(__file__)), 'public_release_receipt_location': 'latest-publication.json'}
     atomic_json(target, index)
     target.chmod(0o600)
