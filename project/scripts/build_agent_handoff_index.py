@@ -36,6 +36,14 @@ REGISTRY = {
     'human_annotation_kit_manifest': 'annotation-workbench-v2-20261124/kit_manifest.json',
     'cleaned_data_manifest': '../清洗数据/actual-loss-v1/manifest.json',
     'cleaned_catalog_checkpoint': '../清洗数据/actual-loss-v1/checkpoint.json',
+    'full_fold_cache_manifest': '../清洗数据/actual-loss-fold-2021-v1/manifest.json',
+    'full_fold_cache_checkpoint': '../清洗数据/actual-loss-fold-2021-v1/checkpoint.json',
+    'pilot_checkpoint': 'candidate-cpu-baselines-20261209-v2/checkpoint.json',
+    'pilot_completion': 'candidate-cpu-baselines-20261209-v2/pilot_completion.json',
+    'pilot_logit_report': 'candidate-cpu-baselines-20261209-v2/logit_report.json',
+    'pilot_lightgbm_report': 'candidate-cpu-baselines-20261209-v2/lightgbm_report.json',
+    'pilot_price_gru_report': 'candidate-cpu-baselines-20261209-v2/price_gru_report.json',
+    'annotation_start_package_receipt': 'annotation-start-kit-20261209-v1/package_receipt.json',
 }
 
 
@@ -75,6 +83,7 @@ def build(workspace, repository):
             doc = json.loads(path.read_text())
             statuses[name] = checkpoint_status(doc, 'pipeline_complete' if name == 'pipeline_checkpoint' else 'complete')
             if name == 'pipeline_checkpoint': statuses['pipeline_active'] = doc['active']
+            if name == 'pilot_checkpoint': statuses['pilot_active_model'] = doc['active_model']
     def git(*args):
         return subprocess.check_output(['git', '-C', str(repository), *args], text=True).strip()
     index = {'schema': 'agent-private-handoff-v1', 'public_entry': str(repository / 'docs/交接/实验接手入口.md'),

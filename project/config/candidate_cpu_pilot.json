@@ -1,0 +1,33 @@
+{
+  "version": "user-authorized-candidate-cpu-pilot-20261209-v1",
+  "authorization": "user explicitly requested continuous completion of one-fold assembly and baseline preparation",
+  "scope": "OBSERVED_UNVERIFIED_development_pilot_not_formal_financial_matrix",
+  "fold": "2021",
+  "seed": 42,
+  "history_sessions": 60,
+  "pilot_cohort": {
+    "anchor_date": "2017-01-03",
+    "stocks": 100,
+    "selection": "lowest_SHA256_seed_and_stock_among_anchor_prediction_members_before_reading_outcomes",
+    "future_survival_or_complete_labels_used": false
+  },
+  "shared_inputs": ["raw_Dret_candidate", "raw_close_candidate", "log1p_volume_candidate", "log1p_amount_candidate", "observed_source_equal_weight_return_proxy", "source_valid_return_fraction", "historically_mapped_industry_return_float_candidate"],
+  "market_proxy_is_DRETM_or_certified_A_share_market": false,
+  "normalization": "median_and_standard_deviation_of_unique_observed_training_input_history_only",
+  "models": {
+    "logit": [{"C": 0.1, "max_iter": 300}, {"C": 1.0, "max_iter": 300}],
+    "lightgbm": [{"n_estimators": 80, "num_leaves": 15}, {"n_estimators": 120, "num_leaves": 31}],
+    "price_gru": [{"lr": 0.001, "epochs": 1}, {"lr": 0.0003, "epochs": 1}]
+  },
+  "batch_size": 512,
+  "CPU_threads": 2,
+  "selection_metric": "known_subset_AP_loss_5pct_on_selection_only",
+  "calibration": "shared_positive_four_bin_temperature_on_calibration_only",
+  "threshold": "F2_on_calibration_only",
+  "unknown_prediction_members_preserved": true,
+  "class_weighting": false,
+  "formal_matrix_jobs_executed": 0,
+  "formal_financial_training_allowed": false,
+  "graph_or_human_or_Qwen_certification_granted": false,
+  "GPU_allowed": false
+}
