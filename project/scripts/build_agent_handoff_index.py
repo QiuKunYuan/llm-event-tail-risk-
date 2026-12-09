@@ -89,7 +89,7 @@ def build(workspace, repository):
                            'CPU_code_and_synthetic_tests_for_real_separate_Qwen_and_anonymous_producers',
                            'information_matched_multimodal_and_native_training_adapter',
                            'actual_human_and_source_acceptance_before_claiming_real_or_formal_results'],
-             'code_sha256': sha256(Path(__file__)), 'public_release_receipt_location': 'handoff-publication-20261208.json'}
+             'code_sha256': sha256(Path(__file__)), 'public_release_receipt_location': 'latest-publication.json'}
     atomic_json(target, index)
     target.chmod(0o600)
     return index
