@@ -177,11 +177,11 @@ def write_cache(directory, identity, items, *, scope="supplied_frozen_states_not
         raise ValueError("Only explicit synthetic or externally supplied unverified scope allowed")
     if not items:
         raise ValueError("Empty frozen cache rejected; use unavailable_cache explicitly")
-    if scope == "synthetic_cpu_only" and len(items) > 8:
-        raise ValueError("Synthetic fixtures must be bounded to eight events")
     prepared = []
     keys = set()
     for item in items:
+        if scope == "synthetic_cpu_only" and len(prepared) >= 8:
+            raise ValueError("Synthetic fixtures must be bounded to eight events")
         required = {"event_id", "stock_code", "publication_date", "available_date", "body", "body_sha256",
                     "arrays", "token_range", "raw_output"}
         if set(item) != required or not is_hash(item["event_id"]) or not item["stock_code"]:
@@ -209,6 +209,8 @@ def write_cache(directory, identity, items, *, scope="supplied_frozen_states_not
                   "body_quality": 1.0, "evidence_quality": evidence, "token_identity": tokens,
                   "raw_output": item["raw_output"], "historical_version_certified": False}
         prepared.append((key, vector, fields, mask, record))
+    if not prepared:
+        raise ValueError("Empty frozen cache rejected; use unavailable_cache explicitly")
     if len({len(p[1]) for p in prepared}) != 1:
         raise ValueError("Frozen dimensions differ")
     root = new_private_directory(directory); root.chmod(0o700)

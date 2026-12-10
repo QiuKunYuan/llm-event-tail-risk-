@@ -44,6 +44,8 @@ REGISTRY = {
     'pilot_lightgbm_report': 'candidate-cpu-baselines-20261209-v2/lightgbm_report.json',
     'pilot_price_gru_report': 'candidate-cpu-baselines-20261209-v2/price_gru_report.json',
     'annotation_start_package_receipt': 'annotation-start-kit-20261209-v1/package_receipt.json',
+    'event_producer_source_preflight': 'event-producer-preflight-20261210-v1/source_preflight_summary.json',
+    'event_producer_preflight_checkpoint': 'event-producer-preflight-20261210-v1/checkpoint.json',
 }
 
 

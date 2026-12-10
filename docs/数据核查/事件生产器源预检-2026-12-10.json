@@ -1,0 +1,42 @@
+{
+  "schema": "event-producer-source-preflight-v1",
+  "scope": "full_original_anonymous_source_audit_NOT_model_inference",
+  "source_counts": {
+    "earnings": 144623,
+    "source_rows": 162294,
+    "bodies_changed_by_anonymization": 8558,
+    "lawsuit": 17671,
+    "within_event_feature_window": 142221
+  },
+  "source_pairing_and_next_session_dates_passed": true,
+  "eligible_earnings_records_for_production": 125474,
+  "event_feature_window_start": "2016-10-11",
+  "event_feature_window_end": "2024-07-24",
+  "source_outside_window_retained": true,
+  "character_diagnostics": {
+    "original": {"min": 5, "max": 384, "median": 238.0, "above_1024_characters": 0},
+    "anonymous": {"min": 5, "max": 384, "median": 238.0, "above_1024_characters": 0}
+  },
+  "character_counts_are_token_counts": false,
+  "actual_token_budget_validation_completed": false,
+  "dependencies_available": {"transformers": false, "peft": false, "tokenizers": false, "safetensors": false, "bitsandbytes": false},
+  "CUDA_available": false,
+  "local_model_artifacts_checked": false,
+  "model_inference_performed": false,
+  "real_Qwen_vectors_generated": false,
+  "producer_policy_sha256": "e91d19b3f7fcb2677fc5a6a4a03c5a99edf1e0803342f097869be9aa267968cf",
+  "source_artifacts_sha256": [
+    "109024680be7c8723359b7ceb280cf0ffe0485bc8375c8ed0bd7927b3aaac1ec",
+    "171b05d44b233ac49f1deac44d3db9fc5c1bafb4e91e59fe37bc3ba7f98bd88d",
+    "22d64eef64deac46b1f9748756b5304fcb7382f97e9cc5fed03c6b5d540a5e84",
+    "78cc732438c4e91fdbe83c1a1ffbf44a04142bfefa2608bae6d8813994db0929",
+    "96cbf273f733a4e14bb9a3b262a83ccdddf67fb60408de17cde5871edeb5ec95",
+    "b7379cf448234d15e584e078a8cb1ef1e6cde0c2b403dcdfaa4696402902f051",
+    "e91d19b3f7fcb2677fc5a6a4a03c5a99edf1e0803342f097869be9aa267968cf",
+    "eac297eab3e8dba1c71fba71cecd1794e84a3535a38a64c92106d0c124c70d23"
+  ],
+  "adapter_or_SFT_alignment_accepted": false,
+  "semantic_correctness_or_gold_certified": false,
+  "formal_financial_training_allowed": false,
+  "source_files_unchanged": true
+}
