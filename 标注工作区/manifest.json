@@ -1,0 +1,23 @@
+{
+  "version": "github-annotation-collaboration-v1",
+  "training_allowed": false,
+  "scope": "user_requested_200_42_annotation_only",
+  "workbooks": {
+    "先做_200条_A.xlsx": {
+      "rows": 200,
+      "source_original_sha256": "54396a94b9f28a0047eef1abb774818de450fc0af2aca89b9c74b2e4b2142d89",
+      "published_sha256": "c6e43f10bcc463b8c7699549fff60e9371b4c9c2030d4a0ca1b56d5dff3fc9c4",
+      "source_and_metadata_fields_unchanged": true,
+      "labels_filled": 0,
+      "changed_only_instruction_sheet": true
+    },
+    "独立试标_42条_B.xlsx": {
+      "rows": 42,
+      "source_original_sha256": "a2bdd07ad6a7be9750f69b725611af8edc987c44cf10ab3641de9627adf8a355",
+      "published_sha256": "c21c68c474d084a32690d47cb9f553a2d6ddba2c2ead9e05d2d07d2d014b1da3",
+      "source_and_metadata_fields_unchanged": true,
+      "labels_filled": 0,
+      "changed_only_instruction_sheet": true
+    }
+  }
+}

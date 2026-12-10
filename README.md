@@ -2,6 +2,12 @@
 
 邱琨原，北京理工大学两年制专业学位硕士。进展修订：**2026-12-10**。
 
+## 当前只做标注协作：不训练
+
+用户最新指出未授权任何本地训练。先前助手扩大“准备/跑通”范围而发生的CPU小跑保真实历史，不作为当前授权或验收主线；从现在暂停本地/云端模型训练和实际推理，等单独明确指令。训练入口已加前置拒绝，不能默认运行包含优化器的全套测试。
+
+**直接打开[标注工作区](标注工作区/README.md)**：200A/独立42B待标注Excel、同目录教学及一折/四折/算法通俗说明。你保存指定完成副本push后，我fetch审阅、ff-only拉取，只检查原文/编号/字段/证据，不自动训练。本次按你的明确要求只将200/42表作为GitHub上传例外；如果仓库公开，公告正文/证券代码/日期也会公开，其它全量数据、模型和预测不上传。
+
 ## Agent直接接手
 
 先读[唯一实验接手入口](docs/交接/实验接手入口.md)与[AGENTS.md](AGENTS.md)：包含目标、版本、输入/产物/回执、可运行命令、失败恢复和下一项工程。此前资料交接337项、清洗入口345项测试通过；一折与三类真实CPU开发小跑355项回归通过；最新本地生产器/真实源预检加入后369项回归通过，33项私有索引全定位。每轮实际工作同步交接，不依赖当前聊天。个人学籍/导师信息暂缓，优先用已有资料准备实验。
@@ -59,10 +65,12 @@
 
 ```bash
 # 安装研究/文稿依赖，或使用已备环境的PYTHONPATH
-python3 -m unittest discover -s project/scripts -p 'test_*.py' -v
+# 当前只做不涉及训练的文件/权限检查
+python3 -m unittest discover -s project/scripts -p 'test_model_execution_policy.py' -v
+python3 -m unittest discover -s project/scripts -p 'test_github_annotation_workspace.py' -v
 python3 project/scripts/build_labels.py --help
 python3 project/scripts/build_loss_index.py --help
-python3 project/scripts/train_research_model.py --synthetic-smoke --output-dir /private/new/smoke
+# 模型训练/推理已暂停；不要执行synthetic-smoke或候选训练入口
 python3 project/scripts/train_research_model.py --manifest /private/candidate/manifest.json --validate-only --output-dir /private/new/check
 ```
 

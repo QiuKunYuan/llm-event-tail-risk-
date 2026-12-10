@@ -194,6 +194,8 @@ def restore_checkpoint(path, model, optimizer, config, identity):
 
 def train_synthetic(contract, outdir, *, mode="full", seed=42, epochs=2, lr=.001, modality_dropout=.1,
                     resume=None, stop_after_steps=None, expert_aux=None):
+    from model_execution_policy import require_model_execution
+    require_model_execution('training')
     if contract.manifest["scope"] != "synthetic_cpu_only":
         raise ValueError("Real/candidate financial training is blocked; use --validate-only")
     if epochs < 1 or not np.isfinite(lr) or lr <= 0:

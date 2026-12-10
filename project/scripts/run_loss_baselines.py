@@ -209,6 +209,8 @@ def classifier_probabilities(model, x):
 
 
 def run_synthetic_baselines(contract, output_dir, *, families=("logit", "lightgbm"), configurations=None, seed=42):
+    from model_execution_policy import require_model_execution
+    require_model_execution('training')
     # Fail before feature extraction, preprocessing, classifier construction or optimization.
     if contract.manifest.get("scope") != "synthetic_cpu_only":
         raise ValueError("Real/unverified candidate baseline optimization is blocked")

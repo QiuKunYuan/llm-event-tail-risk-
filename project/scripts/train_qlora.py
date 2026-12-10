@@ -107,6 +107,8 @@ def main() -> None:
     parser.add_argument("--compute-dtype", choices=("bf16", "fp16"), default="bf16")
     parser.add_argument("--seed", type=int, default=20261110)
     args = parser.parse_args()
+    from model_execution_policy import require_model_execution
+    require_model_execution('training')
 
     if not torch.cuda.is_available():
         raise RuntimeError("QLoRA runner requires a CUDA GPU; use the rented GPU environment.")

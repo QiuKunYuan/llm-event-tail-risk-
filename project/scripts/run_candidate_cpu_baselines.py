@@ -69,6 +69,8 @@ def ap5(probability, labels):
 
 
 def train_gru(dataset, train, settings, cfg, path):
+    from model_execution_policy import require_model_execution
+    require_model_execution('training')
     torch.manual_seed(cfg['seed'])
     model=DisclosureModel(features=4,market_features=2,sector_features=1,event_dim=1,mode='price_only',modality_dropout=0)
     optimizer=torch.optim.Adam(model.parameters(),lr=settings['lr'],weight_decay=.0001)
@@ -133,6 +135,8 @@ def evaluate_candidate(frame,thresholds):
 
 
 def run(cache, protocol, output, *, candidate_pilot=False, resume=False, logit_numerical_retry=False):
+    from model_execution_policy import require_model_execution
+    require_model_execution('training')
     cfg=json.loads(Path(protocol).read_text());check_protocol(cfg,candidate_pilot)
     torch.set_num_threads(cfg['CPU_threads'])
     dataset=CandidateFoldDataset(cache)

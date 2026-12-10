@@ -44,6 +44,8 @@ def main() -> None:
     parser.add_argument("--max-new-tokens", type=int, default=256)
     parser.add_argument("--compute-dtype", choices=("bf16", "fp16"), default="bf16")
     args = parser.parse_args()
+    from model_execution_policy import require_model_execution
+    require_model_execution('inference')
     if args.output_dir.resolve().is_relative_to(Path(__file__).resolve().parents[2]):
         raise ValueError("Licensed extractor predictions must remain outside the repository")
     if args.output_dir.exists():

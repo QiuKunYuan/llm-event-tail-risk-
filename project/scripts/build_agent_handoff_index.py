@@ -93,19 +93,17 @@ def build(workspace, repository):
     index = {'schema': 'agent-private-handoff-v1', 'public_entry': str(repository / 'docs/交接/实验接手入口.md'),
              'git_head': git('rev-parse', 'HEAD'), 'branch': git('branch', '--show-current'),
              'working_tree_dirty': bool(git('status', '--porcelain')),
-             'priority': 'existing_candidate_experiment_preparation_personal_info_deferred',
+             'priority': 'GitHub_annotation_collaboration_only_training_paused_by_user',
+             'current_model_training_authorized': False, 'current_model_inference_authorized': False,
+             'historical_CPU_training_was_scope_error_not_permission': True,
              'selected_artifacts': records, 'checkpoint_status': statuses,
              'artifact_registry_is_explicit_not_mtime_inferred': True, 'index_is_training_approval': False,
              'raw_rows_or_credentials_included': False,
              'first_two_development_steps_saved_complete': first_two_complete,
-             'next_work': (['human_200_42_pilot_annotation_and_rule_freeze',
-                            'real_separate_Qwen_and_anonymous_producer_and_multimodal_adapter',
-                            'source_acceptance_and_larger_formal_protocol_preparation'] if first_two_complete else
-                           ['validate_current_inputs_without_rebuilding_completed_sources',
-                            'complete_candidate_price_market_sector_batches_and_baseline_preparation',
-                            'CPU_code_and_synthetic_tests_for_real_separate_Qwen_and_anonymous_producers',
-                            'information_matched_multimodal_and_native_training_adapter',
-                            'actual_human_and_source_acceptance_before_claiming_real_or_formal_results']),
+             'next_work': ['user_edits_200_A_and_independent_42_B_in_GitHub_annotation_workspace',
+                           'fetch_review_and_fast_forward_user_annotation_updates',
+                           'read_only_source_field_and_evidence_validation_then_human_review',
+                           'wait_for_separate_explicit_user_instruction_before_any_model_execution'],
              'code_sha256': sha256(Path(__file__)), 'public_release_receipt_location': 'latest-publication.json'}
     atomic_json(target, index)
     target.chmod(0o600)

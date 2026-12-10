@@ -55,6 +55,8 @@ def local_artifacts(directory):
 class LocalQwenEngine:
     profile='local_frozen_qwen3_cuda'
     def __init__(self, directory, policy):
+        from model_execution_policy import require_model_execution
+        require_model_execution('inference')
         self.model_files,self.tokenizer_files=local_artifacts(directory)
         before=fingerprints([*self.model_files.values(),*self.tokenizer_files.values()])
         import torch

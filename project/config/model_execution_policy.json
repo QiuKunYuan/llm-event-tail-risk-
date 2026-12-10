@@ -1,0 +1,10 @@
+{
+  "version": "model-execution-paused-by-user-v1",
+  "current_scope": "GitHub_annotation_materials_and_documentation_only",
+  "training_allowed": false,
+  "model_inference_allowed": false,
+  "explicit_new_user_execution_instruction": null,
+  "historical_CPU_training_was_execution_scope_error": true,
+  "preserve_historical_results_and_logs": true,
+  "allow_read_only_file_annotation_validation": true
+}
