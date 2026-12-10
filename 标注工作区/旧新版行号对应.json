@@ -1,0 +1,2016 @@
+{
+  "version": "textchecked-pilot-v2",
+  "old_package_id": "804358b2e8868d17dd93b59ad6e8ff4810d1570c6d49ff51847fd5745d04dca9",
+  "new_package_id": "2ae43aa13249951547df7889a7f7fcd1e6e058e1891454645458ab28f77b80e7",
+  "A_row_mapping": [
+    {
+      "old_excel_row": 2,
+      "record_id": "1863f47648da46cf7100",
+      "new_excel_row": 5,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 23232
+    },
+    {
+      "old_excel_row": 3,
+      "record_id": "9f32c1a9518f63aabf7a",
+      "new_excel_row": 9,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 123916
+    },
+    {
+      "old_excel_row": 4,
+      "record_id": "6cc4108991b7228b525c",
+      "new_excel_row": 13,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 72088
+    },
+    {
+      "old_excel_row": 5,
+      "record_id": "c26c39a397c810760f0a",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 63935
+    },
+    {
+      "old_excel_row": 6,
+      "record_id": "cb2d6878235ae39f13cc",
+      "new_excel_row": 16,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 80290
+    },
+    {
+      "old_excel_row": 7,
+      "record_id": "5cf0016433251158aa49",
+      "new_excel_row": 17,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 89954
+    },
+    {
+      "old_excel_row": 8,
+      "record_id": "becbc7ef6afcdd8f4fda",
+      "new_excel_row": 18,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 125419
+    },
+    {
+      "old_excel_row": 9,
+      "record_id": "a2a81c535e89f7507fc0",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 64357
+    },
+    {
+      "old_excel_row": 10,
+      "record_id": "f87246493d868a000127",
+      "new_excel_row": 28,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 122267
+    },
+    {
+      "old_excel_row": 11,
+      "record_id": "b40803b6692ff1b0bcd4",
+      "new_excel_row": 34,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 72909
+    },
+    {
+      "old_excel_row": 12,
+      "record_id": "65ad0b22dd0830b06900",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 108498
+    },
+    {
+      "old_excel_row": 13,
+      "record_id": "065352b22ceca4ff8cb9",
+      "new_excel_row": 42,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 30413
+    },
+    {
+      "old_excel_row": 14,
+      "record_id": "eb2ef6d5c0f071712ff6",
+      "new_excel_row": 48,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 24811
+    },
+    {
+      "old_excel_row": 15,
+      "record_id": "f057f77a853179a10360",
+      "new_excel_row": 55,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 30386
+    },
+    {
+      "old_excel_row": 16,
+      "record_id": "881f8d7e94cd3afbdfe9",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 3988
+    },
+    {
+      "old_excel_row": 17,
+      "record_id": "bfa13cc05f92a1463b5c",
+      "new_excel_row": 56,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 6131
+    },
+    {
+      "old_excel_row": 18,
+      "record_id": "70f1a8afc0fc0f2566ef",
+      "new_excel_row": 68,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 79149
+    },
+    {
+      "old_excel_row": 19,
+      "record_id": "3d5a93ae0837eb31007b",
+      "new_excel_row": 73,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 129377
+    },
+    {
+      "old_excel_row": 20,
+      "record_id": "6ef08cd303a1e97af838",
+      "new_excel_row": 75,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 50001
+    },
+    {
+      "old_excel_row": 21,
+      "record_id": "4338eaa734f3e1d4b6fd",
+      "new_excel_row": 78,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 82224
+    },
+    {
+      "old_excel_row": 22,
+      "record_id": "a2f1b9165fc161842860",
+      "new_excel_row": 79,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 87822
+    },
+    {
+      "old_excel_row": 23,
+      "record_id": "f6f2036bbd68a870b6b2",
+      "new_excel_row": 81,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 142452
+    },
+    {
+      "old_excel_row": 24,
+      "record_id": "1bf28ae433d257f012a2",
+      "new_excel_row": 84,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 83016
+    },
+    {
+      "old_excel_row": 25,
+      "record_id": "cc46e47903dea5e307cc",
+      "new_excel_row": 86,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 53411
+    },
+    {
+      "old_excel_row": 26,
+      "record_id": "acf4d0d68a8e04937b53",
+      "new_excel_row": 92,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 4816
+    },
+    {
+      "old_excel_row": 27,
+      "record_id": "02b5456481b0676619f3",
+      "new_excel_row": 95,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 16252
+    },
+    {
+      "old_excel_row": 28,
+      "record_id": "988560712717820296c1",
+      "new_excel_row": 96,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 88117
+    },
+    {
+      "old_excel_row": 29,
+      "record_id": "32cb0c1223c33dd8d4cf",
+      "new_excel_row": 97,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 130915
+    },
+    {
+      "old_excel_row": 30,
+      "record_id": "6c3d588427b3a9099f28",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 90577
+    },
+    {
+      "old_excel_row": 31,
+      "record_id": "2f5c8119be2d668151cc",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 4395
+    },
+    {
+      "old_excel_row": 32,
+      "record_id": "608fc757c73d03d60361",
+      "new_excel_row": 98,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 5420
+    },
+    {
+      "old_excel_row": 33,
+      "record_id": "e6996ec77eab0719fad6",
+      "new_excel_row": 99,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 118409
+    },
+    {
+      "old_excel_row": 34,
+      "record_id": "c68a9720a7869013fc4d",
+      "new_excel_row": 100,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 122865
+    },
+    {
+      "old_excel_row": 35,
+      "record_id": "e13d0074fe28ecfb7f55",
+      "new_excel_row": 101,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 63835
+    },
+    {
+      "old_excel_row": 36,
+      "record_id": "518ad829fb5ec6fd10b1",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 100251
+    },
+    {
+      "old_excel_row": 37,
+      "record_id": "221cf668893bf7d24e26",
+      "new_excel_row": 102,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 112405
+    },
+    {
+      "old_excel_row": 38,
+      "record_id": "497c61e632f11dbc9ed1",
+      "new_excel_row": 103,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 74321
+    },
+    {
+      "old_excel_row": 39,
+      "record_id": "c8c4fb5df9ba8322df1e",
+      "new_excel_row": 104,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 51511
+    },
+    {
+      "old_excel_row": 40,
+      "record_id": "7391c2654804e57004e7",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 145108
+    },
+    {
+      "old_excel_row": 41,
+      "record_id": "857a0ad259be70303d76",
+      "new_excel_row": 105,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 145901
+    },
+    {
+      "old_excel_row": 42,
+      "record_id": "70ac6896dd8d2342dfaa",
+      "new_excel_row": 106,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 73412
+    },
+    {
+      "old_excel_row": 43,
+      "record_id": "4f3d0a94c6ad62d44565",
+      "new_excel_row": 107,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 75285
+    },
+    {
+      "old_excel_row": 44,
+      "record_id": "cc10849e58386b5d265b",
+      "new_excel_row": 108,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 70162
+    },
+    {
+      "old_excel_row": 45,
+      "record_id": "ce59032729ec9611906f",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 84955
+    },
+    {
+      "old_excel_row": 46,
+      "record_id": "b2ea102c10fdfdeda57b",
+      "new_excel_row": 109,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 102578
+    },
+    {
+      "old_excel_row": 47,
+      "record_id": "4d0a704021d9edddeafd",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 97340
+    },
+    {
+      "old_excel_row": 48,
+      "record_id": "65d9744e29d69e5efcf1",
+      "new_excel_row": 110,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 11070
+    },
+    {
+      "old_excel_row": 49,
+      "record_id": "e79431ffeedfc3d3fbdc",
+      "new_excel_row": 111,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 72706
+    },
+    {
+      "old_excel_row": 50,
+      "record_id": "4a5c38c09845c070c524",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 116454
+    },
+    {
+      "old_excel_row": 51,
+      "record_id": "577447f3e0b99aee37a9",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 123220
+    },
+    {
+      "old_excel_row": 52,
+      "record_id": "dbeed4512190adb8938f",
+      "new_excel_row": 112,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 71996
+    },
+    {
+      "old_excel_row": 53,
+      "record_id": "0d39a2a97f34b18d3d17",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "unbalanced_punctuation"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 53055
+    },
+    {
+      "old_excel_row": 54,
+      "record_id": "55c6b996adc6a32ce167",
+      "new_excel_row": 113,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 67215
+    },
+    {
+      "old_excel_row": 55,
+      "record_id": "19b21bae3f0340cf1cad",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "unbalanced_punctuation"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 137686
+    },
+    {
+      "old_excel_row": 56,
+      "record_id": "e2359fae566fd65061f7",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "unbalanced_punctuation"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 62976
+    },
+    {
+      "old_excel_row": 57,
+      "record_id": "de89aa2f9725c161d4a5",
+      "new_excel_row": 114,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 95255
+    },
+    {
+      "old_excel_row": 58,
+      "record_id": "b26517305a4457feb367",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "unbalanced_punctuation"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 137102
+    },
+    {
+      "old_excel_row": 59,
+      "record_id": "907eb1f38156359e1473",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 149018
+    },
+    {
+      "old_excel_row": 60,
+      "record_id": "96671abc269bc069bd1d",
+      "new_excel_row": 115,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 131578
+    },
+    {
+      "old_excel_row": 61,
+      "record_id": "273d7e846c76634e1ea6",
+      "new_excel_row": 116,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 145353
+    },
+    {
+      "old_excel_row": 62,
+      "record_id": "f798b887dadec61ae4f4",
+      "new_excel_row": 117,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 143998
+    },
+    {
+      "old_excel_row": 63,
+      "record_id": "fdc36b21f2955d023ecb",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 118421
+    },
+    {
+      "old_excel_row": 64,
+      "record_id": "4e673b75cb0a1b86c9c4",
+      "new_excel_row": 118,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 64617
+    },
+    {
+      "old_excel_row": 65,
+      "record_id": "82922e138407a4944232",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 41992
+    },
+    {
+      "old_excel_row": 66,
+      "record_id": "32096d18ced347756cc4",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 145670
+    },
+    {
+      "old_excel_row": 67,
+      "record_id": "e0eeb97e3547181fa4e6",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 31112
+    },
+    {
+      "old_excel_row": 68,
+      "record_id": "111ee7b03030d31e6276",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 55535
+    },
+    {
+      "old_excel_row": 69,
+      "record_id": "9fd30e0d9b7278541bc4",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 33613
+    },
+    {
+      "old_excel_row": 70,
+      "record_id": "a03bb2a5f6e5d352ec03",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 46130
+    },
+    {
+      "old_excel_row": 71,
+      "record_id": "1199e243090903dcf9ac",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 7789
+    },
+    {
+      "old_excel_row": 72,
+      "record_id": "799a3fed3b37178ff333",
+      "new_excel_row": 119,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 22470
+    },
+    {
+      "old_excel_row": 73,
+      "record_id": "bee8f19316c3cbac7b61",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 108303
+    },
+    {
+      "old_excel_row": 74,
+      "record_id": "ff25677d4519721d9e48",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 38412
+    },
+    {
+      "old_excel_row": 75,
+      "record_id": "5dbefc0e6156c1ab9d12",
+      "new_excel_row": 120,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 39272
+    },
+    {
+      "old_excel_row": 76,
+      "record_id": "d3f40a95937b717959ca",
+      "new_excel_row": 121,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 56734
+    },
+    {
+      "old_excel_row": 77,
+      "record_id": "d282935bea9651a33451",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 78690
+    },
+    {
+      "old_excel_row": 78,
+      "record_id": "8aa6d4e4f038e6581e79",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 45125
+    },
+    {
+      "old_excel_row": 79,
+      "record_id": "42ef729137b4b50f840b",
+      "new_excel_row": 122,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 44839
+    },
+    {
+      "old_excel_row": 80,
+      "record_id": "701a92f9c8d9a737eb7a",
+      "new_excel_row": 123,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 41790
+    },
+    {
+      "old_excel_row": 81,
+      "record_id": "0032867653d1b3841307",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending",
+        "unbalanced_punctuation"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 90532
+    },
+    {
+      "old_excel_row": 82,
+      "record_id": "3eb975fb6a6c38656112",
+      "new_excel_row": 124,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 87095
+    },
+    {
+      "old_excel_row": 83,
+      "record_id": "f6c02b8689d3212502a8",
+      "new_excel_row": 125,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 83723
+    },
+    {
+      "old_excel_row": 84,
+      "record_id": "34a60f219e15b5ec2f97",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 104754
+    },
+    {
+      "old_excel_row": 85,
+      "record_id": "c0eeaf671fb66e156df9",
+      "new_excel_row": 126,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 67292
+    },
+    {
+      "old_excel_row": 86,
+      "record_id": "a7a4f54c558caaf5a33c",
+      "new_excel_row": 127,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 133488
+    },
+    {
+      "old_excel_row": 87,
+      "record_id": "fea6df264dc8c754fb2c",
+      "new_excel_row": 128,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 4476
+    },
+    {
+      "old_excel_row": 88,
+      "record_id": "60d3704cb7a6e4d6818e",
+      "new_excel_row": 129,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 14296
+    },
+    {
+      "old_excel_row": 89,
+      "record_id": "2bc06e3c295f8eb40141",
+      "new_excel_row": 130,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 23624
+    },
+    {
+      "old_excel_row": 90,
+      "record_id": "59d842f538ad75233a06",
+      "new_excel_row": 131,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 49041
+    },
+    {
+      "old_excel_row": 91,
+      "record_id": "f477486b173d281bcce6",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 35297
+    },
+    {
+      "old_excel_row": 92,
+      "record_id": "03ff68448127c6083563",
+      "new_excel_row": 132,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 16363
+    },
+    {
+      "old_excel_row": 93,
+      "record_id": "b699b7b08272667ee4fc",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 59146
+    },
+    {
+      "old_excel_row": 94,
+      "record_id": "c4e5e2e1fd4b0dea0be8",
+      "new_excel_row": 133,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 34635
+    },
+    {
+      "old_excel_row": 95,
+      "record_id": "274e1056ea4973c5b977",
+      "new_excel_row": 134,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 60525
+    },
+    {
+      "old_excel_row": 96,
+      "record_id": "ba42113c892c9a6e5ee4",
+      "new_excel_row": 135,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 104386
+    },
+    {
+      "old_excel_row": 97,
+      "record_id": "978ff98245a9b97bdff6",
+      "new_excel_row": 136,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 116849
+    },
+    {
+      "old_excel_row": 98,
+      "record_id": "279e717a8bec43da3b08",
+      "new_excel_row": 137,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 66651
+    },
+    {
+      "old_excel_row": 99,
+      "record_id": "ce96a639cbcec8f3f1e6",
+      "new_excel_row": 138,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 60809
+    },
+    {
+      "old_excel_row": 100,
+      "record_id": "7da9d2d9b74be953cd5b",
+      "new_excel_row": 139,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 88178
+    },
+    {
+      "old_excel_row": 101,
+      "record_id": "7914e26f9135b301d4a1",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 136724
+    },
+    {
+      "old_excel_row": 102,
+      "record_id": "2bb671514cc1790657d3",
+      "new_excel_row": 140,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 67114
+    },
+    {
+      "old_excel_row": 103,
+      "record_id": "b953bbce0e661bc98117",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 70640
+    },
+    {
+      "old_excel_row": 104,
+      "record_id": "0f624ca4ec34fe3b8c02",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 122274
+    },
+    {
+      "old_excel_row": 105,
+      "record_id": "0f1db88b5ab3ad3aef1f",
+      "new_excel_row": 141,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 140803
+    },
+    {
+      "old_excel_row": 106,
+      "record_id": "ab5caccfa4340d018d8b",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 31359
+    },
+    {
+      "old_excel_row": 107,
+      "record_id": "8b0bf7dc81b44f9c24d3",
+      "new_excel_row": 142,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 14180
+    },
+    {
+      "old_excel_row": 108,
+      "record_id": "bbe92699bcbb401a145a",
+      "new_excel_row": 143,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 22976
+    },
+    {
+      "old_excel_row": 109,
+      "record_id": "6fdec3302d19108becad",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 105419
+    },
+    {
+      "old_excel_row": 110,
+      "record_id": "aad3f1eefe72fafd62c8",
+      "new_excel_row": 144,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 112610
+    },
+    {
+      "old_excel_row": 111,
+      "record_id": "dd2f6178283aa1d6b176",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 60273
+    },
+    {
+      "old_excel_row": 112,
+      "record_id": "785eef5b94c03bc9cfc9",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 52288
+    },
+    {
+      "old_excel_row": 113,
+      "record_id": "29efab3f3389f156c2b9",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 111480
+    },
+    {
+      "old_excel_row": 114,
+      "record_id": "f220964353bbae1cbca3",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 132826
+    },
+    {
+      "old_excel_row": 115,
+      "record_id": "0636008aa4f52798e6ba",
+      "new_excel_row": 145,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 8096
+    },
+    {
+      "old_excel_row": 116,
+      "record_id": "2219a4cf18db2e20c45b",
+      "new_excel_row": 146,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 54521
+    },
+    {
+      "old_excel_row": 117,
+      "record_id": "79f64b4b55b63770c222",
+      "new_excel_row": 147,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 62424
+    },
+    {
+      "old_excel_row": 118,
+      "record_id": "8de841c7d910d6a8c83a",
+      "new_excel_row": 148,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 53059
+    },
+    {
+      "old_excel_row": 119,
+      "record_id": "01f0335bd4d03b710841",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 57527
+    },
+    {
+      "old_excel_row": 120,
+      "record_id": "4e8ab9efbde797c916ae",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 57401
+    },
+    {
+      "old_excel_row": 121,
+      "record_id": "fb6784fee4cee88c063a",
+      "new_excel_row": 149,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 63425
+    },
+    {
+      "old_excel_row": 122,
+      "record_id": "0e32bf83fd86c27d82b9",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 102434
+    },
+    {
+      "old_excel_row": 123,
+      "record_id": "01e11756618c47e62552",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 132948
+    },
+    {
+      "old_excel_row": 124,
+      "record_id": "34bc406dcf4f114865a8",
+      "new_excel_row": 150,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 13136
+    },
+    {
+      "old_excel_row": 125,
+      "record_id": "727eee67b361fe7a5cd5",
+      "new_excel_row": 151,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 141230
+    },
+    {
+      "old_excel_row": 126,
+      "record_id": "1a37576e12a1e777dbc9",
+      "new_excel_row": 152,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 77600
+    },
+    {
+      "old_excel_row": 127,
+      "record_id": "16e5098a87b87fb8a5d7",
+      "new_excel_row": 153,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 102239
+    },
+    {
+      "old_excel_row": 128,
+      "record_id": "4843a3749e996e8d0d78",
+      "new_excel_row": 154,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 10106
+    },
+    {
+      "old_excel_row": 129,
+      "record_id": "83b2744feeb5935c30cc",
+      "new_excel_row": 155,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 21772
+    },
+    {
+      "old_excel_row": 130,
+      "record_id": "c7f68a1cb148dd2cef6e",
+      "new_excel_row": 156,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 11632
+    },
+    {
+      "old_excel_row": 131,
+      "record_id": "a76af818fa4c03cb334d",
+      "new_excel_row": 157,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 27186
+    },
+    {
+      "old_excel_row": 132,
+      "record_id": "5fea5664b7e0154a4364",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 105656
+    },
+    {
+      "old_excel_row": 133,
+      "record_id": "a2f7935f4b0e991f26b9",
+      "new_excel_row": 158,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 102077
+    },
+    {
+      "old_excel_row": 134,
+      "record_id": "aeab02b31349620d3b87",
+      "new_excel_row": 159,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 29813
+    },
+    {
+      "old_excel_row": 135,
+      "record_id": "cce946958f4554a51f83",
+      "new_excel_row": 160,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 36360
+    },
+    {
+      "old_excel_row": 136,
+      "record_id": "29dab1e0a18ccb549580",
+      "new_excel_row": 161,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 46736
+    },
+    {
+      "old_excel_row": 137,
+      "record_id": "0d84d6dabe719992d54d",
+      "new_excel_row": 162,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 61423
+    },
+    {
+      "old_excel_row": 138,
+      "record_id": "8b77cc8146bb11ec579c",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 104711
+    },
+    {
+      "old_excel_row": 139,
+      "record_id": "6519ada6b20cfe094eff",
+      "new_excel_row": 163,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 88427
+    },
+    {
+      "old_excel_row": 140,
+      "record_id": "325f01e7153c2a851b6c",
+      "new_excel_row": 164,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 107908
+    },
+    {
+      "old_excel_row": 141,
+      "record_id": "1b50a563df3ad963ba80",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 141127
+    },
+    {
+      "old_excel_row": 142,
+      "record_id": "2fbe5ac98a154c294014",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 57830
+    },
+    {
+      "old_excel_row": 143,
+      "record_id": "36b1154a67a7c5bcbb19",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 143709
+    },
+    {
+      "old_excel_row": 144,
+      "record_id": "d8dbb628cf0da45853e3",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 66021
+    },
+    {
+      "old_excel_row": 145,
+      "record_id": "c6d1bb6774e73c352e66",
+      "new_excel_row": 165,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 47062
+    },
+    {
+      "old_excel_row": 146,
+      "record_id": "e35fcdd84c86a6f2ebe8",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 92268
+    },
+    {
+      "old_excel_row": 147,
+      "record_id": "c161727925af35a45f84",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 48960
+    },
+    {
+      "old_excel_row": 148,
+      "record_id": "2528da0903c158842455",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 83775
+    },
+    {
+      "old_excel_row": 149,
+      "record_id": "bba571109a9e976f0bfa",
+      "new_excel_row": 166,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 56511
+    },
+    {
+      "old_excel_row": 150,
+      "record_id": "57acd90812a5489b2f84",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 2896
+    },
+    {
+      "old_excel_row": 151,
+      "record_id": "1f74e77fb2d2303b84c5",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 63098
+    },
+    {
+      "old_excel_row": 152,
+      "record_id": "c0a971bcdef3607e0e59",
+      "new_excel_row": 167,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 77743
+    },
+    {
+      "old_excel_row": 153,
+      "record_id": "51a67b70e043473b9d62",
+      "new_excel_row": 168,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 88181
+    },
+    {
+      "old_excel_row": 154,
+      "record_id": "4add23cff68879b53713",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending",
+        "unbalanced_punctuation"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 119204
+    },
+    {
+      "old_excel_row": 155,
+      "record_id": "fe412b82b503355c78f9",
+      "new_excel_row": 169,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 143776
+    },
+    {
+      "old_excel_row": 156,
+      "record_id": "6b4e01946e79f6b08886",
+      "new_excel_row": 170,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 125260
+    },
+    {
+      "old_excel_row": 157,
+      "record_id": "d7869485ca2248179274",
+      "new_excel_row": 171,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 92623
+    },
+    {
+      "old_excel_row": 158,
+      "record_id": "db4e243e9110d75ba2d6",
+      "new_excel_row": 172,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 86670
+    },
+    {
+      "old_excel_row": 159,
+      "record_id": "33fa7e900b88c0514b12",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 49879
+    },
+    {
+      "old_excel_row": 160,
+      "record_id": "d9231ec7d035ff6ef4ff",
+      "new_excel_row": 173,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 8650
+    },
+    {
+      "old_excel_row": 161,
+      "record_id": "0550f06463a7692ca8fd",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending",
+        "unbalanced_punctuation"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 33947
+    },
+    {
+      "old_excel_row": 162,
+      "record_id": "cde75f063bf50df40220",
+      "new_excel_row": 174,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 12000
+    },
+    {
+      "old_excel_row": 163,
+      "record_id": "4fa39e3d87ef345145fa",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 21633
+    },
+    {
+      "old_excel_row": 164,
+      "record_id": "b739ac1546925ae2c78a",
+      "new_excel_row": 175,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 41924
+    },
+    {
+      "old_excel_row": 165,
+      "record_id": "5ae340057cd397efda32",
+      "new_excel_row": 176,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 36471
+    },
+    {
+      "old_excel_row": 166,
+      "record_id": "b81cd99395dc1c67230b",
+      "new_excel_row": 177,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 129143
+    },
+    {
+      "old_excel_row": 167,
+      "record_id": "5736c45521b0546ac257",
+      "new_excel_row": 178,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 53309
+    },
+    {
+      "old_excel_row": 168,
+      "record_id": "00d499fd1a6c2422c715",
+      "new_excel_row": 179,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 44270
+    },
+    {
+      "old_excel_row": 169,
+      "record_id": "a68eb7dd22b6c8149de6",
+      "new_excel_row": 180,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 28617
+    },
+    {
+      "old_excel_row": 170,
+      "record_id": "8448f661dfaa8e8096f0",
+      "new_excel_row": 181,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 74520
+    },
+    {
+      "old_excel_row": 171,
+      "record_id": "27b51fab6eb47ec040ae",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 90873
+    },
+    {
+      "old_excel_row": 172,
+      "record_id": "d0c3526c1746b252ba7e",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 89189
+    },
+    {
+      "old_excel_row": 173,
+      "record_id": "784b303af0ffdc93595b",
+      "new_excel_row": 182,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 529
+    },
+    {
+      "old_excel_row": 174,
+      "record_id": "ac6175b25915e4ada30c",
+      "new_excel_row": 183,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 7514
+    },
+    {
+      "old_excel_row": 175,
+      "record_id": "40ec92bd076e5d8e9e3b",
+      "new_excel_row": 184,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 90354
+    },
+    {
+      "old_excel_row": 176,
+      "record_id": "995bb62025a3844c750b",
+      "new_excel_row": 185,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 115079
+    },
+    {
+      "old_excel_row": 177,
+      "record_id": "b8bd69ef563106e46ec0",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 50489
+    },
+    {
+      "old_excel_row": 178,
+      "record_id": "90542a44ecf3c8335e47",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 18736
+    },
+    {
+      "old_excel_row": 179,
+      "record_id": "65976bc3577bc52113ea",
+      "new_excel_row": 186,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 74461
+    },
+    {
+      "old_excel_row": 180,
+      "record_id": "1aa1b1daa9ea32afbdd3",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 110392
+    },
+    {
+      "old_excel_row": 181,
+      "record_id": "04b7252265f41efbe781",
+      "new_excel_row": 187,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 121646
+    },
+    {
+      "old_excel_row": 182,
+      "record_id": "b55f01603f28e4a74af8",
+      "new_excel_row": 188,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 144502
+    },
+    {
+      "old_excel_row": 183,
+      "record_id": "92947434844122d821ce",
+      "new_excel_row": 189,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 153522
+    },
+    {
+      "old_excel_row": 184,
+      "record_id": "234026bb047cf7d9cac1",
+      "new_excel_row": 190,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 137255
+    },
+    {
+      "old_excel_row": 185,
+      "record_id": "4bac48eb1fa45f10d6d3",
+      "new_excel_row": 191,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 142466
+    },
+    {
+      "old_excel_row": 186,
+      "record_id": "624a3f51c9c6c8d51169",
+      "new_excel_row": 192,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 27529
+    },
+    {
+      "old_excel_row": 187,
+      "record_id": "e2482b6eba86de8bef62",
+      "new_excel_row": 193,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 81384
+    },
+    {
+      "old_excel_row": 188,
+      "record_id": "182f7c756f11bc189590",
+      "new_excel_row": 194,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 118790
+    },
+    {
+      "old_excel_row": 189,
+      "record_id": "1758b62be2daa36f5dc5",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 129416
+    },
+    {
+      "old_excel_row": 190,
+      "record_id": "487b7087a1c9420e1b51",
+      "new_excel_row": 195,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 138684
+    },
+    {
+      "old_excel_row": 191,
+      "record_id": "4f8c948d74cb646eb12d",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 148944
+    },
+    {
+      "old_excel_row": 192,
+      "record_id": "152e1e28dafb7e48f2d8",
+      "new_excel_row": 196,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 1599
+    },
+    {
+      "old_excel_row": 193,
+      "record_id": "e6d0c967ef5221b0b782",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 22669
+    },
+    {
+      "old_excel_row": 194,
+      "record_id": "c3c24bd6f4840722f914",
+      "new_excel_row": 197,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 110802
+    },
+    {
+      "old_excel_row": 195,
+      "record_id": "0942813f042612e799ee",
+      "new_excel_row": 198,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 94908
+    },
+    {
+      "old_excel_row": 196,
+      "record_id": "61478623653cf98ce89f",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 71285
+    },
+    {
+      "old_excel_row": 197,
+      "record_id": "6efc0dc679332646904d",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 10832
+    },
+    {
+      "old_excel_row": 198,
+      "record_id": "98579bcec172ae2fa908",
+      "new_excel_row": 199,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 13670
+    },
+    {
+      "old_excel_row": 199,
+      "record_id": "2438ceb5f3ddd57558af",
+      "new_excel_row": 200,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 1961
+    },
+    {
+      "old_excel_row": 200,
+      "record_id": "c02a3dec0d3d2bab42d8",
+      "new_excel_row": 201,
+      "status": "retained_source_unchanged",
+      "source_flags": [],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 68274
+    },
+    {
+      "old_excel_row": 201,
+      "record_id": "820a4445bb760dc12f7d",
+      "new_excel_row": null,
+      "status": "removed_from_pilot_source_text_flagged",
+      "source_flags": [
+        "source_near_500_byte_boundary",
+        "unfinished_or_unpunctuated_source_ending"
+      ],
+      "source_workbook": "RESSET_EARPREANNCMT_1.xlsx",
+      "source_row": 133309
+    }
+  ],
+  "migration_policy": "only_identical_record_id_and_source_text; replaced rows never carry labels"
+}

@@ -46,6 +46,9 @@ REGISTRY = {
     'annotation_start_package_receipt': 'annotation-start-kit-20261209-v1/package_receipt.json',
     'event_producer_source_preflight': 'event-producer-preflight-20261210-v1/source_preflight_summary.json',
     'event_producer_preflight_checkpoint': 'event-producer-preflight-20261210-v1/checkpoint.json',
+    'current_annotation_text_source_audit': 'annotation-text-audit-20261210-v1/private_text_audit.json',
+    'current_annotation_revision_report': 'annotation-pack-textchecked-v2-20261210/text_revision_report.json',
+    'current_annotation_sampling_report': 'annotation-pack-textchecked-v2-20261210/sampling_report.json',
 }
 
 

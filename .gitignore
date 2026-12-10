@@ -5,6 +5,11 @@
 !标注工作区/独立试标_42条_B.xlsx
 !标注工作区/已标注_200条_A.xlsx
 !标注工作区/已标注_42条_B.xlsx
+# Revised pilot with original-XML text screening; do not allow arbitrary XLSX data.
+!标注工作区/先做_200条_A_正文核查v2.xlsx
+!标注工作区/独立试标_42条_B_正文核查v2.xlsx
+!标注工作区/已标注_200条_A_正文核查v2.xlsx
+!标注工作区/已标注_42条_B_正文核查v2.xlsx
 *.zip
 # Reviewed 20-file proposal source bundle only; licensed/raw archives stay ignored.
 !docs/开题报告/北理工专硕/开题报告-邱琨原-LaTeX源码.zip

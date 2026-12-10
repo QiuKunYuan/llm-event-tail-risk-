@@ -1,6 +1,8 @@
 """Small, macro-free XLSX annotation workbooks using only the standard library."""
 from html import escape
 import re
+import math
+import unicodedata
 from pathlib import PurePosixPath
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile, ZIP_DEFLATED
@@ -36,7 +38,13 @@ def xml_text(value):
     return escape(text).replace("\r", "&#13;")
 
 
-def write_workbook(path, sheets, editable=None, dropdowns=None):
+def text_row_height(text, width=78):
+    lines=str(text).replace('\r\n','\n').replace('\r','\n').split('\n')
+    wrapped=sum(max(1,math.ceil(sum(2 if unicodedata.east_asian_width(c) in ('W','F') else 4 if c=='\t' else 1 for c in line)/width)) for line in lines)
+    return min(409.5,max(96.,wrapped*15.+18.))
+
+
+def write_workbook(path, sheets, editable=None, dropdowns=None, adaptive_rows=False):
     """Rows are strings, even stock codes and text beginning with '='."""
     if path.exists():
         raise FileExistsError(path)
@@ -53,7 +61,8 @@ def write_workbook(path, sheets, editable=None, dropdowns=None):
             for c, value in enumerate(values, 1):
                 style = 2 if r == 1 else 1 if c - 1 in editable.get(name, set()) else 0
                 entries.append(f'<c r="{letters(c)}{r}" s="{style}" t="inlineStr"><is><t xml:space="preserve">{xml_text(value)}</t></is></c>')
-            height = ' ht="96" customHeight="1"' if name == "待标注" and r > 1 else ""
+            height = (f' ht="{text_row_height(values[1]) if adaptive_rows and len(values)>1 else 96}" customHeight="1"'
+                      if name == "待标注" and r > 1 else "")
             cells.append(f'<row r="{r}"{height}>' + "".join(entries) + '</row>')
         validations = []
         for c, options in dropdowns.get(name, {}).items():

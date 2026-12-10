@@ -1,0 +1,30 @@
+{
+  "version": "github-textchecked-annotation-v2",
+  "old_package_id": "804358b2e8868d17dd93b59ad6e8ff4810d1570c6d49ff51847fd5745d04dca9",
+  "package_id": "2ae43aa13249951547df7889a7f7fcd1e6e058e1891454645458ab28f77b80e7",
+  "source_original_XML_matched": true,
+  "original_main_1500_and_double_300_unchanged": true,
+  "pilot_size": 200,
+  "double_overlap": 42,
+  "old_A_retained": 128,
+  "old_A_replaced": 72,
+  "old_B_flagged": 12,
+  "source_texts_not_rewritten": true,
+  "full_announcement_PDF_completeness_certified": false,
+  "remaining_1300_258_ready": false,
+  "training_allowed": false,
+  "workbooks": {
+    "先做_200条_A_正文核查v2.xlsx": {
+      "rows": 200,
+      "sha256": "848a8e5886714e24ad8e03596be8475dbb9f4da758f73b0e0717b4d0fa23102f",
+      "labels_filled": 0,
+      "source_fields_and_package_metadata_unchanged": true
+    },
+    "独立试标_42条_B_正文核查v2.xlsx": {
+      "rows": 42,
+      "sha256": "de8537bbd31a5ad798ee386d120a18cee37b4d723570d0fd78af56195db53e09",
+      "labels_filled": 0,
+      "source_fields_and_package_metadata_unchanged": true
+    }
+  }
+}
