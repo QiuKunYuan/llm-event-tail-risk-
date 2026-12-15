@@ -1,0 +1,32 @@
+{
+  "version": "user-confirmed-A-pilot-resolution-v1",
+  "rules_version": "annotation-rules-A-v1-2026-12-15",
+  "rules_sha256": "1ded0b8a35c8fdd7f930f9124f2f53edaa96e649383b2ff9132223aaa66f59ea",
+  "package_id": "2ae43aa13249951547df7889a7f7fcd1e6e058e1891454645458ab28f77b80e7",
+  "workbooks": {
+    "A": {
+      "file": "已标注_200条_A_正文核查v2.xlsx",
+      "rows": 200,
+      "sha256": "14879f6fdb4da4ae59a5af3ce20e8a151f9421c51d3afa2949d46332f132e582"
+    },
+    "B": {
+      "file": "已标注_42条_B_正文核查v2.xlsx",
+      "rows": 42,
+      "sha256": "e458c42e1607287b8779a304ca97e320489d5c0d3112f5568f3bae40a78844ca"
+    }
+  },
+  "A_annotation_cells_changed": 0,
+  "B_direction_cells_changed": 5,
+  "B_resolution_notes_changed": 5,
+  "source_and_evidence_cells_changed": 0,
+  "shared_guide_rows_identical": true,
+  "source_full_announcement_PDF_verified": false,
+  "post_resolution_equal_direction_pairs": 42,
+  "post_resolution_total_pairs": 42,
+  "post_resolution_comparison_is_not_independent_human_agreement": true,
+  "A_low_confidence_requires_review": 31,
+  "human_gold_approved": 0,
+  "training_executed": false,
+  "model_inference_executed": false,
+  "remaining_1300_258_ready": false
+}

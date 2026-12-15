@@ -49,6 +49,8 @@ REGISTRY = {
     'current_annotation_text_source_audit': 'annotation-text-audit-20261210-v1/private_text_audit.json',
     'current_annotation_revision_report': 'annotation-pack-textchecked-v2-20261210/text_revision_report.json',
     'current_annotation_sampling_report': 'annotation-pack-textchecked-v2-20261210/sampling_report.json',
+    'current_uploaded_annotation_review': 'annotation-upload-review-20261215-v2/review_report.json',
+    'current_annotation_user_resolution': 'annotation-pilot-resolution-20261215-v1/resolution_report.json',
 }
 
 
@@ -91,6 +93,22 @@ def build(workspace, repository):
             if name == 'pilot_checkpoint': statuses['pilot_active_model'] = doc['active_model']
     first_two_complete = all(statuses.get(k, '').startswith('saved_complete') for k in
                              ('full_fold_cache_checkpoint', 'pilot_checkpoint'))
+    upload_review_located = any(r['name'] == 'current_uploaded_annotation_review' and
+                                r['status'] == 'located' for r in records)
+    next_work = (['read_saved_local_upload_review_not_a_new_GitHub_pull',
+                  'human_compare_current_A_B_submissions_without_certifying_independence',
+                  'unify_five_no_baseline_cases_and_version_shared_rules_without_automatic_Gold_approval']
+                 if upload_review_located else
+                 ['user_edits_200_A_and_independent_42_B_in_GitHub_annotation_workspace',
+                  'fetch_review_and_fast_forward_user_annotation_updates',
+                  'read_only_source_field_and_evidence_validation_then_human_review'])
+    user_resolution_located = any(r['name'] == 'current_annotation_user_resolution' and
+                                  r['status'] == 'located' for r in records)
+    if user_resolution_located:
+        next_work = ['read_user_confirmed_five_row_resolution_and_shared_A_rules',
+                     'human_review_remaining_low_confidence_without_automatic_Gold_approval',
+                     'resolve_remaining_source_completeness_before_extending_annotation']
+    next_work.append('wait_for_separate_explicit_user_instruction_before_any_model_execution')
     def git(*args):
         return subprocess.check_output(['git', '-C', str(repository), *args], text=True).strip()
     index = {'schema': 'agent-private-handoff-v1', 'public_entry': str(repository / 'docs/交接/实验接手入口.md'),
@@ -103,10 +121,10 @@ def build(workspace, repository):
              'artifact_registry_is_explicit_not_mtime_inferred': True, 'index_is_training_approval': False,
              'raw_rows_or_credentials_included': False,
              'first_two_development_steps_saved_complete': first_two_complete,
-             'next_work': ['user_edits_200_A_and_independent_42_B_in_GitHub_annotation_workspace',
-                           'fetch_review_and_fast_forward_user_annotation_updates',
-                           'read_only_source_field_and_evidence_validation_then_human_review',
-                           'wait_for_separate_explicit_user_instruction_before_any_model_execution'],
+             'uploaded_annotation_review_receipt_located': upload_review_located,
+             'user_resolution_receipt_located': user_resolution_located,
+             'uploaded_receipt_location_is_human_review_approval': False,
+             'next_work': next_work,
              'code_sha256': sha256(Path(__file__)), 'public_release_receipt_location': 'latest-publication.json'}
     atomic_json(target, index)
     target.chmod(0o600)

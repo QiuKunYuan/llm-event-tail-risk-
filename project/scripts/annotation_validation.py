@@ -28,7 +28,9 @@ def unique_rows(rows):
 
 
 def source_matches(row, original):
-    return all(row.get(k, "") == original.get(k, "") for k in SOURCE_FIELDS)
+    return all(canonical_newlines(row.get(k, "")) == canonical_newlines(original.get(k, ""))
+               if k == "forecast_text" else row.get(k, "") == original.get(k, "")
+               for k in SOURCE_FIELDS)
 
 
 def temporal_split(publication):
