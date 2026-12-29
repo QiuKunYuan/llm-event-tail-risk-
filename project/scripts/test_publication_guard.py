@@ -10,7 +10,7 @@ class PublicationTests(unittest.TestCase):
         for path in ['.thesis-validation/manifest.json','训练实验记录/record.json','data/raw/panel.csv','project/outputs/model.json','project/scripts/weights.npy','标注工作区/全量1500.xlsx','other.zip']:
             with self.assertRaises(ValueError,msg=path):check_path(path,b'fixture',{path})
     def test_existing_empty_placeholder_is_not_private_data(self):
-        check_path('project/outputs/.gitkeep',b'',{'project/outputs/.gitkeep'})
+        check_path('project/outputs/.gitkeep',b'',{'project/outputs/.gitkeep'});check_path('project/outputs/.gitkeep',b'\n',{'project/outputs/.gitkeep'})
         with self.assertRaises(ValueError):check_path('project/outputs/.gitkeep',b'private payload',{'project/outputs/.gitkeep'})
     def test_local_authorization_never_published(self):
         with self.assertRaises(ValueError):check_path('project/config/model_execution_policy.json',b'{"training_allowed":true}')

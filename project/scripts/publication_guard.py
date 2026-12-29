@@ -14,7 +14,7 @@ PRIVATE_LABEL=re.compile(r'\b(?:B145|B190|B215|B239|A696|A982|A1112|A1221)\b')
 
 def check_path(path,content,tracked=(),historical=False):
     p=Path(path)
-    if str(p)=='project/outputs/.gitkeep' and not content and str(p) in tracked:return
+    if str(p)=='project/outputs/.gitkeep' and not content.strip() and str(p) in tracked:return
     if p.is_absolute() or '..' in p.parts or any(x in {'.git','.ssh','.aliyun','.ossutil','credentials'} for x in p.parts) or str(p).startswith(PRIVATE_PREFIX):raise ValueError('Private/external release path')
     if str(p)=='project/config/model_execution_policy.json':
         if historical:
