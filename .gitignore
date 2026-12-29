@@ -37,6 +37,21 @@ node_modules/
 *.npz
 wandb/
 
+# Local execution permission is not inherited by a public clone.
+/project/config/model_execution_policy.json
+/.thesis-validation/
+/训练实验记录/
+/清洗数据/
+/论文/
+/本地内容检查_*/
+*.npy
+*.sqlite
+*.sqlite3
+*.joblib
+*.jsonl
+*.log
+*.deb
+
 # 临时文件
 *.tmp
 ~$*

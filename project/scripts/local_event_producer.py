@@ -15,8 +15,8 @@ from pathlib import Path
 
 import numpy as np
 from build_fold_index import certified_calendar
-from build_sft_dataset import SYSTEM_PROMPT
-from event_producer_sources import paired_sources, validate_policy, feature_window, preflight
+from build_sft_dataset import SYSTEM_PROMPT, system_prompt
+from event_producer_sources import paired_sources, validate_policy, feature_window, preflight, with_source_quality
 from event_producer_tokens import tokenize_body, TokenPolicyUnavailable
 from frozen_event_cache_io import (atomic_json, artifact_identity, digest_json, load_cache,
                                    write_cache)
@@ -54,10 +54,21 @@ def local_artifacts(directory):
 
 class LocalQwenEngine:
     profile='local_frozen_qwen3_cuda'
-    def __init__(self, directory, policy):
+    def __init__(self, directory, policy, rules=None, adapter_directory=None, adapter_binding_path=None):
         from model_execution_policy import require_model_execution
         require_model_execution('inference')
         self.model_files,self.tokenizer_files=local_artifacts(directory)
+        self.base_model_files=dict(self.model_files)
+        if adapter_directory is not None:
+            if policy['adapter_supported_in_this_version'] is not True or rules is None or adapter_binding_path is None:
+                raise ValueError('Adapter requires v2 policy, shared rules and an explicit artifact binding')
+            from extraction_runtime_contract import validate_adapter_binding
+            adapter_files=validate_adapter_binding(adapter_directory,adapter_binding_path,self.base_model_files,
+                                                   self.tokenizer_files,policy,rules)
+            self.model_files.update({'adapter::'+name:path for name,path in adapter_files.items()})
+            self.model_files['adapter::binding']=Path(adapter_binding_path)
+        elif adapter_binding_path is not None:
+            raise ValueError('Adapter binding supplied without an adapter')
         before=fingerprints([*self.model_files.values(),*self.tokenizer_files.values()])
         import torch
         if not torch.cuda.is_available():raise RuntimeError('Actual CUDA device required; no CPU 8B fallback or rental')
@@ -71,6 +82,9 @@ class LocalQwenEngine:
         self.model=AutoModelForCausalLM.from_pretrained(str(directory),local_files_only=True,trust_remote_code=False,
             use_safetensors=True,torch_dtype=dtype,device_map={'':0},quantization_config=BitsAndBytesConfig(
                 load_in_4bit=True,bnb_4bit_quant_type='nf4',bnb_4bit_use_double_quant=True,bnb_4bit_compute_dtype=dtype))
+        if adapter_directory is not None:
+            from peft import PeftModel
+            self.model=PeftModel.from_pretrained(self.model,str(adapter_directory),is_trainable=False,local_files_only=True)
         self.model.eval();self.policy=policy
         unchanged(before)
         self.runtime={'profile':self.profile,'torch':torch.__version__,'transformers':transformers.__version__,
@@ -101,7 +115,7 @@ def chunks(iterator,size):
 
 
 def execute_shards(pairs, engine, policy, output_dir, *, variant, source_identity,
-                   scope='candidate_local_frozen_inference', resume=False, stop_after_shards=None):
+                   scope='candidate_local_frozen_inference', resume=False, stop_after_shards=None, rules=None):
     validate_policy(policy)
     if variant not in ('original','anonymous'):raise ValueError('Original and anonymous need separate cache namespaces')
     if scope not in ('candidate_local_frozen_inference','synthetic_cpu_only'):raise ValueError('Unsupported inference scope')
@@ -114,7 +128,7 @@ def execute_shards(pairs, engine, policy, output_dir, *, variant, source_identit
         state=json.loads((out/'checkpoint.json').read_text())
     else:
         out=new_private_directory(out);out.chmod(0o700);state=None
-    resolved={'policy':policy,'system_prompt':SYSTEM_PROMPT,'chat_template':engine.tokenizer.chat_template,
+    resolved={'policy':policy,'system_prompt':system_prompt(rules),'chat_template':engine.tokenizer.chat_template,
               'runtime':engine.runtime,'source_kind':'earnings_only','producer_code_sha256':sha256(Path(__file__)),
               'token_code_sha256':sha256(Path(__file__).with_name('event_producer_tokens.py')),
               'interchange_code_sha256':sha256(Path(__file__).with_name('frozen_event_cache_io.py'))}
@@ -163,8 +177,9 @@ def execute_shards(pairs, engine, policy, output_dir, *, variant, source_identit
             reason=None
             if pair['kind']!='earnings':reason='native_lawsuit_retained_not_earnings_direction_task'
             elif not start<=source['available_date']<=end:reason='outside_feature_window_source_retained'
+            elif pair.get('source_unavailable_reason'):reason=pair['source_unavailable_reason']
             if reason is None:
-                try:arrays,token_range=tokenize_body(engine.tokenizer,source['body'],policy)
+                try:arrays,token_range=tokenize_body(engine.tokenizer,source['body'],policy,rules=rules)
                 except TokenPolicyUnavailable as exc:reason=str(exc)
             if reason is None:
                 record['body_vector_available']=True;record['unavailable_reason']=None
@@ -205,18 +220,36 @@ def main():
     for name in ('original','anonymous','bindings','calendar','policy','output-dir'):p.add_argument('--'+name,type=Path,required=True)
     p.add_argument('--local-model-dir',type=Path);p.add_argument('--variant',choices=('original','anonymous'),default='original')
     p.add_argument('--run-local-inference',action='store_true');p.add_argument('--resume',action='store_true')
+    p.add_argument('--rules',type=Path);p.add_argument('--adapter-dir',type=Path);p.add_argument('--adapter-binding',type=Path)
+    p.add_argument('--source-quality-ledger',type=Path)
     a=p.parse_args()
+    rules=json.loads(a.rules.read_text()) if a.rules else None
+    system_prompt(rules)
     if not a.run_local_inference:
         if a.resume:raise ValueError('Preflight creates a new receipt; it does not resume inference')
         report=preflight(a.original,a.anonymous,a.bindings,a.calendar,a.policy,a.output_dir)
+        if a.source_quality_ledger:
+            protected=fingerprints([a.original,a.anonymous,a.bindings,a.calendar,a.source_quality_ledger])
+            sessions=certified_calendar(json.loads(a.calendar.read_text()))
+            pairs=with_source_quality(paired_sources(a.original,a.anonymous,a.bindings,sessions),a.source_quality_ledger)
+            total=unavailable=0
+            for pair in pairs:
+                total+=1;unavailable+=bool(pair.get('source_unavailable_reason'))
+            unchanged(protected)
+            atomic_json(a.output_dir/'source_quality_preflight.json',{'complete':True,'source_pairs':total,
+                'source_quality_unavailable':unavailable,'input_sha256':protected,'models_executed':False})
         print(json.dumps(report,ensure_ascii=False,indent=2));return
     if a.local_model_dir is None:raise ValueError('Explicit existing local model directory required; no download')
     policy=validate_policy(json.loads(a.policy.read_text()));sessions=certified_calendar(json.loads(a.calendar.read_text()))
     sources=fingerprints([a.original,a.anonymous,a.bindings,a.calendar,a.policy])
-    engine=LocalQwenEngine(a.local_model_dir,policy)
+    if a.rules:sources.update(fingerprints([a.rules]))
+    engine=LocalQwenEngine(a.local_model_dir,policy,rules=rules,adapter_directory=a.adapter_dir,adapter_binding_path=a.adapter_binding)
     pairs=paired_sources(a.original,a.anonymous,a.bindings,sessions)
+    if a.source_quality_ledger:
+        sources.update(fingerprints([a.source_quality_ledger]))
+        pairs=with_source_quality(pairs,a.source_quality_ledger)
     source_identity={'sources_sha256':sources,'event_feature_window':feature_window(policy,sessions)}
-    state=execute_shards(pairs,engine,policy,a.output_dir,variant=a.variant,source_identity=source_identity,resume=a.resume)
+    state=execute_shards(pairs,engine,policy,a.output_dir,variant=a.variant,source_identity=source_identity,resume=a.resume,rules=rules)
     unchanged(sources)
     print(json.dumps({k:v for k,v in state.items() if k not in ('completed_shards','attempts')},indent=2))
 

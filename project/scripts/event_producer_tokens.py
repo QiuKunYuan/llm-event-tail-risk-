@@ -7,7 +7,7 @@ compatible. Real adapters remain blocked until that alignment is implemented.
 """
 import numpy as np
 
-from build_sft_dataset import SYSTEM_PROMPT, user_prompt
+from build_sft_dataset import SYSTEM_PROMPT, system_prompt, user_prompt
 from event_producer_sources import validate_policy
 
 
@@ -15,13 +15,14 @@ class TokenPolicyUnavailable(ValueError):
     pass
 
 
-def tokenize_body(tokenizer, body, policy):
+def tokenize_body(tokenizer, body, policy, rules=None):
     validate_policy(policy)
     if not getattr(tokenizer,'is_fast',False):raise TokenPolicyUnavailable('fast_offset_tokenizer_required')
     if not isinstance(body,str) or not body.strip():raise TokenPolicyUnavailable('empty_source_body')
     if any(s and s in body for s in getattr(tokenizer,'all_special_tokens',())):
         raise TokenPolicyUnavailable('source_contains_reserved_chat_token')
-    messages=[{'role':'system','content':SYSTEM_PROMPT},{'role':'user','content':user_prompt(body)}]
+    prompt_system=system_prompt(rules)
+    messages=[{'role':'system','content':prompt_system},{'role':'user','content':user_prompt(body)}]
     try:
         prompt=tokenizer.apply_chat_template(messages,tokenize=False,add_generation_prompt=True,enable_thinking=False)
     except TypeError as exc:raise TokenPolicyUnavailable('chat_template_requires_thinking_control') from exc
@@ -52,7 +53,7 @@ def tokenize_body(tokenizer, body, policy):
     ids=np.concatenate([p[0] for p in encoded]);roles=np.full(prompt_length,'wrapper',dtype='U9')
     # Prefix system text is already excluded even when tokenizer offsets cross a
     # system/wrapper boundary. Mark only unambiguously inside-system prefix tokens.
-    system_start=prompt.find(SYSTEM_PROMPT,0,start);system_end=system_start+len(SYSTEM_PROMPT)
+    system_start=prompt.find(prompt_system,0,start);system_end=system_start+len(prompt_system)
     if system_start>=0:
         for i,(left,right) in enumerate(encoded[0][1]):
             if system_start<=left<right<=system_end:roles[i]='system'
@@ -61,3 +62,40 @@ def tokenize_body(tokenizer, body, policy):
     arrays={'input_ids':ids,'attention_mask':np.ones(prompt_length,bool),'token_roles':roles,'body_offsets':offsets}
     token_range={'start':left,'end':right,'char_start':0,'char_end':len(body),'prompt_length':prompt_length}
     return arrays,token_range
+
+
+def tokenize_supervised(tokenizer, body, target, policy, rules=None):
+    """Use the same isolated prompt ids as production; supervise completion only."""
+    import json
+    from annotation_validation import label_value
+    if type(target) is not dict or set(target) != {'direction', 'causes', 'evidence'}:
+        raise TokenPolicyUnavailable('exact_supervised_target_schema_required')
+    label_value({'forecast_text': body, 'direction': target['direction'],
+                 'causes_json': json.dumps(target['causes'], ensure_ascii=False),
+                 'evidence_json': json.dumps(target['evidence'], ensure_ascii=False)})
+    arrays, token_range = tokenize_body(tokenizer, body, policy, rules=rules)
+    messages = [{'role': 'system', 'content': system_prompt(rules)},
+                {'role': 'user', 'content': user_prompt(body)}]
+    answer = json.dumps(target, ensure_ascii=False, separators=(',', ':'))
+    prefix = tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True, enable_thinking=False)
+    full = tokenizer.apply_chat_template(messages + [{'role': 'assistant', 'content': answer}],
+                                         tokenize=False, add_generation_prompt=False, enable_thinking=False)
+    if not isinstance(full, str) or not full.startswith(prefix):
+        raise TokenPolicyUnavailable('supervised_chat_prefix_changed')
+    tail = full[len(prefix):]
+    if answer not in tail:
+        raise TokenPolicyUnavailable('supervised_answer_not_preserved')
+    encoded = tokenizer(tail, add_special_tokens=False, return_offsets_mapping=True)
+    tail_ids = np.asarray(encoded['input_ids'], dtype='int64')
+    if tail_ids.ndim != 1 or not len(tail_ids) or (tail_ids < 0).any():
+        raise TokenPolicyUnavailable('invalid_supervised_completion_ids')
+    if tokenizer.decode(tail_ids.tolist(), skip_special_tokens=False, clean_up_tokenization_spaces=False) != tail:
+        raise TokenPolicyUnavailable('supervised_completion_normalized')
+    if len(tail_ids) > policy['max_new_tokens'] or len(arrays['input_ids']) + len(tail_ids) > policy['max_total_tokens']:
+        raise TokenPolicyUnavailable('supervised_completion_budget_exceeded_source_retained')
+    prompt_length = len(arrays['input_ids'])
+    ids = np.concatenate([arrays['input_ids'], tail_ids])
+    labels = np.concatenate([np.full(prompt_length, -100, dtype='int64'), tail_ids])
+    return {'input_ids': ids, 'attention_mask': np.ones(len(ids), bool), 'labels': labels}, {
+        **token_range, 'completion_start': prompt_length, 'completion_tokens': len(tail_ids),
+        'prompt_ids_equal_production': True, 'body_never_supervised_or_pooled_with_answer': True}

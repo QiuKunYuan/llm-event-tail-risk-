@@ -5,7 +5,7 @@ import tempfile
 import unittest
 import numpy as np
 
-from build_candidate_fold_cache import covered_history, fit_scale, normalized, load_sector_history, finite
+from build_candidate_fold_cache import covered_history, fit_scale, normalized, load_sector_history, finite, source_paths
 
 
 class FoldCacheHelpers(unittest.TestCase):
@@ -44,6 +44,13 @@ class FoldCacheHelpers(unittest.TestCase):
         for value in ('',None,'nan','inf','not numeric'):
             self.assertIsNone(finite(value))
         self.assertEqual(finite('0'),0.)
+
+    def test_explicit_frozen_fold_paths_do_not_reuse_2021_view(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(source_paths(tmp)['view'].name,'actual_loss_index_view_2021.csv.gz')
+            for fold in ('2022','2023','2024-partial'):
+                self.assertEqual(source_paths(tmp,fold)['view'].name,f'actual_loss_index_view_{fold}.csv.gz')
+            with self.assertRaises(ValueError):source_paths(tmp,'../other')
 
 
 if __name__=='__main__':unittest.main()

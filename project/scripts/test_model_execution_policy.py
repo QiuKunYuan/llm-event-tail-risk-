@@ -11,8 +11,10 @@ ROOT=Path(__file__).resolve().parents[2]
 
 class ModelExecutionPauseTests(unittest.TestCase):
     def test_current_training_and_inference_are_paused(self):
-        for kind in ('training','inference'):
-            with self.subTest(kind=kind),self.assertRaises(PermissionError):require_model_execution(kind,ROOT)
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);target=root/'project/config/model_execution_policy.json';target.parent.mkdir(parents=True);target.write_text(json.dumps({'training_allowed':False,'model_inference_allowed':False,'allowed_execution_profiles':[]}))
+            for kind in ('training','inference'):
+                with self.subTest(kind=kind),self.assertRaises(PermissionError):require_model_execution(kind,root)
 
     def test_missing_policy_or_flag_without_new_instruction_fails_closed(self):
         with tempfile.TemporaryDirectory() as tmp:

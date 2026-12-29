@@ -58,14 +58,15 @@ def normalized(values, mask, transform):
                     np.asarray(transform['scale'], dtype='float32'), 0).astype('float32')
 
 
-def source_paths(workspace):
+def source_paths(workspace, fold_name='2021'):
+    if fold_name not in ('2021','2022','2023','2024-partial'):raise ValueError('Unknown frozen fold')
     w = Path(workspace); c = w / '清洗数据/actual-loss-v1'; p = w / '.thesis-validation'
     index = (c / '04_targets/index_report.json').resolve().parent
     return {'returns': (c / '01_returns/primary_daily_returns.csv.gz').resolve(),
             'calendar': (c / '02_calendar/market_calendar.json').resolve(),
             'panel_report': (c / '04_targets/panel_report.json').resolve(),
             'index_report': index / 'index_report.json', 'views_report': index / 'index_views_report.json',
-            'view': index / 'actual_loss_index_view_2021.csv.gz',
+            'view': index / f'actual_loss_index_view_{fold_name}.csv.gz',
             'quotes': (c / '01_returns/quote_identity_manifest.json').resolve(),
             'industry_daily': (c / '03_history/industry_daily.csv.gz').resolve(),
             'industry_history': (c / '03_history/industry_history.csv.gz').resolve()}
@@ -110,12 +111,13 @@ def load_sector_history(path, stocks, sessions, sector_ids):
     return mappings, source, available_dates, effective_dates
 
 
-def build(workspace, output_dir, pilot_protocol):
-    inputs = source_paths(workspace)
+def build(workspace, output_dir, pilot_protocol, fold_name='2021'):
+    inputs = source_paths(workspace,fold_name)
     before, panel, fold, sessions, _, _ = checked_sources(inputs['returns'], inputs['calendar'], inputs['panel_report'],
-        inputs['index_report'], inputs['views_report'], inputs['view'], '2021')
+        inputs['index_report'], inputs['views_report'], inputs['view'], fold_name)
     cfg = json.loads(Path(pilot_protocol).read_text())
     if cfg['version'] != 'user-authorized-candidate-cpu-pilot-20261209-v1' or cfg['fold'] != '2021': raise ValueError('Explicit pilot protocol required')
+    pilot_count=cfg['pilot_cohort']['stocks'] if fold_name=='2021' else 0
     sessions = [d for d in sessions if '2015-01-05' <= d <= fold['test_end']]
     quote_doc = json.loads(inputs['quotes'].read_text())
     extra = [*inputs.values(), Path(pilot_protocol), Path(__file__), *[Path(s['path']) for s in quote_doc['quote_sources']]]
@@ -187,10 +189,11 @@ def build(workspace, output_dir, pilot_protocol):
         if row['date'] == cfg['pilot_cohort']['anchor_date']: anchor.add(row['stock_code'])
     if any(counts[r] != fold['split_counts'][r]['prediction_candidates'] for r in ROLES):
         raise ValueError('Full fold membership differs from independently verified source counts')
-    cohort = sorted(anchor, key=lambda s: digest_json([cfg['seed'],s]))[:cfg['pilot_cohort']['stocks']]
-    if len(cohort) != cfg['pilot_cohort']['stocks']: raise ValueError('Pilot anchor cohort too small')
-    atomic_json(out/'pilot_cohort.json', {'stocks':cohort,'selection_date':cfg['pilot_cohort']['anchor_date'],
-                 'selection_rule':cfg['pilot_cohort']['selection'],'future_labels_or_survival_used':False})
+    cohort = sorted(anchor, key=lambda s: digest_json([cfg['seed'],s]))[:pilot_count]
+    if len(cohort) != pilot_count: raise ValueError('Pilot anchor cohort too small')
+    atomic_json(out/'pilot_cohort.json', {'stocks':cohort,'selection_date':cfg['pilot_cohort']['anchor_date'] if pilot_count else None,
+                 'selection_rule':cfg['pilot_cohort']['selection'] if pilot_count else 'no_pilot_sampling_for_this_full_fold_cache',
+                 'future_labels_or_survival_used':False})
     members = make_array(out,'members',(sum(counts.values()),),DTYPE)
     train_days = np.zeros(shape[:2],bool); sector_train = np.zeros(sector.shape[:2],bool)
     n = 0; known = Counter(); pilot_counts = Counter(); cohort_ids = {si[s] for s in cohort}
@@ -224,7 +227,7 @@ def build(workspace, output_dir, pilot_protocol):
     atomic_json(out/'transforms.json',transformations)
     unchanged(before)
     files = {p.name:sha256(p) for p in out.glob('*.npy')}
-    manifest = {'schema':SCHEMA,'scope':'full_active_2021_fold_OBSERVED_UNVERIFIED_inputs',
+    manifest = {'schema':SCHEMA,'scope':f'full_active_{fold_name}_fold_OBSERVED_UNVERIFIED_inputs',
                 'source_target_version_id':panel['target_version_id'],'fold':fold,'dates':sessions,'stock_codes':stocks,
                 'sector_keys':categories,'feature_order':{'stock':STOCK_ORDER,'market':MARKET_ORDER,'sector':SECTOR_ORDER},
                 'member_counts':dict(counts),'known_candidate_counts':dict(known),'pilot_member_counts':dict(pilot_counts),
@@ -243,7 +246,8 @@ def build(workspace, output_dir, pilot_protocol):
 def main():
     p=argparse.ArgumentParser(description=__doc__); p.add_argument('--workspace',type=Path,required=True)
     p.add_argument('--output-dir',type=Path,required=True); p.add_argument('--pilot-protocol',type=Path,required=True)
-    a=p.parse_args(); build(a.workspace,a.output_dir,a.pilot_protocol)
+    p.add_argument('--fold',choices=('2021','2022','2023','2024-partial'),default='2021')
+    a=p.parse_args(); build(a.workspace,a.output_dir,a.pilot_protocol,a.fold)
 
 
 if __name__=='__main__': main()

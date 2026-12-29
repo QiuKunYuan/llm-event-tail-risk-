@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 
 
-def require_model_execution(kind, repository=None):
+def require_model_execution(kind, repository=None, profile=None):
     if kind not in ('training','inference'):
         raise ValueError('Unknown model execution kind')
     root=Path(repository) if repository is not None else Path(__file__).resolve().parents[2]
@@ -20,4 +20,7 @@ def require_model_execution(kind, repository=None):
     reference=policy.get('explicit_new_user_execution_instruction')
     if policy.get(field) is not True or type(reference) is not str or not reference.strip():
         raise PermissionError('User paused model execution. Prepare annotation/code/data only; wait for a separate explicit instruction.')
+    allowed=policy.get('allowed_execution_profiles')
+    if allowed is not None and (not isinstance(allowed,list) or profile not in allowed):
+        raise PermissionError('Execution is limited to the explicitly authorized stage12 candidate profile; Qwen and other model execution remain blocked.')
     return policy

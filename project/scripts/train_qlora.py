@@ -8,22 +8,11 @@ import json
 from pathlib import Path
 from typing import Any
 
-import torch
-from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
-from torch.utils.data import Dataset
-from transformers import (
-    AutoModelForCausalLM,
-    AutoTokenizer,
-    BitsAndBytesConfig,
-    Trainer,
-    TrainingArguments,
-)
-
-
-class ChatJsonlDataset(Dataset):
-    def __init__(self, path: Path, tokenizer: Any, max_length: int):
+class ChatJsonlDataset:
+    def __init__(self, path: Path, tokenizer: Any, max_length: int, policy=None, rules=None, allow_candidates=False):
         self.rows: list[dict[str, list[int]]] = []
         self.skipped_too_long = 0
+        self.unavailable_records = []
         with path.open("r", encoding="utf-8") as source:
             for line_no, line in enumerate(source, start=1):
                 if not line.strip():
@@ -34,6 +23,26 @@ class ChatJsonlDataset(Dataset):
                     raise ValueError(f"{path}:{line_no}: expected system/user/assistant messages")
                 if messages[-1].get("role") != "assistant":
                     raise ValueError(f"{path}:{line_no}: last message must be assistant target")
+                if item.get('human_gold') is False and not allow_candidates:
+                    raise ValueError('Candidate supervision requires explicit --allow-reviewed-candidates; not Gold')
+                if policy is not None:
+                    from event_producer_tokens import tokenize_supervised, TokenPolicyUnavailable
+                    from build_sft_dataset import system_prompt, user_prompt
+                    body=item.get('source_text')
+                    if messages[:-1] != [{'role':'system','content':system_prompt(rules)},
+                                         {'role':'user','content':user_prompt(body)}]:
+                        raise ValueError('Dataset prompt differs from shared production rules')
+                    try:
+                        encoded,_=tokenize_supervised(tokenizer,body,json.loads(messages[-1]['content']),policy,rules=rules)
+                    except TokenPolicyUnavailable as error:
+                        self.skipped_too_long+=('budget' in str(error))
+                        self.unavailable_records.append({'line':line_no,'record_id':item.get('record_id'),'reason':str(error)})
+                        continue
+                    if len(encoded['input_ids'])>max_length:
+                        self.skipped_too_long+=1
+                        continue
+                    self.rows.append({key:encoded[key].tolist() for key in ('input_ids','labels')})
+                    continue
                 try:
                     prefix_ids = tokenizer.apply_chat_template(
                         messages[:-1],
@@ -75,6 +84,7 @@ class CausalPaddingCollator:
         self.pad_to_multiple_of = pad_to_multiple_of
 
     def __call__(self, rows: list[dict[str, list[int]]]) -> dict[str, torch.Tensor]:
+        import torch
         max_length = max(len(row["input_ids"]) for row in rows)
         if self.pad_to_multiple_of:
             multiple = self.pad_to_multiple_of
@@ -106,9 +116,26 @@ def main() -> None:
     parser.add_argument("--lora-alpha", type=int, default=32)
     parser.add_argument("--compute-dtype", choices=("bf16", "fp16"), default="bf16")
     parser.add_argument("--seed", type=int, default=20261110)
+    parser.add_argument('--rules',type=Path)
+    parser.add_argument('--token-policy',type=Path)
+    parser.add_argument('--allow-reviewed-candidates',action='store_true')
     args = parser.parse_args()
     from model_execution_policy import require_model_execution
     require_model_execution('training')
+    import torch
+    from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
+    from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig, Trainer, TrainingArguments
+    from local_event_producer import local_artifacts
+    from event_producer_sources import validate_policy
+    from build_sft_dataset import system_prompt
+    from validation_io import fingerprints, write_json, unchanged
+    model_files,tokenizer_files=local_artifacts(Path(args.model))
+    if args.output_dir.exists():raise FileExistsError('Use a new output directory, never overwrite weights or reports')
+    if bool(args.rules)!=bool(args.token_policy):raise ValueError('Shared rules and token policy must be supplied together')
+    rules=json.loads(args.rules.read_text()) if args.rules else None
+    policy=validate_policy(json.loads(args.token_policy.read_text())) if args.token_policy else None
+    if policy and args.max_length!=policy['max_total_tokens']:raise ValueError('Training max length differs from shared token policy')
+    system_prompt(rules)
 
     if not torch.cuda.is_available():
         raise RuntimeError("QLoRA runner requires a CUDA GPU; use the rented GPU environment.")
@@ -117,6 +144,10 @@ def main() -> None:
             raise FileNotFoundError(path)
     if args.test and not args.test.is_file():
         raise FileNotFoundError(args.test)
+    protected=[args.train,args.validation,Path(__file__),*model_files.values(),*tokenizer_files.values()]
+    if args.test:protected.append(args.test)
+    if args.rules:protected.extend([args.rules,args.token_policy])
+    input_before=fingerprints(protected)
 
     compute_dtype = torch.bfloat16 if args.compute_dtype == "bf16" else torch.float16
     if args.compute_dtype == "bf16" and not torch.cuda.is_bf16_supported():
@@ -127,14 +158,14 @@ def main() -> None:
         bnb_4bit_use_double_quant=True,
         bnb_4bit_compute_dtype=compute_dtype,
     )
-    tokenizer = AutoTokenizer.from_pretrained(args.model, use_fast=True)
+    tokenizer = AutoTokenizer.from_pretrained(args.model, use_fast=True, local_files_only=True, trust_remote_code=False)
     if tokenizer.pad_token_id is None:
         tokenizer.pad_token = tokenizer.eos_token
     model = AutoModelForCausalLM.from_pretrained(
         args.model,
         quantization_config=quantization,
         torch_dtype=compute_dtype,
-        device_map="auto",
+        device_map="auto", local_files_only=True, trust_remote_code=False, use_safetensors=True,
     )
     model.config.use_cache = False
     model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=True)
@@ -149,9 +180,9 @@ def main() -> None:
     model = get_peft_model(model, lora)
     model.print_trainable_parameters()
 
-    train_dataset = ChatJsonlDataset(args.train, tokenizer, args.max_length)
-    validation_dataset = ChatJsonlDataset(args.validation, tokenizer, args.max_length)
-    test_dataset = ChatJsonlDataset(args.test, tokenizer, args.max_length) if args.test else None
+    train_dataset = ChatJsonlDataset(args.train, tokenizer, args.max_length, policy, rules, args.allow_reviewed_candidates)
+    validation_dataset = ChatJsonlDataset(args.validation, tokenizer, args.max_length, policy, rules, args.allow_reviewed_candidates)
+    test_dataset = ChatJsonlDataset(args.test, tokenizer, args.max_length, policy, rules, args.allow_reviewed_candidates) if args.test else None
     data_collator = CausalPaddingCollator(tokenizer.pad_token_id)
     args.output_dir.mkdir(parents=True, exist_ok=True)
     training_args = TrainingArguments(
@@ -192,10 +223,16 @@ def main() -> None:
     trainer.train()
     trainer.save_model(str(args.output_dir / "best_adapter"))
     tokenizer.save_pretrained(args.output_dir / "best_adapter")
+    if policy is not None:
+        from extraction_runtime_contract import adapter_binding
+        binding=adapter_binding(args.output_dir/'best_adapter',model_files,tokenizer_files,policy,rules,
+                                fingerprints([args.train,args.validation]))
+        write_json(args.output_dir/'best_adapter/adapter_binding.json',binding)
     validation_metrics = trainer.evaluate(metric_key_prefix="validation")
     test_metrics = trainer.evaluate(test_dataset, metric_key_prefix="test") if test_dataset else {}
     report = {
         "model": args.model,
+        "input_and_code_sha256": input_before,
         "gpu": torch.cuda.get_device_name(0),
         "quantization": "4-bit NF4 with double quantization",
         "compute_dtype": args.compute_dtype,
@@ -209,7 +246,13 @@ def main() -> None:
         "validation_metrics": validation_metrics,
         "test_metrics": test_metrics,
         "adapter_dir": str(args.output_dir / "best_adapter"),
+        "token_policy": policy,
+        "shared_rules_version": rules['version'] if rules else None,
+        "candidate_supervision_explicitly_allowed_not_Gold": args.allow_reviewed_candidates,
+        "unavailable_records": {'train':train_dataset.unavailable_records,
+            'validation':validation_dataset.unavailable_records,'test':test_dataset.unavailable_records if test_dataset else []},
     }
+    unchanged(input_before)
     (args.output_dir / "training_report.json").write_text(
         json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )

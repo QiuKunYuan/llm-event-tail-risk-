@@ -1,0 +1,1873 @@
+{
+  "schema": "price-feature-names-v2",
+  "features": [
+    {
+      "index": 0,
+      "name": "stock_return_last",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 1,
+      "name": "stock_close_last",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 2,
+      "name": "stock_log_volume_last",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 3,
+      "name": "stock_log_amount_last",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 4,
+      "name": "stock_return_lag5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 5,
+      "name": "stock_close_lag5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 6,
+      "name": "stock_log_volume_lag5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 7,
+      "name": "stock_log_amount_lag5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 8,
+      "name": "stock_return_lag20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 9,
+      "name": "stock_close_lag20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 10,
+      "name": "stock_log_volume_lag20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 11,
+      "name": "stock_log_amount_lag20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 12,
+      "name": "stock_return_valid_fraction",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 13,
+      "name": "stock_close_valid_fraction",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 14,
+      "name": "stock_log_volume_valid_fraction",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 15,
+      "name": "stock_log_amount_valid_fraction",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 16,
+      "name": "stock_return_mean5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 17,
+      "name": "stock_close_mean5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 18,
+      "name": "stock_log_volume_mean5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 19,
+      "name": "stock_log_amount_mean5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 20,
+      "name": "stock_return_std5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 21,
+      "name": "stock_close_std5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 22,
+      "name": "stock_log_volume_std5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 23,
+      "name": "stock_log_amount_std5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 24,
+      "name": "stock_return_mean20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 25,
+      "name": "stock_close_mean20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 26,
+      "name": "stock_log_volume_mean20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 27,
+      "name": "stock_log_amount_mean20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 28,
+      "name": "stock_return_std20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 29,
+      "name": "stock_close_std20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 30,
+      "name": "stock_log_volume_std20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 31,
+      "name": "stock_log_amount_std20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 32,
+      "name": "stock_return_mean60",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 33,
+      "name": "stock_close_mean60",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 34,
+      "name": "stock_log_volume_mean60",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 35,
+      "name": "stock_log_amount_mean60",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 36,
+      "name": "stock_return_std60",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 37,
+      "name": "stock_close_std60",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 38,
+      "name": "stock_log_volume_std60",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 39,
+      "name": "stock_log_amount_std60",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 40,
+      "name": "market_proxy_return_last",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 41,
+      "name": "market_coverage_last",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 42,
+      "name": "market_proxy_return_lag5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 43,
+      "name": "market_coverage_lag5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 44,
+      "name": "market_proxy_return_lag20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 45,
+      "name": "market_coverage_lag20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 46,
+      "name": "market_proxy_return_valid_fraction",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 47,
+      "name": "market_coverage_valid_fraction",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 48,
+      "name": "market_proxy_return_mean5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 49,
+      "name": "market_coverage_mean5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 50,
+      "name": "market_proxy_return_std5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 51,
+      "name": "market_coverage_std5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 52,
+      "name": "market_proxy_return_mean20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 53,
+      "name": "market_coverage_mean20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 54,
+      "name": "market_proxy_return_std20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 55,
+      "name": "market_coverage_std20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 56,
+      "name": "market_proxy_return_mean60",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 57,
+      "name": "market_coverage_mean60",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 58,
+      "name": "market_proxy_return_std60",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 59,
+      "name": "market_coverage_std60",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 60,
+      "name": "industry_return_last",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 61,
+      "name": "industry_return_lag5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 62,
+      "name": "industry_return_lag20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 63,
+      "name": "industry_return_valid_fraction",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 64,
+      "name": "industry_return_mean5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 65,
+      "name": "industry_return_std5",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 66,
+      "name": "industry_return_mean20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 67,
+      "name": "industry_return_std20",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 68,
+      "name": "industry_return_mean60",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 69,
+      "name": "industry_return_std60",
+      "pre_normalization_unit": "dimensionless train-input summary",
+      "window_market_sessions": null
+    },
+    {
+      "index": 70,
+      "name": "stock_mean_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 71,
+      "name": "stock_std_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 72,
+      "name": "stock_downside_rms_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 73,
+      "name": "stock_min_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 74,
+      "name": "stock_max_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 75,
+      "name": "stock_negative_fraction_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 76,
+      "name": "stock_compound_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 77,
+      "name": "stock_valid_fraction_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 78,
+      "name": "stock_daily_loss5_fraction_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 79,
+      "name": "stock_mean_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 80,
+      "name": "stock_std_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 81,
+      "name": "stock_downside_rms_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 82,
+      "name": "stock_min_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 83,
+      "name": "stock_max_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 84,
+      "name": "stock_negative_fraction_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 85,
+      "name": "stock_compound_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 86,
+      "name": "stock_valid_fraction_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 87,
+      "name": "stock_daily_loss5_fraction_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 88,
+      "name": "stock_mean_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 89,
+      "name": "stock_std_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 90,
+      "name": "stock_downside_rms_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 91,
+      "name": "stock_min_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 92,
+      "name": "stock_max_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 93,
+      "name": "stock_negative_fraction_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 94,
+      "name": "stock_compound_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 95,
+      "name": "stock_valid_fraction_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 96,
+      "name": "stock_daily_loss5_fraction_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 97,
+      "name": "stock_mean_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 98,
+      "name": "stock_std_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 99,
+      "name": "stock_downside_rms_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 100,
+      "name": "stock_min_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 101,
+      "name": "stock_max_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 102,
+      "name": "stock_negative_fraction_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 103,
+      "name": "stock_compound_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 104,
+      "name": "stock_valid_fraction_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 105,
+      "name": "stock_daily_loss5_fraction_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 106,
+      "name": "stock_mean_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 107,
+      "name": "stock_std_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 108,
+      "name": "stock_downside_rms_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 109,
+      "name": "stock_min_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 110,
+      "name": "stock_max_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 111,
+      "name": "stock_negative_fraction_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 112,
+      "name": "stock_compound_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 113,
+      "name": "stock_valid_fraction_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 114,
+      "name": "stock_daily_loss5_fraction_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 115,
+      "name": "market_proxy_mean_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 116,
+      "name": "market_proxy_std_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 117,
+      "name": "market_proxy_downside_rms_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 118,
+      "name": "market_proxy_min_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 119,
+      "name": "market_proxy_max_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 120,
+      "name": "market_proxy_negative_fraction_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 121,
+      "name": "market_proxy_compound_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 122,
+      "name": "market_proxy_valid_fraction_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 123,
+      "name": "market_proxy_daily_loss5_fraction_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 124,
+      "name": "market_proxy_mean_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 125,
+      "name": "market_proxy_std_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 126,
+      "name": "market_proxy_downside_rms_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 127,
+      "name": "market_proxy_min_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 128,
+      "name": "market_proxy_max_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 129,
+      "name": "market_proxy_negative_fraction_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 130,
+      "name": "market_proxy_compound_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 131,
+      "name": "market_proxy_valid_fraction_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 132,
+      "name": "market_proxy_daily_loss5_fraction_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 133,
+      "name": "market_proxy_mean_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 134,
+      "name": "market_proxy_std_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 135,
+      "name": "market_proxy_downside_rms_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 136,
+      "name": "market_proxy_min_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 137,
+      "name": "market_proxy_max_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 138,
+      "name": "market_proxy_negative_fraction_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 139,
+      "name": "market_proxy_compound_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 140,
+      "name": "market_proxy_valid_fraction_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 141,
+      "name": "market_proxy_daily_loss5_fraction_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 142,
+      "name": "market_proxy_mean_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 143,
+      "name": "market_proxy_std_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 144,
+      "name": "market_proxy_downside_rms_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 145,
+      "name": "market_proxy_min_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 146,
+      "name": "market_proxy_max_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 147,
+      "name": "market_proxy_negative_fraction_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 148,
+      "name": "market_proxy_compound_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 149,
+      "name": "market_proxy_valid_fraction_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 150,
+      "name": "market_proxy_daily_loss5_fraction_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 151,
+      "name": "market_proxy_mean_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 152,
+      "name": "market_proxy_std_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 153,
+      "name": "market_proxy_downside_rms_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 154,
+      "name": "market_proxy_min_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 155,
+      "name": "market_proxy_max_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 156,
+      "name": "market_proxy_negative_fraction_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 157,
+      "name": "market_proxy_compound_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 158,
+      "name": "market_proxy_valid_fraction_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 159,
+      "name": "market_proxy_daily_loss5_fraction_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 160,
+      "name": "industry_mean_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 161,
+      "name": "industry_std_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 162,
+      "name": "industry_downside_rms_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 163,
+      "name": "industry_min_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 164,
+      "name": "industry_max_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 165,
+      "name": "industry_negative_fraction_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 166,
+      "name": "industry_compound_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 167,
+      "name": "industry_valid_fraction_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 168,
+      "name": "industry_daily_loss5_fraction_1",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 1
+    },
+    {
+      "index": 169,
+      "name": "industry_mean_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 170,
+      "name": "industry_std_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 171,
+      "name": "industry_downside_rms_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 172,
+      "name": "industry_min_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 173,
+      "name": "industry_max_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 174,
+      "name": "industry_negative_fraction_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 175,
+      "name": "industry_compound_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 176,
+      "name": "industry_valid_fraction_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 177,
+      "name": "industry_daily_loss5_fraction_5",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 178,
+      "name": "industry_mean_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 179,
+      "name": "industry_std_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 180,
+      "name": "industry_downside_rms_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 181,
+      "name": "industry_min_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 182,
+      "name": "industry_max_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 183,
+      "name": "industry_negative_fraction_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 184,
+      "name": "industry_compound_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 185,
+      "name": "industry_valid_fraction_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 186,
+      "name": "industry_daily_loss5_fraction_10",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 187,
+      "name": "industry_mean_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 188,
+      "name": "industry_std_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 189,
+      "name": "industry_downside_rms_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 190,
+      "name": "industry_min_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 191,
+      "name": "industry_max_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 192,
+      "name": "industry_negative_fraction_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 193,
+      "name": "industry_compound_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 194,
+      "name": "industry_valid_fraction_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 195,
+      "name": "industry_daily_loss5_fraction_20",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 196,
+      "name": "industry_mean_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 197,
+      "name": "industry_std_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 198,
+      "name": "industry_downside_rms_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 199,
+      "name": "industry_min_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 200,
+      "name": "industry_max_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 201,
+      "name": "industry_negative_fraction_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 202,
+      "name": "industry_compound_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 203,
+      "name": "industry_valid_fraction_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 204,
+      "name": "industry_daily_loss5_fraction_60",
+      "pre_normalization_unit": "return fraction or coverage fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 205,
+      "name": "log_close_relative_z_5",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 206,
+      "name": "log_close_slope_5",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 207,
+      "name": "log_close_std_5",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 208,
+      "name": "log_close_valid_fraction_5",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 209,
+      "name": "log_close_relative_z_10",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 210,
+      "name": "log_close_slope_10",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 211,
+      "name": "log_close_std_10",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 212,
+      "name": "log_close_valid_fraction_10",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 213,
+      "name": "log_close_relative_z_20",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 214,
+      "name": "log_close_slope_20",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 215,
+      "name": "log_close_std_20",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 216,
+      "name": "log_close_valid_fraction_20",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 217,
+      "name": "log_close_relative_z_60",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 218,
+      "name": "log_close_slope_60",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 219,
+      "name": "log_close_std_60",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 220,
+      "name": "log_close_valid_fraction_60",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 221,
+      "name": "log_volume_relative_z_5",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 222,
+      "name": "log_volume_slope_5",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 223,
+      "name": "log_volume_std_5",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 224,
+      "name": "log_volume_valid_fraction_5",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 225,
+      "name": "log_volume_relative_z_10",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 226,
+      "name": "log_volume_slope_10",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 227,
+      "name": "log_volume_std_10",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 228,
+      "name": "log_volume_valid_fraction_10",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 229,
+      "name": "log_volume_relative_z_20",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 230,
+      "name": "log_volume_slope_20",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 231,
+      "name": "log_volume_std_20",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 232,
+      "name": "log_volume_valid_fraction_20",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 233,
+      "name": "log_volume_relative_z_60",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 234,
+      "name": "log_volume_slope_60",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 235,
+      "name": "log_volume_std_60",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 236,
+      "name": "log_volume_valid_fraction_60",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 237,
+      "name": "log_amount_relative_z_5",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 238,
+      "name": "log_amount_slope_5",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 239,
+      "name": "log_amount_std_5",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 240,
+      "name": "log_amount_valid_fraction_5",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 241,
+      "name": "log_amount_relative_z_10",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 242,
+      "name": "log_amount_slope_10",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 243,
+      "name": "log_amount_std_10",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 244,
+      "name": "log_amount_valid_fraction_10",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 245,
+      "name": "log_amount_relative_z_20",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 246,
+      "name": "log_amount_slope_20",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 247,
+      "name": "log_amount_std_20",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 248,
+      "name": "log_amount_valid_fraction_20",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 249,
+      "name": "log_amount_relative_z_60",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 250,
+      "name": "log_amount_slope_60",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 251,
+      "name": "log_amount_std_60",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 252,
+      "name": "log_amount_valid_fraction_60",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 253,
+      "name": "log_implied_amount_volume_ratio_relative_z_5",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 254,
+      "name": "log_implied_amount_volume_ratio_slope_5",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 255,
+      "name": "log_implied_amount_volume_ratio_std_5",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 256,
+      "name": "log_implied_amount_volume_ratio_valid_fraction_5",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 257,
+      "name": "log_implied_amount_volume_ratio_relative_z_10",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 258,
+      "name": "log_implied_amount_volume_ratio_slope_10",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 259,
+      "name": "log_implied_amount_volume_ratio_std_10",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 260,
+      "name": "log_implied_amount_volume_ratio_valid_fraction_10",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 10
+    },
+    {
+      "index": 261,
+      "name": "log_implied_amount_volume_ratio_relative_z_20",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 262,
+      "name": "log_implied_amount_volume_ratio_slope_20",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 263,
+      "name": "log_implied_amount_volume_ratio_std_20",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 264,
+      "name": "log_implied_amount_volume_ratio_valid_fraction_20",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 265,
+      "name": "log_implied_amount_volume_ratio_relative_z_60",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 266,
+      "name": "log_implied_amount_volume_ratio_slope_60",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 267,
+      "name": "log_implied_amount_volume_ratio_std_60",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 268,
+      "name": "log_implied_amount_volume_ratio_valid_fraction_60",
+      "pre_normalization_unit": "dimensionless log-relative/coverage; original field units retained",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 269,
+      "name": "stock_market_proxy_beta_5",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 270,
+      "name": "stock_market_proxy_correlation_5",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 271,
+      "name": "stock_market_proxy_residual_std_5",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 272,
+      "name": "stock_market_proxy_relative_compound_5",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 273,
+      "name": "stock_market_proxy_beta_20",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 274,
+      "name": "stock_market_proxy_correlation_20",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 275,
+      "name": "stock_market_proxy_residual_std_20",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 276,
+      "name": "stock_market_proxy_relative_compound_20",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 277,
+      "name": "stock_market_proxy_beta_60",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 278,
+      "name": "stock_market_proxy_correlation_60",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 279,
+      "name": "stock_market_proxy_residual_std_60",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 280,
+      "name": "stock_market_proxy_relative_compound_60",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 281,
+      "name": "stock_industry_beta_5",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 282,
+      "name": "stock_industry_correlation_5",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 283,
+      "name": "stock_industry_residual_std_5",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 284,
+      "name": "stock_industry_relative_compound_5",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 285,
+      "name": "stock_industry_beta_20",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 286,
+      "name": "stock_industry_correlation_20",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 287,
+      "name": "stock_industry_residual_std_20",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 288,
+      "name": "stock_industry_relative_compound_20",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 289,
+      "name": "stock_industry_beta_60",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 290,
+      "name": "stock_industry_correlation_60",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 291,
+      "name": "stock_industry_residual_std_60",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 292,
+      "name": "stock_industry_relative_compound_60",
+      "pre_normalization_unit": "dimensionless or past return fraction, not the target residual",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 293,
+      "name": "stock_tail_skew_5",
+      "pre_normalization_unit": "dimensionless",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 294,
+      "name": "stock_tail_excess_kurtosis_5",
+      "pre_normalization_unit": "dimensionless",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 295,
+      "name": "stock_tail_observed_wealth_drawdown_5",
+      "pre_normalization_unit": "fraction, not realizable trading drawdown",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 296,
+      "name": "stock_tail_longest_negative_run_5",
+      "pre_normalization_unit": "observed market-session count",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 297,
+      "name": "stock_tail_q10_5",
+      "pre_normalization_unit": "daily return fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 298,
+      "name": "stock_tail_valid_fraction_5",
+      "pre_normalization_unit": "coverage fraction",
+      "window_market_sessions": 5
+    },
+    {
+      "index": 299,
+      "name": "stock_tail_skew_20",
+      "pre_normalization_unit": "dimensionless",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 300,
+      "name": "stock_tail_excess_kurtosis_20",
+      "pre_normalization_unit": "dimensionless",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 301,
+      "name": "stock_tail_observed_wealth_drawdown_20",
+      "pre_normalization_unit": "fraction, not realizable trading drawdown",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 302,
+      "name": "stock_tail_longest_negative_run_20",
+      "pre_normalization_unit": "observed market-session count",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 303,
+      "name": "stock_tail_q10_20",
+      "pre_normalization_unit": "daily return fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 304,
+      "name": "stock_tail_valid_fraction_20",
+      "pre_normalization_unit": "coverage fraction",
+      "window_market_sessions": 20
+    },
+    {
+      "index": 305,
+      "name": "stock_tail_skew_60",
+      "pre_normalization_unit": "dimensionless",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 306,
+      "name": "stock_tail_excess_kurtosis_60",
+      "pre_normalization_unit": "dimensionless",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 307,
+      "name": "stock_tail_observed_wealth_drawdown_60",
+      "pre_normalization_unit": "fraction, not realizable trading drawdown",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 308,
+      "name": "stock_tail_longest_negative_run_60",
+      "pre_normalization_unit": "observed market-session count",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 309,
+      "name": "stock_tail_q10_60",
+      "pre_normalization_unit": "daily return fraction",
+      "window_market_sessions": 60
+    },
+    {
+      "index": 310,
+      "name": "stock_tail_valid_fraction_60",
+      "pre_normalization_unit": "coverage fraction",
+      "window_market_sessions": 60
+    }
+  ],
+  "normalization": "all311 train-input-only mean/std; clip8; names describe pre-normalization semantics",
+  "all106_features_independently_recomputed": false
+}

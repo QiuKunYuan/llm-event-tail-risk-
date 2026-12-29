@@ -27,7 +27,7 @@ POLICY_KEYS = {'version','event_kind','base_model_type','tokenization','hidden_l
 
 
 def validate_policy(policy):
-    if type(policy) is not dict or set(policy)!=POLICY_KEYS or policy['version']!='local-frozen-qwen3-producer-v1':
+    if type(policy) is not dict or set(policy)!=POLICY_KEYS or policy['version'] not in ('local-frozen-qwen3-producer-v1','local-frozen-qwen3-producer-v2'):
         raise ValueError('Exact versioned local producer policy required')
     for key,value in {'event_kind':'earnings','base_model_type':'qwen3','tokenization':'body_boundary_isolated_chat_segments_v1',
                       'hidden_layer':-1,'pooling':'mean_float32','truncation':'reject','quantization':'4bit_nf4_double'}.items():
@@ -38,8 +38,10 @@ def validate_policy(policy):
             policy['max_prompt_tokens']+policy['max_new_tokens']>policy['max_total_tokens'] or
             policy['max_total_tokens']>2048 or policy['shard_events']>64 or policy['event_history_sessions']!=60):
         raise ValueError('Body/prompt/generation/shard budgets violate the frozen preparation boundary')
+    if policy['adapter_supported_in_this_version'] is not (policy['version']=='local-frozen-qwen3-producer-v2'):
+        raise ValueError('Adapter support must match the explicitly selected producer version')
     for key in ('enable_thinking','do_sample','trust_remote_code','allow_model_download','allow_automatic_GPU_rental',
-                'adapter_supported_in_this_version','SFT_tokenization_alignment_verified','human_gold_or_semantic_certification_granted'):
+                'SFT_tokenization_alignment_verified','human_gold_or_semantic_certification_granted'):
         if policy[key] is not False: raise ValueError('Producer cannot authorize downloads, SFT alignment, GPU rental or gold')
     if policy['local_files_only'] is not True or policy['compute_dtype'] not in ('bf16','fp16'):
         raise ValueError('Local-only supported compute policy required')
@@ -72,6 +74,26 @@ def paired_sources(original, anonymous, bindings, sessions):
         if anon!=expected or binding!=meta|{'spans':binding['spans']}:
             raise ValueError('Anonymous input/source policy or routing binding differs')
         yield {'position':position,'kind':raw['kind'],'original':source,'anonymous':anon,'binding':meta}
+
+
+def with_source_quality(pairs, ledger_path):
+    """Bind source-only quality to original events, not labels or LLM confidence."""
+    ledger=iter(json_lines(ledger_path))
+    for pair in pairs:
+        if pair['kind']=='earnings':
+            row=next(ledger,None)
+            source=pair['original']
+            if row is None or row.get('revised_event_id')!=source['event_id'] or row.get('body_sha256')!=source['body_sha256']:
+                raise ValueError('Source quality ledger identity/body differs from original input')
+            flags=row.get('flags')
+            if not isinstance(flags,list) or any(type(flag) is not str or not flag for flag in flags):
+                raise ValueError('Source quality flags must be an explicit string list')
+            if row.get('source_complete_field_or_restored') is not (not bool(flags)):
+                raise ValueError('Source quality completeness flag contradicts source issues')
+            pair={**pair,'source_unavailable_reason':'source_quality_unresolved' if flags else None}
+        yield pair
+    if next(ledger,None) is not None:
+        raise ValueError('Source quality ledger has unmatched extra events')
 
 
 def feature_window(policy,sessions):

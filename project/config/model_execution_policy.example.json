@@ -1,0 +1,13 @@
+{
+  "version": "public-example-v2-no-execution-authorization",
+  "current_scope": "code_documentation_and_read_only_validation_only",
+  "training_allowed": false,
+  "model_inference_allowed": false,
+  "allowed_execution_profiles": [],
+  "Qwen_training_or_inference_allowed": false,
+  "automatic_GPU_rental_or_model_download_allowed": false,
+  "formal_graph_acceptance_granted": false,
+  "explicit_new_user_execution_instruction": "",
+  "allow_read_only_file_annotation_validation": true,
+  "example_is_execution_permission": false
+}

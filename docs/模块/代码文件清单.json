@@ -1,0 +1,2360 @@
+{
+  "schema": "module-catalog-v1",
+  "modules": {
+    "00": "总览与研究合同",
+    "01": "来源与资料核查",
+    "02": "五日标签索引与缓存",
+    "03": "标注与监督数据",
+    "04": "Qwen与事件缓存",
+    "05": "候选关系与控制",
+    "06": "风险模型与限时执行",
+    "07": "独立评价与统计",
+    "08": "文稿与交付",
+    "09": "历史复现与安全发布"
+  },
+  "files": [
+    {
+      "path": "project/scripts/annotation_validation.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "unique_rows",
+        "source_matches",
+        "temporal_split",
+        "validate_membership",
+        "load_pack",
+        "selection",
+        "parse_strings",
+        "canonical_newlines",
+        "label_value",
+        "preflight_gold"
+      ],
+      "summary": "Locked annotation membership, source integrity and human-gold preflight checks."
+    },
+    {
+      "path": "project/scripts/annotation_workbench.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "table_cells",
+        "save_annotation_book",
+        "write_csv",
+        "metadata",
+        "export_kit",
+        "read_submission",
+        "import_book",
+        "agreement",
+        "stage_members",
+        "check_stage",
+        "approve",
+        "main"
+      ],
+      "summary": "Private Chinese Excel annotation kit, independent agreement and human-gold gates."
+    },
+    {
+      "path": "project/scripts/annotation_workbook_io.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "letters",
+        "column",
+        "xml_text",
+        "text_row_height",
+        "write_workbook",
+        "read_workbook"
+      ],
+      "summary": "Small, macro-free XLSX annotation workbooks using only the standard library."
+    },
+    {
+      "path": "project/scripts/apply_annotation_pilot_rules.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "shared_guide",
+        "resolve_sheets",
+        "main"
+      ],
+      "summary": "Apply the user's five-row A-policy resolution; publish only the named A/B copies."
+    },
+    {
+      "path": "project/scripts/audit_annotation_text_sources.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "canonical",
+        "text_flags",
+        "source_key",
+        "all_sheets",
+        "cells",
+        "audit",
+        "main"
+      ],
+      "summary": "Independent original-XML audit of locked annotation text, with no model use."
+    },
+    {
+      "path": "project/scripts/audit_data.py",
+      "module": "01",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "load_json",
+        "data_max_date",
+        "covers",
+        "main"
+      ],
+      "summary": "Audit the known local RESSET exports and report concrete acquisition gaps."
+    },
+    {
+      "path": "project/scripts/audit_delivery_inventory.py",
+      "module": "01",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "display_name",
+        "all_sheets",
+        "headers",
+        "variables",
+        "classify",
+        "inspect_archive",
+        "top_level_inventory",
+        "source_archives",
+        "run",
+        "main"
+      ],
+      "summary": "Read-only delivery inventory: archive members and ALL worksheet headers."
+    },
+    {
+      "path": "project/scripts/audit_financial_results_v2.py",
+      "module": "07",
+      "status": "版本化v2加固，验证范围见模块说明",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "audit"
+      ],
+      "summary": "Strict v2 audit of EXISTING artifacts only; no model loading/training/prediction."
+    },
+    {
+      "path": "project/scripts/audit_label_panel.py",
+      "module": "09",
+      "status": "历史兼容，非当前风险结果",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "main"
+      ],
+      "summary": "Audit the existing tail-label panel against its output and split contracts."
+    },
+    {
+      "path": "project/scripts/audit_processed_inputs.py",
+      "module": "09",
+      "status": "历史兼容，非当前风险结果",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "parse_date",
+        "packed_stock_date",
+        "audit_table",
+        "main"
+      ],
+      "summary": "Stream-audit normalized RESSET inputs used by the thesis project."
+    },
+    {
+      "path": "project/scripts/audit_shareholder_disclosures.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "main"
+      ],
+      "summary": "Profile disclosure grouping evidence; rank completeness is not a PIT certificate."
+    },
+    {
+      "path": "project/scripts/audit_shareholder_rank_duplicates.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "digest_text",
+        "profile_group",
+        "profile_basis",
+        "main"
+      ],
+      "summary": "Externally sort private group rows to explain duplicate-rank evidence."
+    },
+    {
+      "path": "project/scripts/audit_source_mapping.py",
+      "module": "01",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "compare_panels",
+        "observe_mapping",
+        "candidate_status",
+        "write_records",
+        "main"
+      ],
+      "summary": "Check corrected namespaces without relabeling; prepare ten private disclosure cases."
+    },
+    {
+      "path": "project/scripts/bounded_training_v2.py",
+      "module": "06",
+      "status": "版本化v2加固，验证范围见模块说明",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "train_group"
+      ],
+      "summary": "Versioned bounded trainer with generation checkpoints; not run by code audits."
+    },
+    {
+      "path": "project/scripts/build_agent_handoff_index.py",
+      "module": "00",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "checkpoint_status",
+        "private_target",
+        "stage12_policy_scope",
+        "build",
+        "main"
+      ],
+      "summary": "Generate a private current-agent index from explicitly selected saved artifacts."
+    },
+    {
+      "path": "project/scripts/build_candidate_fold_cache.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "finite",
+        "covered_history",
+        "fit_scale",
+        "normalized",
+        "source_paths",
+        "make_array",
+        "load_sector_history",
+        "build",
+        "main"
+      ],
+      "summary": "Full one-fold OBSERVED_UNVERIFIED input cache; no optimizer or certification."
+    },
+    {
+      "path": "project/scripts/build_candidate_price_batches.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "checked_sources",
+        "select_index",
+        "stream_window_cache",
+        "price_batch",
+        "build_candidate_batches",
+        "main"
+      ],
+      "summary": "Build LIMITED real observed-unverified price windows; validation/forward CPU only."
+    },
+    {
+      "path": "project/scripts/build_candidate_quote_batches.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "extend_batch",
+        "build",
+        "main"
+      ],
+      "summary": "Limited real candidate price/volume inputs; no market/graph/cache certification."
+    },
+    {
+      "path": "project/scripts/build_cleaned_data_catalog.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "registry",
+        "fingerprint",
+        "output_root",
+        "verify",
+        "build",
+        "main"
+      ],
+      "summary": "Private versioned reuse folder for existing cleaned/candidate artifacts."
+    },
+    {
+      "path": "project/scripts/build_event_version_panel.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "event_spec",
+        "iso_date",
+        "candidate",
+        "recover_workbook",
+        "atomic_gzip",
+        "create_database",
+        "AsOfEventPanel",
+        "export_ledgers",
+        "export_native_panel",
+        "build_panel",
+        "resume_panel",
+        "main"
+      ],
+      "summary": "Recover original RESSET event candidates, never certify historical versions."
+    },
+    {
+      "path": "project/scripts/build_fold_index.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "certified_calendar",
+        "effective_folds",
+        "assignment",
+        "main"
+      ],
+      "summary": "Build one private company/day index with four split columns, not four copies."
+    },
+    {
+      "path": "project/scripts/build_holdings_candidate_graph.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "encoded",
+        "sha256",
+        "digest",
+        "atomic_file",
+        "write_json",
+        "numeric",
+        "integer",
+        "iso_date",
+        "source_columns",
+        "holder_node",
+        "candidate_record",
+        "classify_group",
+        "meta",
+        "set_meta",
+        "parse_source",
+        "db_record",
+        "build_disclosures",
+        "select_latest",
+        "validate_edges",
+        "leave_target_self_out",
+        "graph_stats",
+        "formal_graph_gate",
+        "check_document",
+        "review_certificate",
+        "materialize_snapshots",
+        "run",
+        "parser"
+      ],
+      "summary": "CPU-only, private RESSET disclosure/edge candidates; NEVER a certified graph."
+    },
+    {
+      "path": "project/scripts/build_labels.py",
+      "module": "09",
+      "status": "历史兼容，非当前风险结果",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [],
+      "summary": "Primary label entry point: nullable actual-loss R5 candidates in a NEW private directory."
+    },
+    {
+      "path": "project/scripts/build_loss_index.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "narrow_view",
+        "export_fold_views",
+        "effective_loss_folds",
+        "loss_assignment",
+        "check_panel_row",
+        "checked_panel_report",
+        "build_index",
+        "main"
+      ],
+      "summary": "Build one immutable actual-loss candidate index with four leakage-purged folds."
+    },
+    {
+      "path": "project/scripts/build_loss_panel.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "spool_returns",
+        "stock_observations",
+        "candidate_rows",
+        "summarize_counts",
+        "count_row",
+        "build_panel",
+        "main"
+      ],
+      "summary": "Stream an OBSERVED UNVERIFIED as-of universe and nullable raw-R5 outcomes."
+    },
+    {
+      "path": "project/scripts/build_module_review_views.py",
+      "module": "00",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "private_group",
+        "link",
+        "build"
+      ],
+      "summary": "Build generated code catalogs and PRIVATE relative-link inspection views only."
+    },
+    {
+      "path": "project/scripts/build_sft_dataset.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "normalized_text",
+        "user_prompt",
+        "system_prompt",
+        "main"
+      ],
+      "summary": "Convert explicitly human-accepted, source-verified gold to split chat JSONL."
+    },
+    {
+      "path": "project/scripts/build_stage12_presentation.py",
+      "module": "08",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "esc",
+        "number",
+        "table",
+        "section",
+        "plot",
+        "learning_chart",
+        "build"
+      ],
+      "summary": "Build a private Chinese PDF/CSV presentation from independently verified real results."
+    },
+    {
+      "path": "project/scripts/candidate_fold_dataset.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "CandidateFoldDataset"
+      ],
+      "summary": "Read-only shared-cache adapter for the explicitly authorized CPU pilot."
+    },
+    {
+      "path": "project/scripts/checkpoint_store_v2.py",
+      "module": "06",
+      "status": "版本化v2加固，验证范围见模块说明",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "digest",
+        "atomic_json",
+        "CheckpointStore"
+      ],
+      "summary": "Immutable checkpoint generations; publish one atomic pointer last."
+    },
+    {
+      "path": "project/scripts/compare_rebuilt_labels.py",
+      "module": "09",
+      "status": "历史兼容，非当前风险结果",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "content_digest",
+        "main"
+      ],
+      "summary": "Compare every decompressed CSV byte of existing and rebuilt label panels."
+    },
+    {
+      "path": "project/scripts/cpu_preparation_progress.py",
+      "module": "00",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "_validate",
+        "validate_state",
+        "load_state"
+      ],
+      "summary": "Validate public CPU-stage aggregates, never approve training or copy private rows."
+    },
+    {
+      "path": "project/scripts/diagnose_stage12_volatility.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "diagnose"
+      ],
+      "summary": "Analytic price-risk mechanism diagnostic, train/selection only, NO training."
+    },
+    {
+      "path": "project/scripts/distributional_stage12_model.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "loss_bin_probabilities",
+        "DistributionalPriceRelation"
+      ],
+      "summary": "Untrained experimental alternative: log-gross-return mean/volatility experts."
+    },
+    {
+      "path": "project/scripts/evaluate_event_extractor.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "normalize",
+        "span_text",
+        "evidence_summary",
+        "prf",
+        "main"
+      ],
+      "summary": "Evaluate JSON extraction on a held-out annotated chat JSONL file."
+    },
+    {
+      "path": "project/scripts/evaluate_financial_relation_segments.py",
+      "module": "07",
+      "status": "已完成实验绑定v1，不硬接v2身份",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "clean",
+        "read_bootstrap",
+        "verify_fold",
+        "scoped_frames",
+        "bootstrap_part",
+        "finish",
+        "evaluate_stage"
+      ],
+      "summary": "Independent member/metric verification and date-bootstrap split into short stages."
+    },
+    {
+      "path": "project/scripts/evaluate_financial_relation_stage12.py",
+      "module": "07",
+      "status": "已完成实验绑定v1，不硬接v2身份",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "valid_probability",
+        "verify_inputs",
+        "verify_group",
+        "bootstrap",
+        "evaluate"
+      ],
+      "summary": "Independent saved-result verification, never imports a model or optimizer."
+    },
+    {
+      "path": "project/scripts/evaluate_optimized_stage12.py",
+      "module": "07",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "bootstrap",
+        "evaluate"
+      ],
+      "summary": "Independent final500 saved-result verification; never trains or infers a model."
+    },
+    {
+      "path": "project/scripts/evaluate_predictions.py",
+      "module": "07",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "_average",
+        "_known_binary",
+        "metrics",
+        "fold_groups",
+        "moving_block_dates",
+        "paired_ci",
+        "_validate_frame",
+        "evaluate",
+        "risk_aggregates",
+        "evaluate_risk",
+        "main"
+      ],
+      "summary": "Actual-loss evaluation, unknown-outcome coverage and paired moving date blocks."
+    },
+    {
+      "path": "project/scripts/evaluate_stage12_results.py",
+      "module": "07",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "digest",
+        "save",
+        "read_json",
+        "check_hashes",
+        "read_frame",
+        "source_members",
+        "check_members",
+        "scale",
+        "calibration_threshold",
+        "verify_calibration",
+        "binary_metrics",
+        "metrics",
+        "check_report_metrics",
+        "weighted_ap_replicates",
+        "date_resample_counts",
+        "paired_bootstrap",
+        "flat_metrics",
+        "evaluate"
+      ],
+      "summary": "Independent numerical/member audit and paired date bootstrap of saved stage12 results."
+    },
+    {
+      "path": "project/scripts/evaluate_stage12_results_v2.py",
+      "module": "07",
+      "status": "版本化v2加固，验证范围见模块说明",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "validated_frame",
+        "undefined_risk",
+        "metrics"
+      ],
+      "summary": "Versioned empty/unknown-safe metrics; known-outcome v1 numbers stay unchanged."
+    },
+    {
+      "path": "project/scripts/evaluation_contract_v2.py",
+      "module": "07",
+      "status": "版本化v2加固，验证范围见模块说明",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "MatrixSpec",
+        "validate_reports",
+        "validate_bootstrap_part",
+        "validate_groups",
+        "feature_contract"
+      ],
+      "summary": "Strict, protocol-derived report and bootstrap matrices; no model execution."
+    },
+    {
+      "path": "project/scripts/event_producer_sources.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "validate_policy",
+        "json_lines",
+        "paired_sources",
+        "with_source_quality",
+        "feature_window",
+        "preflight"
+      ],
+      "summary": "Read-only original/anonymous input pairing and source-only producer preflight."
+    },
+    {
+      "path": "project/scripts/event_producer_tokens.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "TokenPolicyUnavailable",
+        "tokenize_body",
+        "tokenize_supervised"
+      ],
+      "summary": "Boundary-isolated body tokenization; no model load, downloads or gold inputs."
+    },
+    {
+      "path": "project/scripts/execution_contract_v2.py",
+      "module": "06",
+      "status": "版本化v2加固，验证范围见模块说明",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "sha",
+        "safe_path",
+        "check_lifecycle",
+        "dependencies",
+        "verify_hashes",
+        "verify_common",
+        "command_tokens",
+        "validate_record",
+        "register_record"
+      ],
+      "summary": "Portable, fail-closed execution contracts; records are not user permission."
+    },
+    {
+      "path": "project/scripts/extraction_runtime_contract.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "adapter_files",
+        "named_hashes",
+        "adapter_binding",
+        "validate_adapter_binding"
+      ],
+      "summary": "File bindings shared by SFT, evaluation and frozen event production."
+    },
+    {
+      "path": "project/scripts/extraction_schema.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "parse_json_output",
+        "strict_json_output"
+      ],
+      "summary": "Strict raw JSON contract and explicitly permissive recovery parser."
+    },
+    {
+      "path": "project/scripts/financial_relation_bounded_training.py",
+      "module": "06",
+      "status": "已完成实验绑定v1，不硬接v2身份",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "expired",
+        "train_group"
+      ],
+      "summary": "Checkpoint-boundary wall limits, unchanged financial model/loss/epoch budget."
+    },
+    {
+      "path": "project/scripts/financial_relation_stage12_data.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "extra_features",
+        "pair_graph",
+        "graph_summary",
+        "prepare",
+        "FinancialFold"
+      ],
+      "summary": "Past-only price/volume and tail features; candidate stock relation adaptation."
+    },
+    {
+      "path": "project/scripts/financial_relation_stage12_model.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "four_bins",
+        "FinancialSpillover"
+      ],
+      "summary": "Attribute-conditioned stock spillover, explicitly ADGAT-inspired not replicated."
+    },
+    {
+      "path": "project/scripts/frozen_event_cache_io.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "digest_json",
+        "text_hash",
+        "is_hash",
+        "atomic_json",
+        "artifact_identity",
+        "validate_identity",
+        "body_vector",
+        "predicted_fields",
+        "unavailable_cache",
+        "write_cache",
+        "load_cache",
+        "main"
+      ],
+      "summary": "CPU-only frozen-event interchange. Never loads/downloads a model or invents real vectors."
+    },
+    {
+      "path": "project/scripts/input_control_receipts.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "exact",
+        "literal",
+        "count",
+        "validate_receipt",
+        "load_receipt"
+      ],
+      "summary": "Closed-schema public CPU control receipts; never approve training or certification."
+    },
+    {
+      "path": "project/scripts/input_transform_controls.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "ordinal",
+        "validate_edges",
+        "graph_invariants",
+        "rewire_graph",
+        "validate_source",
+        "anonymize_source",
+        "write_anonymous_cache",
+        "validate_information_group",
+        "information_view"
+      ],
+      "summary": "CPU input controls, not financial results or an authority to accept real graphs."
+    },
+    {
+      "path": "project/scripts/local_event_producer.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "local_artifacts",
+        "LocalQwenEngine",
+        "chunks",
+        "execute_shards",
+        "main"
+      ],
+      "summary": "Local frozen Qwen producer: source preflight by default, explicit CUDA inference only."
+    },
+    {
+      "path": "project/scripts/local_revised_event_producer.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "revised_pairs",
+        "main"
+      ],
+      "summary": "Source-only preflight for revised original events; inference requires a separate flag."
+    },
+    {
+      "path": "project/scripts/loss_targets.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "canonical_day",
+        "source_key",
+        "ReturnObservation",
+        "parse_return",
+        "labels_from_return",
+        "compound_five",
+        "outcome_at",
+        "coverage_bounds",
+        "target_identity",
+        "stable_index_id",
+        "approved_folds"
+      ],
+      "summary": "Actual five MARKET-session endpoint loss, not FF3 residual or drawdown."
+    },
+    {
+      "path": "project/scripts/merge_candidate_sources.py",
+      "module": "01",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "readonly",
+        "atomic_json",
+        "defaults",
+        "receipt_inputs",
+        "assert_table_keys",
+        "OriginalValidator",
+        "primary_row",
+        "primary_rows",
+        "verified_prefix",
+        "export_primary",
+        "archive_rows",
+        "build_quote_extension",
+        "first_evidence_ledger",
+        "QuoteIdentityAdapter",
+        "merge",
+        "main"
+      ],
+      "summary": "Private CPU PRIMARY source export and lazy quote/identity evidence adapters."
+    },
+    {
+      "path": "project/scripts/model_execution_policy.py",
+      "module": "09",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "require_model_execution"
+      ],
+      "summary": "Current user execution permission, separate from historical experiment artifacts."
+    },
+    {
+      "path": "project/scripts/module_catalog.py",
+      "module": "00",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "owner",
+        "catalog"
+      ],
+      "summary": "Explicit code ownership and read-only module inventory, no model execution."
+    },
+    {
+      "path": "project/scripts/normalize_daily_market.py",
+      "module": "01",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "compact",
+        "resolve_columns",
+        "open_csv_member",
+        "numeric",
+        "canonical_date",
+        "as_output_value",
+        "main"
+      ],
+      "summary": "Normalize selected RESSET DRESSTK CSV exports without loading them in memory."
+    },
+    {
+      "path": "project/scripts/optimized_stage12_data.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "ResearchCohort",
+        "return_features",
+        "prepare_fold",
+        "OptimizedFold"
+      ],
+      "summary": "Versioned multi-scale price features and variable-sized candidate cohorts."
+    },
+    {
+      "path": "project/scripts/optimized_stage12_model.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "ResidualBlock",
+        "CausalSequence",
+        "EnrichedPriceRelation",
+        "training_loss"
+      ],
+      "summary": "Experimental enriched price/peer experts, no earnings or formal graph acceptance."
+    },
+    {
+      "path": "project/scripts/point_in_time.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "available_session",
+        "snapshot_at",
+        "temporal_partition"
+      ],
+      "summary": "Strict calendar joins and replacement snapshots; stdlib audit helpers."
+    },
+    {
+      "path": "project/scripts/preflight_extraction_tokens.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "main"
+      ],
+      "summary": "Check real local tokenizer budgets without loading a neural model or downloading."
+    },
+    {
+      "path": "project/scripts/preparation_progress.py",
+      "module": "00",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "keys",
+        "integer",
+        "boolean",
+        "iso",
+        "sha",
+        "counts",
+        "validate_progress",
+        "progress_snapshot",
+        "validate_audit_summary",
+        "load_progress"
+      ],
+      "summary": "Closed public progress schema, separate from the frozen numerical protocol."
+    },
+    {
+      "path": "project/scripts/prepare_announcement_annotations.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "event_id",
+        "proposed_split",
+        "allocate_quotas",
+        "stratified_sample",
+        "write_template",
+        "main"
+      ],
+      "summary": "Create a reproducible, stratified manual-annotation pack from earnings events."
+    },
+    {
+      "path": "project/scripts/prepare_confirmed_annotation_materials.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "confirm_pilot",
+        "checked_audit",
+        "source_columns",
+        "ordered_remaining",
+        "verify_remaining_book",
+        "write_remaining",
+        "main"
+      ],
+      "summary": "Prepare user-confirmed pilot supervision and screened remaining annotation books."
+    },
+    {
+      "path": "project/scripts/prepare_expanded_stage12_graphs.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "prepare"
+      ],
+      "summary": "Expand asof development cohort and prepare historical candidate graphs; no models."
+    },
+    {
+      "path": "project/scripts/prepare_experiment_matrix.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "matrix",
+        "check_gates",
+        "preflight",
+        "main"
+      ],
+      "summary": "Declare/check a CPU preparation matrix, never launch financial optimization."
+    },
+    {
+      "path": "project/scripts/prepare_extraction_dataset.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "candidate_item",
+        "write_jsonl",
+        "export_candidates",
+        "main"
+      ],
+      "summary": "Export versioned extraction candidates without granting Gold or model execution."
+    },
+    {
+      "path": "project/scripts/prepare_extraction_launch.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "main"
+      ],
+      "summary": "Inventory local resources and write frozen job specifications; execute no model."
+    },
+    {
+      "path": "project/scripts/prepare_optimized_stage12_inputs.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "prepare"
+      ],
+      "summary": "Prepare versioned optimized price inputs only; no model execution."
+    },
+    {
+      "path": "project/scripts/prepare_stage12_graphs.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "prepare"
+      ],
+      "summary": "Daily point-in-time shared-holder CANDIDATES for a predeclared development cohort."
+    },
+    {
+      "path": "project/scripts/probability_calibration.py",
+      "module": "07",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "normalized_probabilities",
+        "temperature_scale",
+        "cumulative_probabilities",
+        "validation_partition",
+        "_calibration_labels",
+        "fit_temperature",
+        "select_threshold"
+      ],
+      "summary": "Final-mixture four-bin temperature calibration and validation-only thresholds."
+    },
+    {
+      "path": "project/scripts/publication_guard.py",
+      "module": "09",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "check_path",
+        "review"
+      ],
+      "summary": "Explicit public path rules; ignored extensions alone are not a release gate."
+    },
+    {
+      "path": "project/scripts/rebuild_textchecked_annotation_pilot.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "choose_pilot",
+        "build",
+        "main"
+      ],
+      "summary": "Revised 200/42 pilot from original locked train members with source text checks."
+    },
+    {
+      "path": "project/scripts/render_candidate_graph_diagnostics.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "checked_data",
+        "tex",
+        "render",
+        "main"
+      ],
+      "summary": "Render only reviewed anonymous candidate-graph aggregates, not risk results."
+    },
+    {
+      "path": "project/scripts/research_model.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "_nonnegative",
+        "_unit",
+        "weighted_mean",
+        "peer_messages",
+        "reliability_mixture",
+        "loss_probabilities",
+        "MaskedTemporalEncoder",
+        "DisclosureModel"
+      ],
+      "summary": "Actual five-session loss probabilities; synthetic CPU implementation, not efficacy evidence."
+    },
+    {
+      "path": "project/scripts/risk_batch_contract.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "_boolean",
+        "_integer",
+        "_dates",
+        "_sha_string",
+        "RiskBatchContract"
+      ],
+      "summary": "Fail-closed interface for future point-in-time daily risk assemblers."
+    },
+    {
+      "path": "project/scripts/run_candidate_cpu_baselines.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "check_protocol",
+        "atomic_torch",
+        "ap5",
+        "train_gru",
+        "predict",
+        "prediction_frame",
+        "evaluate_candidate",
+        "run",
+        "main"
+      ],
+      "summary": "User-authorized, bounded real CANDIDATE CPU development pilot, not formal research."
+    },
+    {
+      "path": "project/scripts/run_candidate_pipeline.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "atomic_json",
+        "stage_command",
+        "accepted_stage",
+        "run_pipeline",
+        "main"
+      ],
+      "summary": "Resumable CPU candidate pipeline; never optimizes a financial model."
+    },
+    {
+      "path": "project/scripts/run_financial_relation_segment.py",
+      "module": "06",
+      "status": "已完成实验绑定v1，不硬接v2身份",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "initialize",
+        "require_common",
+        "settings",
+        "tree_component",
+        "select_tree",
+        "seal_selection",
+        "lock_training",
+        "reports",
+        "main"
+      ],
+      "summary": "Registered finite stages, never relaunches the stopped two-hour all-in-one job."
+    },
+    {
+      "path": "project/scripts/run_financial_relation_stage12.py",
+      "module": "06",
+      "status": "已完成实验绑定v1，不硬接v2身份",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "inference",
+        "train_group",
+        "FactorizedTrees",
+        "trees",
+        "config",
+        "artifacts",
+        "run"
+      ],
+      "summary": "Finite registered CPU price/stock-relation development and locked reporting."
+    },
+    {
+      "path": "project/scripts/run_financial_relation_v2.py",
+      "module": "06",
+      "status": "版本化v2加固，验证范围见模块说明",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "run",
+        "parser"
+      ],
+      "summary": "Portable v2 preflight/bounded neural stage, never adopts a completed v1 identity."
+    },
+    {
+      "path": "project/scripts/run_loss_baselines.py",
+      "module": "09",
+      "status": "历史兼容，非当前风险结果",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "_key_hash",
+        "tabular_day",
+        "tabular_view",
+        "TrainOnlyTransform",
+        "search_configurations",
+        "_classifier",
+        "classifier_probabilities",
+        "run_synthetic_baselines",
+        "main"
+      ],
+      "summary": "SYNTHETIC-only four-bin Logit/LightGBM tabular engineering runner."
+    },
+    {
+      "path": "project/scripts/run_optimized_stage12_final.py",
+      "module": "06",
+      "status": "已完成实验绑定v1，不硬接v2身份",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "train_group",
+        "infer_final",
+        "calibrate_and_report",
+        "baseline_only",
+        "load_baselines",
+        "run"
+      ],
+      "summary": "Locked enriched price/graph configuration, expanded cohort, five-seed training."
+    },
+    {
+      "path": "project/scripts/run_optimized_stage12_search.py",
+      "module": "06",
+      "status": "已完成实验绑定v1，不硬接v2身份",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "chunks",
+        "require_record",
+        "infer_selection",
+        "model_scheduler",
+        "fit",
+        "raw_summary",
+        "baseline_search",
+        "run"
+      ],
+      "summary": "User-authorized CPU optimization, STRICTLY train/selection only."
+    },
+    {
+      "path": "project/scripts/run_safe_regression.py",
+      "module": "09",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "checked_tests",
+        "main"
+      ],
+      "summary": "Explicit non-fitting regression suite; never defaults to full discovery."
+    },
+    {
+      "path": "project/scripts/run_stage12_experiments.py",
+      "module": "06",
+      "status": "已完成实验绑定v1，不硬接v2身份",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "chunk",
+        "ap5",
+        "prediction_frame",
+        "infer",
+        "threshold_f2",
+        "score",
+        "artifact_hashes",
+        "verify_artifacts",
+        "verify_report",
+        "train",
+        "finalize",
+        "baselines",
+        "run"
+      ],
+      "summary": "User-authorized real candidate CPU price/price-relation experiments, no Qwen."
+    },
+    {
+      "path": "project/scripts/stage12_model_data.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "Stage12Dataset",
+        "CandidatePriceRelationModel"
+      ],
+      "summary": "Real cached price inputs and explicit UNACCEPTED relation model for stage12 only."
+    },
+    {
+      "path": "project/scripts/test_actual_loss_data.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "weekdays",
+        "write_csv",
+        "as_strings",
+        "EconomicTargetTests",
+        "AsOfUniverseTests",
+        "NewFoldTests",
+        "StreamingPipelineTests"
+      ],
+      "summary": "Synthetic CPU acceptance for actual loss, as-of candidates and immutable folds."
+    },
+    {
+      "path": "project/scripts/test_agent_handoff_index.py",
+      "module": "00",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": true,
+      "functions": [
+        "AgentIndexTests"
+      ],
+      "summary": "Private, non-authorizing handoff index helpers; no vendor data required."
+    },
+    {
+      "path": "project/scripts/test_annotation_source_newlines.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "source",
+        "AnnotationSourceNewlineTests"
+      ],
+      "summary": "Accept line-ending-only annotation source differences, never content edits."
+    },
+    {
+      "path": "project/scripts/test_annotation_text_sources.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "SourceTextTests"
+      ],
+      "summary": "File/text-only truncation screening tests; no model execution."
+    },
+    {
+      "path": "project/scripts/test_annotation_workbench.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "fixture",
+        "completed",
+        "AnnotationWorkbookTests",
+        "GoldWorkflowTests"
+      ],
+      "summary": "Synthetic tests only: no manual gold or financial result is fabricated."
+    },
+    {
+      "path": "project/scripts/test_apply_annotation_pilot_rules.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "fixture",
+        "PilotResolutionTests"
+      ],
+      "summary": "File-only tests of the explicitly authorized five-row resolution."
+    },
+    {
+      "path": "project/scripts/test_bit_school_docs.py",
+      "module": "08",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "SchoolDocumentTests"
+      ],
+      "summary": "Synthetic form regressions; no institutional approval is inferred from output."
+    },
+    {
+      "path": "project/scripts/test_candidate_cpu_baselines.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "CandidatePilotTests"
+      ],
+      "summary": "Synthetic gate/probability tests for the bounded real-candidate pilot entry."
+    },
+    {
+      "path": "project/scripts/test_candidate_fold_cache.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "FoldCacheHelpers"
+      ],
+      "summary": "Training-only transforms and historical mapping tests, not financial evidence."
+    },
+    {
+      "path": "project/scripts/test_candidate_pipeline.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "CandidatePipelineTests"
+      ],
+      "summary": "Checkpoint/ordering guards for candidate orchestration, not financial tests."
+    },
+    {
+      "path": "project/scripts/test_candidate_price_batches.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "CandidatePriceTests"
+      ],
+      "summary": "Toy-source tests for real-file adapter contracts; no financial model training."
+    },
+    {
+      "path": "project/scripts/test_candidate_quote_batches.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "CandidateQuoteTests"
+      ],
+      "summary": "Past-only quote transforms; no financial optimization/score tests."
+    },
+    {
+      "path": "project/scripts/test_cleaned_data_catalog.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "fixture",
+        "CleanedCatalogTests"
+      ],
+      "summary": "Bounded synthetic catalog tests; links never become new cleaning or training."
+    },
+    {
+      "path": "project/scripts/test_confirmed_annotation_materials.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "fixture",
+        "ConfirmedMaterialTests"
+      ],
+      "summary": "Synthetic file-only supervision, rule prompt and held-source tests."
+    },
+    {
+      "path": "project/scripts/test_contracts_v2.py",
+      "module": "06",
+      "status": "版本化v2加固，验证范围见模块说明",
+      "kind": "test",
+      "default_safe_test": true,
+      "functions": [
+        "ContractsTests"
+      ],
+      "summary": "Pure fixture execution/transaction tests; no model or optimizer is constructed."
+    },
+    {
+      "path": "project/scripts/test_cpu_preparation_progress.py",
+      "module": "00",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "CPUPreparationProgressTests"
+      ],
+      "summary": "Public CPU status rejects private rows and unearned stage upgrades."
+    },
+    {
+      "path": "project/scripts/test_data_validation.py",
+      "module": "01",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "synthetic_history",
+        "LabelReferenceTests",
+        "FoldIndexTests",
+        "ShareholderEvidenceTests"
+      ],
+      "summary": "Synthetic regression tests for independent labels, shared splits and rank evidence."
+    },
+    {
+      "path": "project/scripts/test_delivery_inventory.py",
+      "module": "01",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "workbook",
+        "DeliveryInventoryTests"
+      ],
+      "summary": "Synthetic archive/header fixtures, never real vendor data or acquisition claims."
+    },
+    {
+      "path": "project/scripts/test_distributional_stage12.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": true,
+      "functions": [
+        "DistributionalContracts"
+      ],
+      "summary": "Untrained mechanism prototype contracts, not financial results."
+    },
+    {
+      "path": "project/scripts/test_evaluation.py",
+      "module": "07",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "frame",
+        "risk_frame",
+        "EvaluationTests"
+      ],
+      "summary": "Equal-fold/seed evaluation, unknown coverage and actual moving blocks."
+    },
+    {
+      "path": "project/scripts/test_evaluation_contract_v2.py",
+      "module": "07",
+      "status": "版本化v2加固，验证范围见模块说明",
+      "kind": "test",
+      "default_safe_test": true,
+      "functions": [
+        "EvaluationV2Tests"
+      ],
+      "summary": "Synthetic probability/matrix tests; no real data or model training."
+    },
+    {
+      "path": "project/scripts/test_event_producer_sources.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "source",
+        "inputs",
+        "SourcePairTests"
+      ],
+      "summary": "Synthetic source pairing tests: no model/token inference or actual gold."
+    },
+    {
+      "path": "project/scripts/test_event_version_panel.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "make",
+        "EventVersionTests"
+      ],
+      "summary": "CPU regression tests for original event provenance and no-lookahead joins."
+    },
+    {
+      "path": "project/scripts/test_experiment_matrix.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "MatrixPreparationTests"
+      ],
+      "summary": "Declaration and gate tests; no financial optimizers are invoked."
+    },
+    {
+      "path": "project/scripts/test_extraction_preparation.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "SupervisedTokenizer",
+        "row",
+        "ExtractionPreparationTests"
+      ],
+      "summary": "File/tokenizer fixtures only; no training, model inference or downloads."
+    },
+    {
+      "path": "project/scripts/test_extractor_evidence.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "ExtractorEvidenceTests"
+      ],
+      "summary": "CPU-only evidence contract tests; these are not extractor quality results."
+    },
+    {
+      "path": "project/scripts/test_financial_relation_segments.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": true,
+      "functions": [
+        "SegmentTests"
+      ],
+      "summary": "Read-only/unit stage tests; no optimizer steps or financial scores."
+    },
+    {
+      "path": "project/scripts/test_financial_relation_stage12.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": true,
+      "functions": [
+        "FeatureTests",
+        "ModelTests"
+      ],
+      "summary": "Tensor/feature tests only, no optimizer steps or financial performance."
+    },
+    {
+      "path": "project/scripts/test_frozen_event_cache_io.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "fixture",
+        "identity",
+        "FrozenCacheTests"
+      ],
+      "summary": "Bounded synthetic CPU fixtures, explicitly NOT real Qwen embeddings."
+    },
+    {
+      "path": "project/scripts/test_github_annotation_workspace.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "GitHubAnnotationWorkspaceTests"
+      ],
+      "summary": "Read-only public annotation workspace checks; no model execution."
+    },
+    {
+      "path": "project/scripts/test_graph_diagnostic_plot.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "GraphPlotInputTests"
+      ],
+      "summary": "Validate aggregate-only plot inputs, not financial graph conclusions."
+    },
+    {
+      "path": "project/scripts/test_handoff_contract.py",
+      "module": "00",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "HandoffContractTests"
+      ],
+      "summary": "Portable handoff entry and public aggregate guards; no private data required."
+    },
+    {
+      "path": "project/scripts/test_holdings_candidate_graph.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "original_headers",
+        "columns",
+        "raw",
+        "group_records",
+        "disclosure",
+        "edge",
+        "write_source",
+        "StructureTests",
+        "SnapshotTests",
+        "GraphAndGateTests",
+        "CheckpointAndCertificateTests"
+      ],
+      "summary": "CPU regression tests: candidate structure never becomes formal acceptance."
+    },
+    {
+      "path": "project/scripts/test_input_control_receipts.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "receipt",
+        "ReceiptTests"
+      ],
+      "summary": "Reject private fields and readiness upgrades; matrix remains preparation only."
+    },
+    {
+      "path": "project/scripts/test_input_control_validation.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "CandidateValidationTests"
+      ],
+      "summary": "Point-in-time/source-local helpers for the private candidate validation CLI."
+    },
+    {
+      "path": "project/scripts/test_input_transform_controls.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "edge",
+        "graph",
+        "group",
+        "groups",
+        "GraphControlTests",
+        "AnonymousControlTests",
+        "InformationControlTests"
+      ],
+      "summary": "Synthetic input-control invariants; no real embeddings or financial claims."
+    },
+    {
+      "path": "project/scripts/test_local_event_producer.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "policy",
+        "SyntheticTokenizer",
+        "SyntheticEngine",
+        "pairs",
+        "ProducerTests"
+      ],
+      "summary": "Bounded synthetic engines/tokenizers only; never real Qwen output or gold."
+    },
+    {
+      "path": "project/scripts/test_long_proposal.py",
+      "module": "08",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "LongProposalTests"
+      ],
+      "summary": "Illustrated report regressions; synthetic templates contain no private thesis."
+    },
+    {
+      "path": "project/scripts/test_loss_baselines.py",
+      "module": "09",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "LossBaselineTests"
+      ],
+      "summary": "Synthetic-only multiclass baseline and TRAIN-only preprocessing regression tests."
+    },
+    {
+      "path": "project/scripts/test_merge_candidate_sources.py",
+      "module": "01",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "archive",
+        "MergeTests"
+      ],
+      "summary": "Synthetic CPU source merge acceptance tests; no licensed rows are published."
+    },
+    {
+      "path": "project/scripts/test_model_execution_policy.py",
+      "module": "09",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": true,
+      "functions": [
+        "ModelExecutionPauseTests"
+      ],
+      "summary": "Permission/file-only tests; never import or train a model."
+    },
+    {
+      "path": "project/scripts/test_module_catalog.py",
+      "module": "00",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": true,
+      "functions": [
+        "ModuleTests"
+      ],
+      "summary": "Explicit module coverage and safe-list metadata; no model execution."
+    },
+    {
+      "path": "project/scripts/test_optimized_stage12.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": true,
+      "functions": [
+        "fixture",
+        "OptimizedStage12Tests"
+      ],
+      "summary": "File/tensor contracts only, never a financial performance result."
+    },
+    {
+      "path": "project/scripts/test_optimized_stage12_final.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "OptimizedFinalContracts"
+      ],
+      "summary": "Final-stage file permission and phase-order contracts; no optimizer steps."
+    },
+    {
+      "path": "project/scripts/test_preparation_progress.py",
+      "module": "00",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "PreparationProgressTests"
+      ],
+      "summary": "Public progress and evidence boundaries; not financial-performance tests."
+    },
+    {
+      "path": "project/scripts/test_probability_risk.py",
+      "module": "07",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "CalibrationTests",
+        "ContractTests"
+      ],
+      "summary": "Calibration, fail-closed batch contract, unknown export and CPU resume tests."
+    },
+    {
+      "path": "project/scripts/test_protocol.py",
+      "module": "00",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "ProtocolTests"
+      ],
+      "summary": "Functional checks for observable timing and full snapshot replacement."
+    },
+    {
+      "path": "project/scripts/test_publication_guard.py",
+      "module": "09",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": true,
+      "functions": [
+        "PublicationTests"
+      ],
+      "summary": "Public path/content fixtures, no credentials or network calls."
+    },
+    {
+      "path": "project/scripts/test_research_model.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "batch",
+        "model",
+        "ModelTests"
+      ],
+      "summary": "Synthetic functional tests only; no financial performance assertions."
+    },
+    {
+      "path": "project/scripts/test_source_mapping.py",
+      "module": "01",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "SourceMappingTests"
+      ],
+      "summary": "Synthetic regressions for namespace priority and non-destructive panel checks."
+    },
+    {
+      "path": "project/scripts/test_source_recovery.py",
+      "module": "01",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "SourceRecoveryTests"
+      ],
+      "summary": "Synthetic regressions for recovered history fields and one namespace parser."
+    },
+    {
+      "path": "project/scripts/test_stage12_evaluation.py",
+      "module": "07",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": true,
+      "functions": [
+        "Stage12EvaluationTests"
+      ],
+      "summary": "Pure saved-result evaluation tests; no model fitting or inference."
+    },
+    {
+      "path": "project/scripts/test_stage12_experiments.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": true,
+      "functions": [
+        "fixture",
+        "Stage12Tests"
+      ],
+      "summary": "Stage12 contract tests, no optimizer steps or synthetic financial-score claims."
+    },
+    {
+      "path": "project/scripts/test_stage12_presentation.py",
+      "module": "08",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "Stage12PresentationTests"
+      ],
+      "summary": "Presentation engineering tests; no made-up financial charts or model execution."
+    },
+    {
+      "path": "project/scripts/test_textchecked_annotation_revision.py",
+      "module": "03",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": false,
+      "functions": [
+        "TextRevisionTests"
+      ],
+      "summary": "Text/pilot/file-only tests; never train or infer a model."
+    },
+    {
+      "path": "project/scripts/test_training_journal.py",
+      "module": "09",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": true,
+      "functions": [
+        "TrainingJournalTests"
+      ],
+      "summary": "Local training-record contracts only: no model fit/inference or credential reads."
+    },
+    {
+      "path": "project/scripts/test_training_journal_hook.py",
+      "module": "09",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "test",
+      "default_safe_test": true,
+      "functions": [
+        "JournalDispatchTests"
+      ],
+      "summary": "Parser regression tests; never launches any trainer."
+    },
+    {
+      "path": "project/scripts/train_qlora.py",
+      "module": "04",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "ChatJsonlDataset",
+        "CausalPaddingCollator",
+        "main"
+      ],
+      "summary": "Single-GPU QLoRA SFT runner for the manually labeled announcement dataset."
+    },
+    {
+      "path": "project/scripts/train_research_model.py",
+      "module": "06",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "synthetic_batch",
+        "create_synthetic_manifest",
+        "predictions",
+        "_rng_state",
+        "_restore_rng",
+        "save_checkpoint",
+        "restore_checkpoint",
+        "train_synthetic",
+        "main"
+      ],
+      "summary": "Strict-contract SYNTHETIC CPU training, calibration, prediction-universe export."
+    },
+    {
+      "path": "project/scripts/training_journal.py",
+      "module": "09",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "now",
+        "sha",
+        "safe_path",
+        "command_parts",
+        "check_spec",
+        "register",
+        "validate",
+        "hook"
+      ],
+      "summary": "Local immutable pre-training declarations and a Claude Bash preflight hook."
+    },
+    {
+      "path": "project/scripts/training_journal_hook.py",
+      "module": "09",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "is_syntax_compilation",
+        "dispatch"
+      ],
+      "summary": "Narrow non-executing Python-module dispatch; retain the existing training guard."
+    },
+    {
+      "path": "project/scripts/validate_input_controls.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "candidate_sectors",
+        "edge_rows",
+        "literal_spans",
+        "build_anonymous_inputs",
+        "build_information_views",
+        "run",
+        "main"
+      ],
+      "summary": "Private candidate input-control validation, never financial training or certification."
+    },
+    {
+      "path": "project/scripts/validate_tail_labels.py",
+      "module": "09",
+      "status": "历史兼容，非当前风险结果",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "reference_labels",
+        "profile_returns",
+        "select_stocks",
+        "compare_panel",
+        "main"
+      ],
+      "summary": "Independently reconstruct sampled labels with NumPy SVD least squares."
+    },
+    {
+      "path": "project/scripts/validation_io.py",
+      "module": "01",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "csv_rows",
+        "number",
+        "sha256",
+        "fingerprints",
+        "unchanged",
+        "new_private_directory",
+        "environment",
+        "write_json",
+        "selected_factors"
+      ],
+      "summary": "Shared provenance and private-output checks for CPU data acceptance tools."
+    },
+    {
+      "path": "project/scripts/verify_fold_index.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "expected_split",
+        "verify",
+        "main"
+      ],
+      "summary": "Read back every shared-index row and independently check labels and boundaries."
+    },
+    {
+      "path": "project/scripts/verify_loss_index.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "expected_split",
+        "reference_outcome",
+        "reference_candidates",
+        "verify_rows",
+        "verify_index",
+        "main"
+      ],
+      "summary": "Full private readback against raw source keys and an independent R5 reference."
+    },
+    {
+      "path": "project/scripts/verify_optimized_selection.py",
+      "module": "07",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "probabilities",
+        "ap",
+        "verify"
+      ],
+      "summary": "Independent saved validation-probability audit, never model inference/test access."
+    },
+    {
+      "path": "project/scripts/verify_optimized_stage12_inputs.py",
+      "module": "02",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "verify"
+      ],
+      "summary": "Read-only independent membership, normalization and sampled history audit."
+    },
+    {
+      "path": "project/scripts/verify_stage12_relations.py",
+      "module": "05",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "verify"
+      ],
+      "summary": "Read-only independent source/NPZ/asof audit of private candidate stage12 graphs."
+    },
+    {
+      "path": "scripts/build_long_proposal.py",
+      "module": "08",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "digest",
+        "escape",
+        "bibliography",
+        "data_tables",
+        "original_class",
+        "private_directory",
+        "refresh_inputs",
+        "prepare",
+        "verify_bundle_inputs",
+        "source_bundle",
+        "compile_report",
+        "main"
+      ],
+      "summary": "Build the ACTUAL-loss illustrated master's proposal in a new private directory."
+    },
+    {
+      "path": "scripts/build_tail_risk_labels.py",
+      "module": "09",
+      "status": "历史兼容，非当前风险结果",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "write_selected_factors",
+        "main"
+      ],
+      "summary": "Historical diagnostic only: reproduce the retired FF3 residual labels."
+    },
+    {
+      "path": "scripts/export_bit_school_docs.py",
+      "module": "08",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "normalized",
+        "style_run",
+        "format_paragraph",
+        "clear_cell",
+        "set_cell",
+        "fill_cover",
+        "grid_table",
+        "append_markdown",
+        "allow_table_pages",
+        "page_number",
+        "set_running_style",
+        "save_draft",
+        "review",
+        "assessment",
+        "main"
+      ],
+      "summary": "Fill converted BIT master's templates; never fabricate assessment or signatures."
+    },
+    {
+      "path": "scripts/prepare_resset.py",
+      "module": "01",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "TableSpec",
+        "column_number",
+        "cell_value",
+        "load_shared_strings",
+        "row_cells",
+        "iter_row_bodies",
+        "matching_archive",
+        "resolve_columns",
+        "convert_workbook",
+        "main"
+      ],
+      "summary": "Stream selected RESSET XLSX fields into local compressed CSV files."
+    },
+    {
+      "path": "scripts/resset_xlsx_audit.py",
+      "module": "01",
+      "status": "实现/测试，按模块说明区分验证层级",
+      "kind": "implementation",
+      "default_safe_test": false,
+      "functions": [
+        "workbook_sheet_path",
+        "first_row",
+        "resolve_shared_strings",
+        "declared_dimension",
+        "count_rows_fast",
+        "audit_xlsx",
+        "main"
+      ],
+      "summary": "Read-only audit of XLSX workbooks inside the exported RESSET ZIP files."
+    }
+  ],
+  "generated_from": "project/scripts/module_catalog.py"
+}
