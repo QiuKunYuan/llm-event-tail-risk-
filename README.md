@@ -87,6 +87,6 @@ python3 project/scripts/run_safe_regression.py
 
 ## GitHub发布说明
 
-目标仓库为`git@github.com:QiuKunYuan/llm-event-tail-risk-.git`，用户已指定直接更新`main`。本轮先按公开安全白名单正常提交并快进推送代码、文稿、聚合与归档说明，不`git add .`、不force push。
+目标仓库为`git@github.com:QiuKunYuan/llm-event-tail-risk-.git`。2026-12-31已按用户指令直接正常快进更新[main](https://github.com/QiuKunYuan/llm-event-tail-risk-/tree/main)，发布经审阅的代码、文稿、聚合与归档说明，独立远端SHA核验成功；不是仅提交到整理分支。未`git add .`、未force push。
 
 用户已选择私有仓库全量资料归档；该许可只适用于确认私有的目标仓库，不包括公开再分发、其它平台或新增费用。目前SSH可推送，但GitHub CLI未登录，网页访问出现DNS错误，仓库私有属性和LFS可用容量尚未核实。私有原件与几十GB缓存仍忽略，不能冒称已全量上传。**实际main发布与资料上传是两项状态**，以[唯一接手入口](docs/交接/实验接手入口.md)和独立远端SHA回执为准。
