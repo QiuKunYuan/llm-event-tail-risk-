@@ -6,7 +6,7 @@ import subprocess
 from module_catalog import owner
 
 ANNOTATIONS={f'标注工作区/{name}.xlsx' for name in ['先做_200条_A','独立试标_42条_B','已标注_200条_A','已标注_42条_B','先做_200条_A_正文核查v2','独立试标_42条_B_正文核查v2','已标注_200条_A_正文核查v2','已标注_42条_B_正文核查v2']}
-PRIVATE_PREFIX=('RESSET论文数据/','清洗数据/','训练实验记录/','.thesis-validation/','论文/','本地内容检查_','data/raw/','project/outputs/')
+PRIVATE_PREFIX=('研究资料/','RESSET论文数据/','清洗数据/','训练实验记录/','.thesis-validation/','论文/','本地内容检查_','data/raw/','project/outputs/')
 DATA_SUFFIX={'.npy','.npz','.pt','.pth','.safetensors','.joblib','.sqlite','.sqlite3','.jsonl','.log','.deb'}
 SECRET=re.compile(rb'(?m)^-----BEGIN [^\n]*PRIVATE KEY-----|\b(?:AKIA[A-Z0-9]{16}|LTAI[A-Za-z0-9]{20,})\b')
 PRIVATE_LABEL=re.compile(r'\b(?:B145|B190|B215|B239|A696|A982|A1112|A1221)\b')
@@ -15,7 +15,7 @@ PRIVATE_LABEL=re.compile(r'\b(?:B145|B190|B215|B239|A696|A982|A1112|A1221)\b')
 def check_path(path,content,tracked=(),historical=False):
     p=Path(path)
     if str(p)=='project/outputs/.gitkeep' and not content.strip() and str(p) in tracked:return
-    if p.is_absolute() or '..' in p.parts or any(x in {'.git','.ssh','.aliyun','.ossutil','credentials'} for x in p.parts) or str(p).startswith(PRIVATE_PREFIX):raise ValueError('Private/external release path')
+    if p.is_absolute() or '..' in p.parts or any(x in {'.git','.ssh','.aliyun','.ossutil','credentials'} for x in p.parts) or (str(p).startswith(PRIVATE_PREFIX) and str(p)!='研究资料/README.md'):raise ValueError('Private/external release path')
     if str(p)=='project/config/model_execution_policy.json':
         if historical:
             d=json.loads(content)
@@ -30,6 +30,7 @@ def check_path(path,content,tracked=(),historical=False):
     if p.suffix=='.py' and str(p).startswith(('project/scripts/','scripts/')):owner(p)
     elif str(p) in ANNOTATIONS:pass
     elif str(p) in tracked:pass
+    elif str(p)=='研究资料/README.md':pass
     elif str(p).startswith(('docs/模块/','docs/数据准备/')) and p.suffix in {'.md','.json'}:pass
     elif p.parent==Path('project/config') and p.suffix=='.json':pass
     elif str(p) in {'README.md','AGENTS.md','CLAUDE.md','.gitignore'}:pass

@@ -37,6 +37,10 @@ node_modules/
 *.npz
 wandb/
 
+# Physical research assets remain ignored until private visibility/LFS capacity is verified.
+/研究资料/*
+!/研究资料/README.md
+
 # Local execution permission is not inherited by a public clone.
 /project/config/model_execution_policy.json
 /.thesis-validation/
