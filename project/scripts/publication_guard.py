@@ -1,4 +1,5 @@
 """Explicit public path rules; ignored extensions alone are not a release gate."""
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -10,6 +11,25 @@ PRIVATE_PREFIX=('研究资料/','RESSET论文数据/','清洗数据/','训练实
 DATA_SUFFIX={'.npy','.npz','.pt','.pth','.safetensors','.joblib','.sqlite','.sqlite3','.jsonl','.log','.deb'}
 SECRET=re.compile(rb'(?m)^-----BEGIN [^\n]*PRIVATE KEY-----|\b(?:AKIA[A-Z0-9]{16}|LTAI[A-Za-z0-9]{20,})\b')
 PRIVATE_LABEL=re.compile(r'\b(?:B145|B190|B215|B239|A696|A982|A1112|A1221)\b')
+MODEL_RELEASE='models/financial-relation-500-20261229'
+MODEL_MANIFEST_SHA256='6fe45ea84ca5cbd1f86424c34fa2dfa56ebf9b1bdae91c6ed605243e5ac60191'
+MODEL_DOCUMENTS={'models/README.md',MODEL_RELEASE+'/README.md',MODEL_RELEASE+'/manifest.json'}
+
+
+def model_release_files():
+    # Only this reviewed, hash-pinned final-weight release is an authorized exception.
+    path=Path(__file__).resolve().parents[2]/MODEL_RELEASE/'manifest.json'
+    try:content=path.read_bytes()
+    except OSError as e:raise ValueError('Reviewed model manifest missing') from e
+    if hashlib.sha256(content).hexdigest()!=MODEL_MANIFEST_SHA256:raise ValueError('Reviewed model manifest changed')
+    files={}
+    for item in json.loads(content)['artifacts']:
+        p=Path(item['path'])
+        if p.is_absolute() or '..' in p.parts or p.suffix not in {'.pt','.txt'}:raise ValueError('Invalid model artifact path')
+        name=MODEL_RELEASE+'/'+str(p)
+        if name in files:raise ValueError('Duplicate model artifact')
+        files[name]=item['sha256']
+    return files
 
 
 def check_path(path,content,tracked=(),historical=False):
@@ -24,11 +44,20 @@ def check_path(path,content,tracked=(),historical=False):
     if str(p)=='project/config/model_execution_policy.example.json':
         d=json.loads(content)
         if d.get('training_allowed') is not False or d.get('model_inference_allowed') is not False or d.get('allowed_execution_profiles') or d.get('explicit_new_user_execution_instruction'):raise ValueError('Example must not carry execution permission')
-    if p.suffix in DATA_SUFFIX or str(p).endswith(('.csv.gz','.tar.gz')):raise ValueError('Private artifact type')
+    model_artifact=False
+    if str(p).startswith('models/'):
+        if str(p)==MODEL_RELEASE+'/manifest.json':
+            if hashlib.sha256(content).hexdigest()!=MODEL_MANIFEST_SHA256:raise ValueError('Unreviewed model manifest')
+        elif str(p) not in MODEL_DOCUMENTS:
+            expected=model_release_files().get(str(p))
+            if expected is None or hashlib.sha256(content).hexdigest()!=expected:raise ValueError('Unapproved or changed model artifact')
+            model_artifact=True
+    if (p.suffix in DATA_SUFFIX and not model_artifact) or str(p).endswith(('.csv.gz','.tar.gz')):raise ValueError('Private artifact type')
     if p.suffix=='.xlsx' and str(p) not in ANNOTATIONS:raise ValueError('Unapproved annotation workbook')
     if p.suffix=='.zip' and str(p)!='docs/开题报告/北理工专硕/开题报告-邱琨原-LaTeX源码.zip':raise ValueError('Unreviewed archive')
     if p.suffix=='.py' and str(p).startswith(('project/scripts/','scripts/')):owner(p)
     elif str(p) in ANNOTATIONS:pass
+    elif model_artifact or str(p) in MODEL_DOCUMENTS:pass
     elif str(p) in tracked:pass
     elif str(p)=='研究资料/README.md':pass
     elif str(p).startswith(('docs/模块/','docs/数据准备/')) and p.suffix in {'.md','.json'}:pass

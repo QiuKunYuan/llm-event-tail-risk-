@@ -1,0 +1,2055 @@
+{
+  "schema_version": 1,
+  "release": "financial-relation-500-20261229",
+  "authorization": "2026-12-31_user_requested_models_only_no_data",
+  "scope": "locked_final_models_only",
+  "folds": [
+    "2021",
+    "2022",
+    "2023",
+    "2024-partial"
+  ],
+  "neural_seeds": [
+    42,
+    2024,
+    7,
+    123,
+    3407
+  ],
+  "logical_models": 52,
+  "weight_files": 68,
+  "weight_bytes": 78272043,
+  "source_independent_result_sha256": "5a478a9e6039df01d7c76cfe7f71763a8941e9d060c6c77979ecd7464bcef58f",
+  "source_model_class": "project/scripts/financial_relation_stage12_model.py",
+  "source_model_class_sha256": "2b3c6d7c439038ef2d0f1ceb401aabdb57b101491de83fbf5387f09b890ec703",
+  "raw_data_included": false,
+  "predictions_included": false,
+  "optimizer_checkpoints_included": false,
+  "input_normalization_cache_included": false,
+  "training_or_inference_run_for_export": false,
+  "historical_not_prospective_confirmation": true,
+  "models": [
+    {
+      "fold": "2021",
+      "model": "price",
+      "seed": 42,
+      "selected_epoch": 1,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 0.9774188748356345,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2021/price/seed_42.pt"
+      ],
+      "source_weights_sha256": "8f3ad5385287ef75626d0b431221e240be5138ccd83a75e20d1d4277dd4e4978",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2021",
+      "model": "price",
+      "seed": 2024,
+      "selected_epoch": 1,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.3330089953345667,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2021/price/seed_2024.pt"
+      ],
+      "source_weights_sha256": "a7a9ed0d051c2c7bebfbeb29d8b0620d60511b5118b10e8c1def815c5f8f6ef7",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2021",
+      "model": "price",
+      "seed": 7,
+      "selected_epoch": 1,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.0516268132690372,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2021/price/seed_7.pt"
+      ],
+      "source_weights_sha256": "4c1776b9db98728058ca6fee2332f266e72ea67a31bd219fbb1fa6b10194a853",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2021",
+      "model": "price",
+      "seed": 123,
+      "selected_epoch": 1,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 0.9662878976118802,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2021/price/seed_123.pt"
+      ],
+      "source_weights_sha256": "80019446027b02260dfc0a162fb8efa155bdc26e287f8b25140069a00176149f",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2021",
+      "model": "price",
+      "seed": 3407,
+      "selected_epoch": 1,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 0.9930127923344423,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2021/price/seed_3407.pt"
+      ],
+      "source_weights_sha256": "8ea75ebfe3e4a9b483c81a0e1c6316c56523b4b10daff38c056b8dd2ee5944f7",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2021",
+      "model": "relation",
+      "seed": 42,
+      "selected_epoch": 1,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 0.998950071999278,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2021/relation/seed_42.pt"
+      ],
+      "source_weights_sha256": "c50d23c324f9aa5bf7331017fe270409ed3dc49344e551621bcd1088be86925d",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2021",
+      "model": "relation",
+      "seed": 2024,
+      "selected_epoch": 1,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.355798812598196,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2021/relation/seed_2024.pt"
+      ],
+      "source_weights_sha256": "27c8d09399c394c5d59c3c80219ee222e1f24d60808d6137d58a30e9edfa598c",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2021",
+      "model": "relation",
+      "seed": 7,
+      "selected_epoch": 1,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.0478761699486685,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2021/relation/seed_7.pt"
+      ],
+      "source_weights_sha256": "e8c1f10acd18cf53dceeef29593bd54419567a266049d8a1920369aa72f6d208",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2021",
+      "model": "relation",
+      "seed": 123,
+      "selected_epoch": 1,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 0.9768346917347986,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2021/relation/seed_123.pt"
+      ],
+      "source_weights_sha256": "f2f950315ea9d7afa9dc18a02e4550da34b321607303f7f2f5cc7791450e997e",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2021",
+      "model": "relation",
+      "seed": 3407,
+      "selected_epoch": 1,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 0.988910589060989,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2021/relation/seed_3407.pt"
+      ],
+      "source_weights_sha256": "e23fdde82f8d4f3ccbac72c0c88c879cd2a4b8aeea3878a689c1cad46b473784",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2021",
+      "model": "tree_price_multiclass",
+      "seed": 42,
+      "feature_dim": 311,
+      "selected_settings": {
+        "n_estimators": 480,
+        "num_leaves": 31,
+        "learning_rate": 0.03,
+        "min_child_samples": 64,
+        "n_jobs": 2,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "temperature": 2.63421217863876,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2021/tree_price_multiclass/multiclass.txt"
+      ],
+      "source_joblib_sha256": "d1c3500f052e934903e9bccbabd4151676d5225bbbc3cfc77d71accf15ed5435",
+      "serialization": "exact_length_prefixed_booster_UTF8_extracted_without_unpickling",
+      "head_order": [
+        "multiclass"
+      ]
+    },
+    {
+      "fold": "2021",
+      "model": "tree_price_factorized",
+      "seed": 42,
+      "feature_dim": 311,
+      "selected_settings": {
+        "n_estimators": 480,
+        "num_leaves": 31,
+        "learning_rate": 0.03,
+        "min_child_samples": 64,
+        "n_jobs": 2,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "temperature": 2.531202807777592,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2021/tree_price_factorized/p5.txt",
+        "2021/tree_price_factorized/q0.txt",
+        "2021/tree_price_factorized/q3.txt"
+      ],
+      "source_joblib_sha256": "c6fa95900cf8795f6b0a0f7afda341e3ac3584aebba7b3face3bb44be458a458",
+      "serialization": "exact_length_prefixed_booster_UTF8_extracted_without_unpickling",
+      "head_order": [
+        "p5",
+        "q0",
+        "q3"
+      ]
+    },
+    {
+      "fold": "2021",
+      "model": "tree_relation_factorized",
+      "seed": 42,
+      "feature_dim": 380,
+      "selected_settings": {
+        "n_estimators": 480,
+        "num_leaves": 31,
+        "learning_rate": 0.03,
+        "min_child_samples": 64,
+        "n_jobs": 2,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "temperature": 2.5547900165306126,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2021/tree_relation_factorized/p5.txt",
+        "2021/tree_relation_factorized/q0.txt",
+        "2021/tree_relation_factorized/q3.txt"
+      ],
+      "source_joblib_sha256": "8c019da14b9add2dda3e256269ba2c258b8d02af56656e935f84234700539e52",
+      "serialization": "exact_length_prefixed_booster_UTF8_extracted_without_unpickling",
+      "head_order": [
+        "p5",
+        "q0",
+        "q3"
+      ]
+    },
+    {
+      "fold": "2022",
+      "model": "price",
+      "seed": 42,
+      "selected_epoch": 5,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.1656375990249788,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2022/price/seed_42.pt"
+      ],
+      "source_weights_sha256": "8a5b38197f46702dfe2d02bc8c31dd9d3d5c363d29dee93dbe722bda1734825c",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2022",
+      "model": "price",
+      "seed": 2024,
+      "selected_epoch": 5,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.055638322747676,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2022/price/seed_2024.pt"
+      ],
+      "source_weights_sha256": "7e14ab36ea58b237ca4075ff1dafebfc89432c52147a95edac6dff03dcc085f4",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2022",
+      "model": "price",
+      "seed": 7,
+      "selected_epoch": 5,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.148832932819205,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2022/price/seed_7.pt"
+      ],
+      "source_weights_sha256": "0eea6ed69f156c45de523e75afd99b435a5adc6e7a17bc935ba26f9cf571b2b7",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2022",
+      "model": "price",
+      "seed": 123,
+      "selected_epoch": 5,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.0929833558637152,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2022/price/seed_123.pt"
+      ],
+      "source_weights_sha256": "ff151f2aa5f8163c91779ae2c0b06d24380ed7f035a8934b47dca447ab5f0f9b",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2022",
+      "model": "price",
+      "seed": 3407,
+      "selected_epoch": 5,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.389790682572566,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2022/price/seed_3407.pt"
+      ],
+      "source_weights_sha256": "a7599775cf02ecc0bdf8ed2bb668bb754ec463fe85a56e6d89018d8b63bf1efc",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2022",
+      "model": "relation",
+      "seed": 42,
+      "selected_epoch": 5,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.1698221284884918,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2022/relation/seed_42.pt"
+      ],
+      "source_weights_sha256": "fa20ea22fa2a4aa687b9cbc2d8f2732aa578d75873e9c6086b529cd7b03c63a6",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2022",
+      "model": "relation",
+      "seed": 2024,
+      "selected_epoch": 5,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.053381458654859,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2022/relation/seed_2024.pt"
+      ],
+      "source_weights_sha256": "76ca2af205ffe932e32859e661c2d9dcb71e9c5e62b410229703519c90c78105",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2022",
+      "model": "relation",
+      "seed": 7,
+      "selected_epoch": 5,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.146343738277712,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2022/relation/seed_7.pt"
+      ],
+      "source_weights_sha256": "c7c8d30dde5fd08e1d5cad8e22972a547749d9e27dc70ca2d3d0bc1c05ade722",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2022",
+      "model": "relation",
+      "seed": 123,
+      "selected_epoch": 5,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.089905524147169,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2022/relation/seed_123.pt"
+      ],
+      "source_weights_sha256": "230ca1c7b099970a15c98cc846a8431dccadab094d68c052c1ac7bb19fbdd006",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2022",
+      "model": "relation",
+      "seed": 3407,
+      "selected_epoch": 5,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.4037036466847375,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2022/relation/seed_3407.pt"
+      ],
+      "source_weights_sha256": "47a9ca23598f2a1a97c2803e391752ea06fda3bc2fc1c003ad3c28328be7cd08",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2022",
+      "model": "tree_price_multiclass",
+      "seed": 42,
+      "feature_dim": 311,
+      "selected_settings": {
+        "n_estimators": 240,
+        "num_leaves": 31,
+        "learning_rate": 0.03,
+        "min_child_samples": 64,
+        "n_jobs": 2,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "temperature": 0.8877872983499556,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2022/tree_price_multiclass/multiclass.txt"
+      ],
+      "source_joblib_sha256": "fe89da5a7f44c76b814c54d7339d2811a483b4de0521727547dc09d519adac76",
+      "serialization": "exact_length_prefixed_booster_UTF8_extracted_without_unpickling",
+      "head_order": [
+        "multiclass"
+      ]
+    },
+    {
+      "fold": "2022",
+      "model": "tree_price_factorized",
+      "seed": 42,
+      "feature_dim": 311,
+      "selected_settings": {
+        "n_estimators": 480,
+        "num_leaves": 31,
+        "learning_rate": 0.03,
+        "min_child_samples": 64,
+        "n_jobs": 2,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "temperature": 1.1673565080558068,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2022/tree_price_factorized/p5.txt",
+        "2022/tree_price_factorized/q0.txt",
+        "2022/tree_price_factorized/q3.txt"
+      ],
+      "source_joblib_sha256": "d85d1977f1b957710a1535d2577c64729bedb82ec8062b5d0a6c72a2d20238c8",
+      "serialization": "exact_length_prefixed_booster_UTF8_extracted_without_unpickling",
+      "head_order": [
+        "p5",
+        "q0",
+        "q3"
+      ]
+    },
+    {
+      "fold": "2022",
+      "model": "tree_relation_factorized",
+      "seed": 42,
+      "feature_dim": 380,
+      "selected_settings": {
+        "n_estimators": 480,
+        "num_leaves": 31,
+        "learning_rate": 0.03,
+        "min_child_samples": 64,
+        "n_jobs": 2,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "temperature": 1.1480325438482073,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2022/tree_relation_factorized/p5.txt",
+        "2022/tree_relation_factorized/q0.txt",
+        "2022/tree_relation_factorized/q3.txt"
+      ],
+      "source_joblib_sha256": "425dcc7c5c82c9cb2e6246f06f1bf60e3a47fb0c1ee12536bf70a2a387773faa",
+      "serialization": "exact_length_prefixed_booster_UTF8_extracted_without_unpickling",
+      "head_order": [
+        "p5",
+        "q0",
+        "q3"
+      ]
+    },
+    {
+      "fold": "2023",
+      "model": "price",
+      "seed": 42,
+      "selected_epoch": 1,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.3143101184981643,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2023/price/seed_42.pt"
+      ],
+      "source_weights_sha256": "a24832de868df31766f458c655984db6be6cac3fb8172742833564c3a1bc4ee6",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2023",
+      "model": "price",
+      "seed": 2024,
+      "selected_epoch": 1,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.3353507160874363,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2023/price/seed_2024.pt"
+      ],
+      "source_weights_sha256": "09452f0f289ecbaf21e14fd6d7b9bb5a38f2b17f9bc1783e7373cf3960bcf19a",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2023",
+      "model": "price",
+      "seed": 7,
+      "selected_epoch": 1,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.2957550726539868,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2023/price/seed_7.pt"
+      ],
+      "source_weights_sha256": "4939733380d34c63edcf69ac9bcaad447c464dc884436a0c50f8ffa6d9428be9",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2023",
+      "model": "price",
+      "seed": 123,
+      "selected_epoch": 1,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.1220131115498488,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2023/price/seed_123.pt"
+      ],
+      "source_weights_sha256": "84a1ea6cb7b71dd1727b656f3c3bad50f079ecfe7881211ce17774fba718329c",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2023",
+      "model": "price",
+      "seed": 3407,
+      "selected_epoch": 1,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.2833412937317705,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2023/price/seed_3407.pt"
+      ],
+      "source_weights_sha256": "ea83ef26f1f5986066d00e3c540732bbef84a6d010d2c55ddba3fe92c229fd84",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2023",
+      "model": "relation",
+      "seed": 42,
+      "selected_epoch": 1,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.334771338953435,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2023/relation/seed_42.pt"
+      ],
+      "source_weights_sha256": "4d652268fa52aa1f2b825704cb56897ef4739091b1a88ddb991461fe59d30153",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2023",
+      "model": "relation",
+      "seed": 2024,
+      "selected_epoch": 1,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.3586694373175836,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2023/relation/seed_2024.pt"
+      ],
+      "source_weights_sha256": "b0334398067654154086c81befc37cc37b6de16983524567ef9d06c371fb6614",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2023",
+      "model": "relation",
+      "seed": 7,
+      "selected_epoch": 1,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.3092395704663664,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2023/relation/seed_7.pt"
+      ],
+      "source_weights_sha256": "e4db4ad7b857732ffec9715104263fc3250afa264abe03520a1122f24665de04",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2023",
+      "model": "relation",
+      "seed": 123,
+      "selected_epoch": 1,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.1254636495260584,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2023/relation/seed_123.pt"
+      ],
+      "source_weights_sha256": "26d494b70fc8b7be44f3b0f751e05a0bca2524822c6839a44a6719a32ffbd761",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2023",
+      "model": "relation",
+      "seed": 3407,
+      "selected_epoch": 1,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.3031475852410226,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2023/relation/seed_3407.pt"
+      ],
+      "source_weights_sha256": "a7479da5cacbcefc582993a5a461c04b00d7f14c9627c9c5e021b2642ab4a600",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2023",
+      "model": "tree_price_multiclass",
+      "seed": 42,
+      "feature_dim": 311,
+      "selected_settings": {
+        "n_estimators": 480,
+        "num_leaves": 31,
+        "learning_rate": 0.03,
+        "min_child_samples": 64,
+        "n_jobs": 2,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "temperature": 2.182679583712109,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2023/tree_price_multiclass/multiclass.txt"
+      ],
+      "source_joblib_sha256": "d7ce99f24eb6b092036e7c5ac6c2f49cbf0778a655e313f2f311cd642e0bfe72",
+      "serialization": "exact_length_prefixed_booster_UTF8_extracted_without_unpickling",
+      "head_order": [
+        "multiclass"
+      ]
+    },
+    {
+      "fold": "2023",
+      "model": "tree_price_factorized",
+      "seed": 42,
+      "feature_dim": 311,
+      "selected_settings": {
+        "n_estimators": 480,
+        "num_leaves": 31,
+        "learning_rate": 0.03,
+        "min_child_samples": 64,
+        "n_jobs": 2,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "temperature": 2.1843268025959244,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2023/tree_price_factorized/p5.txt",
+        "2023/tree_price_factorized/q0.txt",
+        "2023/tree_price_factorized/q3.txt"
+      ],
+      "source_joblib_sha256": "bf6b07c3ac4151e23b64c9d32645a0727c5b66f977be9acdf933eeea1e2b3015",
+      "serialization": "exact_length_prefixed_booster_UTF8_extracted_without_unpickling",
+      "head_order": [
+        "p5",
+        "q0",
+        "q3"
+      ]
+    },
+    {
+      "fold": "2023",
+      "model": "tree_relation_factorized",
+      "seed": 42,
+      "feature_dim": 380,
+      "selected_settings": {
+        "n_estimators": 480,
+        "num_leaves": 31,
+        "learning_rate": 0.03,
+        "min_child_samples": 64,
+        "n_jobs": 2,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "temperature": 2.082078674652409,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2023/tree_relation_factorized/p5.txt",
+        "2023/tree_relation_factorized/q0.txt",
+        "2023/tree_relation_factorized/q3.txt"
+      ],
+      "source_joblib_sha256": "0868fa1b4973d40eadb802e3cc37edde669f623f1e840cc2c934a952099bfde5",
+      "serialization": "exact_length_prefixed_booster_UTF8_extracted_without_unpickling",
+      "head_order": [
+        "p5",
+        "q0",
+        "q3"
+      ]
+    },
+    {
+      "fold": "2024-partial",
+      "model": "price",
+      "seed": 42,
+      "selected_epoch": 5,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.3524868204899305,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2024-partial/price/seed_42.pt"
+      ],
+      "source_weights_sha256": "c83b7d0de2cb99d49e531104f4c402f9e80bcc0cdd459c4d0643014abc548835",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2024-partial",
+      "model": "price",
+      "seed": 2024,
+      "selected_epoch": 5,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.140883393471577,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2024-partial/price/seed_2024.pt"
+      ],
+      "source_weights_sha256": "a4f00dd04550aee3f2b3e9428e17cfe0194bd88542d96f67aa9200cd01aa4dc2",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2024-partial",
+      "model": "price",
+      "seed": 7,
+      "selected_epoch": 5,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.0904399892484353,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2024-partial/price/seed_7.pt"
+      ],
+      "source_weights_sha256": "e36f1913f4fc904d9446b51e42d990f1e94ca9736ed2dedd5b2bfa2e827f8102",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2024-partial",
+      "model": "price",
+      "seed": 123,
+      "selected_epoch": 5,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.0200637485476358,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2024-partial/price/seed_123.pt"
+      ],
+      "source_weights_sha256": "ea38322e28d4e73e03a62de378b278cec4a3abee52ba685a53e7f1c32e4a45fb",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2024-partial",
+      "model": "price",
+      "seed": 3407,
+      "selected_epoch": 5,
+      "config": {
+        "family": "price",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.1779830392739712,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2024-partial/price/seed_3407.pt"
+      ],
+      "source_weights_sha256": "f28e942543f7ad26fb027d603caeba691065e2fa92b3e5b0c078a5739cc39496",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2024-partial",
+      "model": "relation",
+      "seed": 42,
+      "selected_epoch": 5,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.3532116944117683,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2024-partial/relation/seed_42.pt"
+      ],
+      "source_weights_sha256": "34a28815b29daaaf3dc40048ab09e13cd62d11aea3167941160eacb7a3b85a73",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2024-partial",
+      "model": "relation",
+      "seed": 2024,
+      "selected_epoch": 5,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.147960036814542,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2024-partial/relation/seed_2024.pt"
+      ],
+      "source_weights_sha256": "c36979a65babab767ad313f049ec5ab3312d78c35968394d446405d7738e6484",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2024-partial",
+      "model": "relation",
+      "seed": 7,
+      "selected_epoch": 5,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.1216385622462544,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2024-partial/relation/seed_7.pt"
+      ],
+      "source_weights_sha256": "475e5326c99b03863d7a7e21d5edb9105fc87774245776f18af3620794febd20",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2024-partial",
+      "model": "relation",
+      "seed": 123,
+      "selected_epoch": 5,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.012595505561576,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2024-partial/relation/seed_123.pt"
+      ],
+      "source_weights_sha256": "69445cbdf2295ff941823320cc8f4c0799d470fa4b39ac001d6195a757a9ad8f",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2024-partial",
+      "model": "relation",
+      "seed": 3407,
+      "selected_epoch": 5,
+      "config": {
+        "family": "relation",
+        "learning_rate": 0.001,
+        "hidden": 64,
+        "dropout": 0.15,
+        "binary_weight": 0.5,
+        "graph_dropout": 0.1,
+        "rank_weight": 0.0,
+        "method": "attribute_conditioned_spillover_ADGAT_inspired_not_exact_replication",
+        "output": "four_bin_chain_rule"
+      },
+      "temperature": 1.2331885742021713,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2024-partial/relation/seed_3407.pt"
+      ],
+      "source_weights_sha256": "793550528555431b69b37fe5aa123f7c741a7f3b92172065e67bf4c37ca37e8f",
+      "inspection": {
+        "format": "pytorch_state_dict_only",
+        "static_pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "extra_attachments": false
+      }
+    },
+    {
+      "fold": "2024-partial",
+      "model": "tree_price_multiclass",
+      "seed": 42,
+      "feature_dim": 311,
+      "selected_settings": {
+        "n_estimators": 480,
+        "num_leaves": 31,
+        "learning_rate": 0.03,
+        "min_child_samples": 64,
+        "n_jobs": 2,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "temperature": 0.9819633407978775,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2024-partial/tree_price_multiclass/multiclass.txt"
+      ],
+      "source_joblib_sha256": "9a55b0731e1efbd06bb5a48e268d50e63d9b7f2851b951b9a5f8a5aa3b0011af",
+      "serialization": "exact_length_prefixed_booster_UTF8_extracted_without_unpickling",
+      "head_order": [
+        "multiclass"
+      ]
+    },
+    {
+      "fold": "2024-partial",
+      "model": "tree_price_factorized",
+      "seed": 42,
+      "feature_dim": 311,
+      "selected_settings": {
+        "n_estimators": 480,
+        "num_leaves": 31,
+        "learning_rate": 0.03,
+        "min_child_samples": 64,
+        "n_jobs": 2,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "temperature": 1.1240895022790443,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2024-partial/tree_price_factorized/p5.txt",
+        "2024-partial/tree_price_factorized/q0.txt",
+        "2024-partial/tree_price_factorized/q3.txt"
+      ],
+      "source_joblib_sha256": "e2f3e94f39febe61ed7ef68b8ed1c99ac8945cbeb792996827fad42b45e958e6",
+      "serialization": "exact_length_prefixed_booster_UTF8_extracted_without_unpickling",
+      "head_order": [
+        "p5",
+        "q0",
+        "q3"
+      ]
+    },
+    {
+      "fold": "2024-partial",
+      "model": "tree_relation_factorized",
+      "seed": 42,
+      "feature_dim": 380,
+      "selected_settings": {
+        "n_estimators": 480,
+        "num_leaves": 31,
+        "learning_rate": 0.03,
+        "min_child_samples": 64,
+        "n_jobs": 2,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "temperature": 1.064377966343754,
+      "calibration_quality_verified": false,
+      "artifacts": [
+        "2024-partial/tree_relation_factorized/p5.txt",
+        "2024-partial/tree_relation_factorized/q0.txt",
+        "2024-partial/tree_relation_factorized/q3.txt"
+      ],
+      "source_joblib_sha256": "c5c945af56a2a2f92eaa2a3e7fe6cd364308e2cb97627ad406990cf346101536",
+      "serialization": "exact_length_prefixed_booster_UTF8_extracted_without_unpickling",
+      "head_order": [
+        "p5",
+        "q0",
+        "q3"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "2021/price/seed_42.pt",
+      "bytes": 308679,
+      "sha256": "8f3ad5385287ef75626d0b431221e240be5138ccd83a75e20d1d4277dd4e4978",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2021/price/seed_2024.pt",
+      "bytes": 308679,
+      "sha256": "a7a9ed0d051c2c7bebfbeb29d8b0620d60511b5118b10e8c1def815c5f8f6ef7",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2021/price/seed_7.pt",
+      "bytes": 308679,
+      "sha256": "4c1776b9db98728058ca6fee2332f266e72ea67a31bd219fbb1fa6b10194a853",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2021/price/seed_123.pt",
+      "bytes": 308679,
+      "sha256": "80019446027b02260dfc0a162fb8efa155bdc26e287f8b25140069a00176149f",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2021/price/seed_3407.pt",
+      "bytes": 308679,
+      "sha256": "8ea75ebfe3e4a9b483c81a0e1c6316c56523b4b10daff38c056b8dd2ee5944f7",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2021/relation/seed_42.pt",
+      "bytes": 308679,
+      "sha256": "c50d23c324f9aa5bf7331017fe270409ed3dc49344e551621bcd1088be86925d",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2021/relation/seed_2024.pt",
+      "bytes": 308679,
+      "sha256": "27c8d09399c394c5d59c3c80219ee222e1f24d60808d6137d58a30e9edfa598c",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2021/relation/seed_7.pt",
+      "bytes": 308679,
+      "sha256": "e8c1f10acd18cf53dceeef29593bd54419567a266049d8a1920369aa72f6d208",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2021/relation/seed_123.pt",
+      "bytes": 308679,
+      "sha256": "f2f950315ea9d7afa9dc18a02e4550da34b321607303f7f2f5cc7791450e997e",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2021/relation/seed_3407.pt",
+      "bytes": 308679,
+      "sha256": "e23fdde82f8d4f3ccbac72c0c88c879cd2a4b8aeea3878a689c1cad46b473784",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2021/tree_price_multiclass/multiclass.txt",
+      "bytes": 6888078,
+      "sha256": "b9af73b0ec2bcc7835d3a09cd5591ecbbcaed63f2c4b9f3b9457af65f3c7d6e8",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2021/tree_price_factorized/p5.txt",
+      "bytes": 1738042,
+      "sha256": "9db259180b256f29786a17a1899835d23ef3505670b17a0ebf6f68c55d8a3da4",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2021/tree_price_factorized/q0.txt",
+      "bytes": 1736519,
+      "sha256": "98e27c56cf8451a5be7c4dfb94a8cdee1855d368861309e200c2ccbf3f0eaa92",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2021/tree_price_factorized/q3.txt",
+      "bytes": 1712719,
+      "sha256": "9305f0a53d5a594f9ce8f6004c86be55d3c59d7da7d8cc1a2085f8b2031089f1",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2021/tree_relation_factorized/p5.txt",
+      "bytes": 1740004,
+      "sha256": "28c081feaec9b5cfc15137fed21a8ece968d997c99217d288469b29c5d18b899",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2021/tree_relation_factorized/q0.txt",
+      "bytes": 1739222,
+      "sha256": "97be393c2ed64ea7de4b4a3c1c981f7c02c9f6a8997be3eb1b08968b0a1fb055",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2021/tree_relation_factorized/q3.txt",
+      "bytes": 1716020,
+      "sha256": "bc3c835c81e16d84a4a63981f6c48fa19f3a23de76fe2095cc38ce59a493fb32",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2022/price/seed_42.pt",
+      "bytes": 308679,
+      "sha256": "8a5b38197f46702dfe2d02bc8c31dd9d3d5c363d29dee93dbe722bda1734825c",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2022/price/seed_2024.pt",
+      "bytes": 308679,
+      "sha256": "7e14ab36ea58b237ca4075ff1dafebfc89432c52147a95edac6dff03dcc085f4",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2022/price/seed_7.pt",
+      "bytes": 308679,
+      "sha256": "0eea6ed69f156c45de523e75afd99b435a5adc6e7a17bc935ba26f9cf571b2b7",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2022/price/seed_123.pt",
+      "bytes": 308679,
+      "sha256": "ff151f2aa5f8163c91779ae2c0b06d24380ed7f035a8934b47dca447ab5f0f9b",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2022/price/seed_3407.pt",
+      "bytes": 308679,
+      "sha256": "a7599775cf02ecc0bdf8ed2bb668bb754ec463fe85a56e6d89018d8b63bf1efc",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2022/relation/seed_42.pt",
+      "bytes": 308679,
+      "sha256": "fa20ea22fa2a4aa687b9cbc2d8f2732aa578d75873e9c6086b529cd7b03c63a6",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2022/relation/seed_2024.pt",
+      "bytes": 308679,
+      "sha256": "76ca2af205ffe932e32859e661c2d9dcb71e9c5e62b410229703519c90c78105",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2022/relation/seed_7.pt",
+      "bytes": 308679,
+      "sha256": "c7c8d30dde5fd08e1d5cad8e22972a547749d9e27dc70ca2d3d0bc1c05ade722",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2022/relation/seed_123.pt",
+      "bytes": 308679,
+      "sha256": "230ca1c7b099970a15c98cc846a8431dccadab094d68c052c1ac7bb19fbdd006",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2022/relation/seed_3407.pt",
+      "bytes": 308679,
+      "sha256": "47a9ca23598f2a1a97c2803e391752ea06fda3bc2fc1c003ad3c28328be7cd08",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2022/tree_price_multiclass/multiclass.txt",
+      "bytes": 3485385,
+      "sha256": "9fa622f4f13aa849e94e53820354a9f3ec8c41aa42ef0188fd8d81f94a91f7e1",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2022/tree_price_factorized/p5.txt",
+      "bytes": 1743251,
+      "sha256": "d1f5034fc11abf21cc0656d528b7e2bc0c35a49cc6ed05a4c4d0958e709598d3",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2022/tree_price_factorized/q0.txt",
+      "bytes": 1742725,
+      "sha256": "1a3c90382ddf1e525fa48f75f9f265dacd42cc144dfd64dd29a6677cc89c9d77",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2022/tree_price_factorized/q3.txt",
+      "bytes": 1716073,
+      "sha256": "9fbdbaadfd85d36ea254b97cf3e98012021842195ee99db089068b26c6b8a9f8",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2022/tree_relation_factorized/p5.txt",
+      "bytes": 1746189,
+      "sha256": "a99e99f1202018853189ed8750556c2041559b1b5e0a07bb98ffa8149896cdf2",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2022/tree_relation_factorized/q0.txt",
+      "bytes": 1744326,
+      "sha256": "c6d70b4b0f62878849dc14e966437e63c8a99d40a9ede18d2a0d73e6cb875afc",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2022/tree_relation_factorized/q3.txt",
+      "bytes": 1718453,
+      "sha256": "8dd40af8a994bec4e5748eb34ee2886d2f853de74da565c6e5611ca0caa1adfc",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2023/price/seed_42.pt",
+      "bytes": 308679,
+      "sha256": "a24832de868df31766f458c655984db6be6cac3fb8172742833564c3a1bc4ee6",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2023/price/seed_2024.pt",
+      "bytes": 308679,
+      "sha256": "09452f0f289ecbaf21e14fd6d7b9bb5a38f2b17f9bc1783e7373cf3960bcf19a",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2023/price/seed_7.pt",
+      "bytes": 308679,
+      "sha256": "4939733380d34c63edcf69ac9bcaad447c464dc884436a0c50f8ffa6d9428be9",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2023/price/seed_123.pt",
+      "bytes": 308679,
+      "sha256": "84a1ea6cb7b71dd1727b656f3c3bad50f079ecfe7881211ce17774fba718329c",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2023/price/seed_3407.pt",
+      "bytes": 308679,
+      "sha256": "ea83ef26f1f5986066d00e3c540732bbef84a6d010d2c55ddba3fe92c229fd84",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2023/relation/seed_42.pt",
+      "bytes": 308679,
+      "sha256": "4d652268fa52aa1f2b825704cb56897ef4739091b1a88ddb991461fe59d30153",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2023/relation/seed_2024.pt",
+      "bytes": 308679,
+      "sha256": "b0334398067654154086c81befc37cc37b6de16983524567ef9d06c371fb6614",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2023/relation/seed_7.pt",
+      "bytes": 308679,
+      "sha256": "e4db4ad7b857732ffec9715104263fc3250afa264abe03520a1122f24665de04",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2023/relation/seed_123.pt",
+      "bytes": 308679,
+      "sha256": "26d494b70fc8b7be44f3b0f751e05a0bca2524822c6839a44a6719a32ffbd761",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2023/relation/seed_3407.pt",
+      "bytes": 308679,
+      "sha256": "a7479da5cacbcefc582993a5a461c04b00d7f14c9627c9c5e021b2642ab4a600",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2023/tree_price_multiclass/multiclass.txt",
+      "bytes": 6927313,
+      "sha256": "64b287df5c6ff7d9c5195022b92e3a05f3beef276009da9dcbe3fb7435185f8d",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2023/tree_price_factorized/p5.txt",
+      "bytes": 1747353,
+      "sha256": "f692688d3be494dcc509b8cb9e7289c53968c16d426952f98979a9d645426519",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2023/tree_price_factorized/q0.txt",
+      "bytes": 1746465,
+      "sha256": "ead20eceb9086ddb0d4c2ed71d4a816469081dcdaed6cef4a72aaa997a646309",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2023/tree_price_factorized/q3.txt",
+      "bytes": 1718298,
+      "sha256": "07074ece0e7688cdb50a2869777cf0cd5c07a6f427b5afee9334d4c7eccdff11",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2023/tree_relation_factorized/p5.txt",
+      "bytes": 1750288,
+      "sha256": "a8b9eb61c70f368696e6a9e4f5b30b04f3a72cb6224cd8a084a56fc61e61009c",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2023/tree_relation_factorized/q0.txt",
+      "bytes": 1748670,
+      "sha256": "e58708cb8f905c8656513ff47bac53a09aaf4ff0c47285461127dabd7a678aba",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2023/tree_relation_factorized/q3.txt",
+      "bytes": 1721533,
+      "sha256": "436cf1722b991781e68334a22c464e312cbe99fa1d184bbb61769e5a993e6845",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2024-partial/price/seed_42.pt",
+      "bytes": 308679,
+      "sha256": "c83b7d0de2cb99d49e531104f4c402f9e80bcc0cdd459c4d0643014abc548835",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2024-partial/price/seed_2024.pt",
+      "bytes": 308679,
+      "sha256": "a4f00dd04550aee3f2b3e9428e17cfe0194bd88542d96f67aa9200cd01aa4dc2",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2024-partial/price/seed_7.pt",
+      "bytes": 308679,
+      "sha256": "e36f1913f4fc904d9446b51e42d990f1e94ca9736ed2dedd5b2bfa2e827f8102",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2024-partial/price/seed_123.pt",
+      "bytes": 308679,
+      "sha256": "ea38322e28d4e73e03a62de378b278cec4a3abee52ba685a53e7f1c32e4a45fb",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2024-partial/price/seed_3407.pt",
+      "bytes": 308679,
+      "sha256": "f28e942543f7ad26fb027d603caeba691065e2fa92b3e5b0c078a5739cc39496",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2024-partial/relation/seed_42.pt",
+      "bytes": 308679,
+      "sha256": "34a28815b29daaaf3dc40048ab09e13cd62d11aea3167941160eacb7a3b85a73",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2024-partial/relation/seed_2024.pt",
+      "bytes": 308679,
+      "sha256": "c36979a65babab767ad313f049ec5ab3312d78c35968394d446405d7738e6484",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2024-partial/relation/seed_7.pt",
+      "bytes": 308679,
+      "sha256": "475e5326c99b03863d7a7e21d5edb9105fc87774245776f18af3620794febd20",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2024-partial/relation/seed_123.pt",
+      "bytes": 308679,
+      "sha256": "69445cbdf2295ff941823320cc8f4c0799d470fa4b39ac001d6195a757a9ad8f",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2024-partial/relation/seed_3407.pt",
+      "bytes": 308679,
+      "sha256": "793550528555431b69b37fe5aa123f7c741a7f3b92172065e67bf4c37ca37e8f",
+      "kind": "pytorch_state_dict"
+    },
+    {
+      "path": "2024-partial/tree_price_multiclass/multiclass.txt",
+      "bytes": 6943520,
+      "sha256": "67b2825d2e78ab5f1e8600baae4ded9543cd360d69d545a11900876e77147033",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2024-partial/tree_price_factorized/p5.txt",
+      "bytes": 1751052,
+      "sha256": "408252a8ff0b5fb6c61735369df407259330252bc371f7be801a00ce3a975b79",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2024-partial/tree_price_factorized/q0.txt",
+      "bytes": 1749281,
+      "sha256": "51bbc4a21faf585d8a3c311bdf2d7669ff2a7a014f7090aa098c398406360bb8",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2024-partial/tree_price_factorized/q3.txt",
+      "bytes": 1722240,
+      "sha256": "100edfb72da0415a411f9ead768f2f412e87fd84069c88c1a6d60132d4414a85",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2024-partial/tree_relation_factorized/p5.txt",
+      "bytes": 1754228,
+      "sha256": "a70261e9500be897f4596b6faba08d07a7ce025460581657e53b5ba6130ceb6f",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2024-partial/tree_relation_factorized/q0.txt",
+      "bytes": 1751904,
+      "sha256": "b35198ef3a367652dc7edb808391b9fa2bba519b24fc57ec8f3a4f0edfad8ea5",
+      "kind": "lightgbm_booster_text"
+    },
+    {
+      "path": "2024-partial/tree_relation_factorized/q3.txt",
+      "bytes": 1725732,
+      "sha256": "056e401531fe4aec9f50d3116926b3a29e3936f641e7549ce7659e35972dfaee",
+      "kind": "lightgbm_booster_text"
+    }
+  ]
+}

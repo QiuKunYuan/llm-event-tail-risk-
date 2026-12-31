@@ -1,6 +1,8 @@
 """Public path/content fixtures, no credentials or network calls."""
+import hashlib
 import unittest
-from publication_guard import check_path
+from unittest.mock import patch
+from publication_guard import check_path,model_release_files,MODEL_RELEASE
 
 
 class PublicationTests(unittest.TestCase):
@@ -15,6 +17,22 @@ class PublicationTests(unittest.TestCase):
             with self.assertRaises(ValueError,msg=path):check_path(path,b'fixture',{path})
         secret=b'-----BEGIN '+b'PRIVATE KEY-----\nsynthetic invalid body\n'
         with self.assertRaises(ValueError):check_path('研究资料/README.md',secret,{'研究资料/README.md'})
+    def test_model_release_requires_exact_path_and_hash(self):
+        path=MODEL_RELEASE+'/2021/price/seed_42.pt';content=b'synthetic weight fixture'
+        with patch('publication_guard.model_release_files',return_value={path:hashlib.sha256(content).hexdigest()}):
+            check_path(path,content)
+            with self.assertRaises(ValueError):check_path(path,content+b'changed',{path})
+            for other in [MODEL_RELEASE+'/2021/price/checkpoint.pt',MODEL_RELEASE+'/raw_predictions.csv.gz','models/other/weights.pt']:
+                with self.assertRaises(ValueError,msg=other):check_path(other,content,{other})
+    def test_model_release_manifest_is_hash_pinned(self):
+        content=b'{"artifacts":[]}'
+        with self.assertRaises(ValueError):check_path(MODEL_RELEASE+'/manifest.json',content)
+        with patch('publication_guard.Path.read_bytes',return_value=content):
+            with self.assertRaises(ValueError):model_release_files()
+    def test_model_exception_does_not_bypass_secret_checks(self):
+        path=MODEL_RELEASE+'/2021/price/seed_42.pt';content=b'-----BEGIN '+b'PRIVATE KEY-----\nsynthetic invalid body\n'
+        with patch('publication_guard.model_release_files',return_value={path:hashlib.sha256(content).hexdigest()}):
+            with self.assertRaises(ValueError):check_path(path,content,{path})
     def test_existing_empty_placeholder_is_not_private_data(self):
         check_path('project/outputs/.gitkeep',b'',{'project/outputs/.gitkeep'});check_path('project/outputs/.gitkeep',b'\n',{'project/outputs/.gitkeep'})
         with self.assertRaises(ValueError):check_path('project/outputs/.gitkeep',b'private payload',{'project/outputs/.gitkeep'})

@@ -36,8 +36,11 @@ node_modules/
 *.csv.gz
 *.npz
 wandb/
+# User-requested final neural weights only; publication_guard also pins every SHA.
+!/models/financial-relation-500-20261229/*/price/seed_*.pt
+!/models/financial-relation-500-20261229/*/relation/seed_*.pt
 
-# Physical research assets remain ignored until private visibility/LFS capacity is verified.
+# Research data remains local; user explicitly excluded data from this publication.
 /研究资料/*
 !/研究资料/README.md
 
